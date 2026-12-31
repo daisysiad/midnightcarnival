@@ -34,9 +34,10 @@
 }
 
 @media (max-width: 720px) {
-  .midway-map-stage {
-    width: 760px;
-    max-width: none;
+  .midway-map-stage.midway-map-stage--mobile {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 9 / 16;
   }
 }
 
