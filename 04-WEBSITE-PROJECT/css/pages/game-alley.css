@@ -33,14 +33,6 @@
   box-shadow: 0 0 16px rgba(241, 220, 168, 0.45), inset 0 0 0 1.5px rgba(241, 220, 168, 0.8);
 }
 
-@media (max-width: 720px) {
-  .midway-map-stage.midway-map-stage--mobile {
-    width: 100%;
-    max-width: 100%;
-    aspect-ratio: 9 / 16;
-  }
-}
-
 .alley-hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);

@@ -27098,28 +27098,6 @@
       "review_status": "approved",
       "hd_upgraded": true,
       "notes": "Dedicated 9:16 vertical portrait mobile Fortune Square map matching 09_fortune_square_building and 05_illustrated_carnival_map_mobile"
-    },
-    {
-      "id": "scene_07_main_midway_building_mobile",
-      "source_num": "07m",
-      "original_filename": "03_BUILDINGS_AND_INTERIORS/07_main_midway_building.png",
-      "expected_filename": "07_main_midway_building_mobile.png",
-      "extracted_filename": "public/assets/scenes/07_main_midway_building_mobile.webp",
-      "fallback_filename": "public/assets/scenes/07_main_midway_building_mobile.png",
-      "category": "scenes",
-      "intended_usage": [
-        "main_midway_mobile"
-      ],
-      "width": 1512,
-      "height": 2688,
-      "original_width": 756,
-      "original_height": 1344,
-      "has_transparency": false,
-      "has_baked_storybook_border": false,
-      "processing_status": "optimized",
-      "review_status": "approved",
-      "hd_upgraded": true,
-      "notes": "Dedicated 9:16 vertical portrait mobile Main Midway matching 07_main_midway_building"
     }
   ]
 }

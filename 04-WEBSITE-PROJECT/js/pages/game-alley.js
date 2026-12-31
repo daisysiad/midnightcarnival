@@ -21,9 +21,6 @@ export function renderMainMidwayHub(rootEl) {
   visitorState.markDistrictVisited('main-midway');
 
   const exteriorUrl = assetLoader.getUrl('scene_07_main_midway_building');
-  const mobileExteriorUrl =
-    assetLoader.getUrl('scene_07_main_midway_building_mobile') ||
-    './public/assets/scenes/07_main_midway_building_mobile.webp';
 
   rootEl.innerHTML = `
     <section class="alley-page">
@@ -37,73 +34,35 @@ export function renderMainMidwayHub(rootEl) {
           <p class="map-top-note__cue">Ketuk papan Main Midway atau gerbang di tengah untuk masuk ke Game Alley.</p>
         </div>
 
-        <!-- Desktop 16:9 Landscape Main Midway -->
-        <div class="map-viewport-scroll map-view--desktop" id="midwayScrollWrap">
-          <div class="midway-map-stage">
-            <img
-              class="midway-stage__img"
-              src="${exteriorUrl}"
-              width="2638"
-              height="1449"
-              style="width:100%; height:auto; display:block; user-select:none;"
-              alt="Fasad Main Midway dengan papan nama dan gerbang masuk menuju Game Alley"
-              loading="eager"
+        <div class="midway-map-stage">
+          <img
+            class="midway-stage__img"
+            src="${exteriorUrl}"
+            width="2638"
+            height="1449"
+            style="width:100%; height:auto; display:block; user-select:none;"
+            alt="Fasad Main Midway dengan papan nama dan gerbang masuk menuju Game Alley"
+            loading="eager"
+          >
+          <div class="map-overlay" role="navigation" aria-label="Pintu masuk Game Alley di Main Midway">
+            <button
+              type="button"
+              class="map-hotspot midway-hotspot"
+              data-enter-alley
+              aria-label="Masuk ke Game Alley lewat papan Main Midway"
+              style="left: 30.2%; top: 38.63%; width: 22.27%; height: 13.3%;"
             >
-            <div class="map-overlay" role="navigation" aria-label="Pintu masuk Game Alley di Main Midway">
-              <button
-                type="button"
-                class="map-hotspot midway-hotspot"
-                data-enter-alley
-                aria-label="Masuk ke Game Alley lewat papan Main Midway"
-                style="left: 30.2%; top: 38.63%; width: 22.27%; height: 13.3%;"
-              >
-                <span class="sr-only">Masuk ke Game Alley</span>
-              </button>
-              <button
-                type="button"
-                class="map-hotspot midway-hotspot midway-hotspot--arch"
-                data-enter-alley
-                aria-label="Masuk ke Game Alley lewat gerbang utama"
-                style="left: 33.92%; top: 52.15%; width: 14.95%; height: 25.76%;"
-              >
-                <span class="sr-only">Masuk ke Game Alley</span>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Mobile 9:16 Vertical Portrait Main Midway (zero horizontal scrolling) -->
-        <div class="map-view--mobile">
-          <div class="midway-map-stage midway-map-stage--mobile">
-            <img
-              class="midway-stage__img"
-              src="${mobileExteriorUrl}"
-              width="1512"
-              height="2688"
-              style="width:100%; height:auto; display:block; user-select:none;"
-              alt="Fasad vertikal Main Midway dengan papan nama dan gerbang masuk menuju Game Alley"
-              loading="eager"
+              <span class="sr-only">Masuk ke Game Alley</span>
+            </button>
+            <button
+              type="button"
+              class="map-hotspot midway-hotspot midway-hotspot--arch"
+              data-enter-alley
+              aria-label="Masuk ke Game Alley lewat gerbang utama"
+              style="left: 33.92%; top: 52.15%; width: 14.95%; height: 25.76%;"
             >
-            <div class="map-overlay" role="navigation" aria-label="Pintu masuk Game Alley di Main Midway (tampilan ponsel)">
-              <button
-                type="button"
-                class="map-hotspot midway-hotspot"
-                data-enter-alley
-                aria-label="Masuk ke Game Alley lewat papan Main Midway"
-                style="left: 28.5%; top: 44.5%; width: 36.0%; height: 8.7%;"
-              >
-                <span class="sr-only">Masuk ke Game Alley</span>
-              </button>
-              <button
-                type="button"
-                class="map-hotspot midway-hotspot midway-hotspot--arch"
-                data-enter-alley
-                aria-label="Masuk ke Game Alley lewat gerbang utama"
-                style="left: 34.5%; top: 53.5%; width: 24.0%; height: 17.5%;"
-              >
-                <span class="sr-only">Masuk ke Game Alley</span>
-              </button>
-            </div>
+              <span class="sr-only">Masuk ke Game Alley</span>
+            </button>
           </div>
         </div>
       </div>
