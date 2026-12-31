@@ -1,0 +1,283 @@
+# 38 — MIDNIGHT FIREWORKS & NEW YEAR CELEBRATION MASTER ILLUSTRATION
+**Filename:** `38_midnight_fireworks_celebration.png`
+
+Create one spectacular, original, high-quality celebration illustration for the GRAND COUNTDOWN finale of MIDNIGHT CARNIVAL.
+
+This artwork will represent the magical transition from New Year's Eve 2026 to New Year's Day 2027.
+
+It must capture the excitement, wonder, color, and festive atmosphere of a grand midnight carnival celebration.
+
+The image should feel like the visual climax of the entire MIDNIGHT CARNIVAL experience.
+
+## 1. Project Context
+
+MIDNIGHT CARNIVAL is a whimsical vintage New Year carnival experience.
+
+The Grand Countdown is its main finale attraction.
+
+The website will include:
+
+- A large countdown clock.
+- A live countdown using Asia/Jakarta (WIB).
+- A visual sequence as midnight approaches.
+- Carnival lights gradually changing.
+- Music and celebration sound effects.
+- Fireworks.
+- Confetti.
+- A Happy New Year celebration screen.
+- A personalized visitor keepsake.
+
+The website will control the actual countdown, sound, fireworks animation, confetti, and visitor-specific content.
+
+This prompt creates the main illustrated celebration artwork and its visual atmosphere.
+
+## 2. Main Visual Concept
+
+Create a breathtaking midnight carnival sky filled with beautiful fireworks above an enchanting carnival landscape.
+
+The scene should communicate the exact feeling of the final moments of a magical New Year carnival.
+
+The composition should contain:
+
+- A deep midnight-blue sky.
+- Multiple colorful fireworks.
+- Elegant bursts of champagne-gold light.
+- Coral and violet firework accents.
+- Floating confetti.
+- Decorative carnival lights.
+- Distant carnival rooftops and silhouettes.
+- A subtle suggestion of the Grand Countdown Plaza.
+- A warm luminous horizon.
+- Tiny celestial stars scattered through the atmosphere.
+
+The fireworks should be the main visual focus.
+
+The carnival environment should provide depth and context without competing with the sky.
+
+## 3. Fireworks Design
+
+Create several different fireworks bursts across the sky.
+
+Use a variety of shapes and sizes:
+
+- Large symmetrical champagne-gold fireworks.
+- Delicate starburst fireworks.
+- Coral-colored bursts.
+- Violet and turquoise spark-like bursts.
+- Small distant fireworks.
+- Fine falling spark trails.
+- Tiny glowing particles.
+
+The fireworks should look elegant, painterly, and celebratory.
+
+Avoid generic digital explosion effects.
+
+Use graceful curved trails and carefully arranged luminous points.
+
+Each firework burst should have a distinct shape.
+
+Keep sufficient dark sky visible between the bursts so the composition does not become overcrowded.
+
+## 4. Confetti and Floating Decorations
+
+Add a beautiful collection of floating celebration details:
+
+- Small paper confetti.
+- Delicate ribbon curls.
+- Tiny star-shaped confetti.
+- Champagne-colored sparkles.
+- Small decorative streamers.
+- A few floating celestial ornaments.
+- Tiny glowing particles.
+
+The confetti should feel like it is drifting through the carnival air.
+
+Avoid covering the entire scene with confetti.
+
+Maintain a balanced composition with clear visual breathing room.
+
+## 5. Carnival Landscape
+
+At the bottom portion of the composition, include a subtle illustrated carnival skyline.
+
+Possible elements:
+
+- The silhouette of the Grand Carnival Entrance.
+- A distant carousel roof.
+- A few colorful carnival tents.
+- Decorative lamp posts.
+- Small strings of carnival lights.
+- The outline of the Grand Countdown Plaza.
+- A distant clocktower silhouette.
+
+The architecture should be recognizable as part of the MIDNIGHT CARNIVAL universe.
+
+However, do not turn the image into a detailed map.
+
+The skyline is only an atmospheric supporting element.
+
+Keep the upper majority of the composition dedicated to the night sky and fireworks.
+
+## 6. Countdown-Friendly Composition
+
+This artwork will be integrated into a countdown website section.
+
+This is a critical layout requirement.
+
+Reserve a relatively calm, visually uncluttered region in the central area of the sky for the website to overlay a large countdown clock.
+
+The reserved region must:
+- Have a dark, relatively uniform background.
+- Avoid large fireworks directly behind it.
+- Avoid dense confetti.
+- Avoid highly detailed architectural elements.
+- Provide sufficient contrast for large ivory or champagne-colored typography.
+
+The countdown digits will be rendered by the website.
+
+Do not draw any countdown numbers into the image.
+
+Also leave some room for a short celebratory heading that will be inserted through code.
+
+## 7. Composition and Aspect Ratio
+
+Create a wide landscape illustration.
+
+Recommended aspect ratio: 16:9.
+
+Composition requirements:
+
+- Upper two-thirds primarily dedicated to the fireworks sky.
+- Lower portion dedicated to the carnival skyline.
+- Large fireworks distributed across the upper region.
+- A calm central sky area reserved for countdown overlay.
+- Balanced visual weight across both sides.
+- No important subject cropped at the edges.
+- Clear silhouettes and readable architectural details.
+
+The image must work as a desktop hero background and remain adaptable for responsive website layouts.
+
+Do not use a composition that only works as a square social-media post.
+
+## 8. Visual Style
+
+Follow the official MIDNIGHT CARNIVAL art direction:
+
+- Whimsical vintage storybook illustration.
+- Hand-painted 2D artwork.
+- Rich festive carnival atmosphere.
+- Elegant vintage poster inspiration.
+- Delicate ink outlines.
+- Soft painterly shading.
+- Layered illustrated lighting.
+- Subtle printed texture.
+- Beautifully controlled ornamental details.
+
+The scene should feel like a grand illustrated finale from a beautifully designed storybook.
+
+Avoid flat modern vector graphics.
+
+Avoid photorealistic fireworks photography.
+
+## 9. Official Color Palette
+
+Use the established MIDNIGHT CARNIVAL palette:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+Color guidance:
+
+- Sky: midnight blue and subtle violet.
+- Main fireworks: champagne, butter, and ivory.
+- Supporting fireworks: coral, turquoise, and violet.
+- Carnival lights: warm champagne and butter.
+- Carnival architecture: burgundy, ivory, and muted turquoise.
+
+Keep the overall atmosphere vibrant but elegant.
+
+Avoid introducing unrelated neon colors.
+
+## 10. Lighting and Atmosphere
+
+Create a powerful sense of celebration.
+
+Use:
+
+- Luminous firework trails.
+- Warm light reflecting on distant carnival structures.
+- Soft atmospheric glow.
+- Tiny illuminated particles.
+- Gentle light scattering.
+- Subtle depth between foreground and background.
+
+The scene should feel joyful, magical, and full of anticipation.
+
+Do not make the atmosphere gloomy or ominous.
+
+## 11. Optional Visual Detail — Year Transition
+
+The illustration should subtly communicate the transition into 2027 through visual symbolism.
+
+Possible details:
+
+- A radiant star appearing near the horizon.
+- A large elegant firework shaped like a star.
+- A subtle golden celestial arc.
+- A warm glow emerging behind the carnival skyline.
+
+However, do not include actual written years or countdown digits.
+
+The year will be displayed dynamically by the website.
+
+## 12. Technical and Integration Requirements
+
+- One complete celebration illustration.
+- Wide 16:9 composition.
+- High resolution.
+- Clear central countdown-safe area.
+- No embedded UI.
+- No text.
+- No numbers.
+- No logos.
+- No watermarks.
+- Suitable as a website hero background.
+- Visually balanced for responsive cropping.
+
+Keep important fireworks and skyline details away from the extreme edges so the image can be adapted to different screen ratios.
+
+## 13. Strict Exclusions
+
+Do not create:
+
+- Countdown digits.
+- The words Happy New Year.
+- The written year 2027.
+- A website screenshot.
+- A UI layout.
+- A countdown clock interface.
+- Human characters.
+- A mascot.
+- Pip.
+- A realistic photograph.
+- 3D rendering.
+- CGI.
+- Generic stock fireworks imagery.
+- Excessive neon lighting.
+- Horror or dark fantasy atmosphere.
+
+## 14. Final Objective
+
+Create the definitive MIDNIGHT CARNIVAL midnight celebration illustration.
+
+It should feel like the culmination of an entire magical evening: the carnival lights, the fireworks, the floating confetti, and the anticipation of a brand-new year.
+
+The image must be visually spectacular while remaining functional as a website countdown background.
+
+Remember: the website controls the actual countdown, music, animations, fireworks effects, and Happy New Year text. This image supplies the illustrated celebration atmosphere.

@@ -1,0 +1,192 @@
+# CELESTIAL HILL — EXTERIOR ARCHITECTURE ILLUSTRATION
+# MIDNIGHT CARNIVAL
+
+Create a highly detailed standalone exterior architectural illustration of CELESTIAL HILL, the observatory district of MIDNIGHT CARNIVAL.
+
+This destination sits on an elevated rocky and grassy hill within the carnival grounds.
+
+It is the home of THE 365TH STAR experience, where visitors discover fictional collectible stars, explore constellations, and visit a magical planetarium.
+
+The exterior must establish the observatory as one of the most recognizable landmarks in the entire carnival.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed MIDNIGHT CARNIVAL map.
+
+Preserve the observatory's recognizable position, elevated setting, and domed silhouette from the supplied map.
+
+## 02. DISTRICT IDENTITY
+
+Celestial Hill should feel:
+
+- Wonder-filled.
+- Quietly magical.
+- Curious.
+- Dreamlike.
+- Elegant.
+- Slightly mysterious.
+- Connected to the night sky.
+
+It should feel like an old-fashioned storybook observatory situated inside a whimsical travelling carnival.
+
+Avoid futuristic space-station architecture.
+
+## 03. MAIN OBSERVATORY ARCHITECTURE
+
+Create a beautiful circular or softly polygonal observatory building.
+
+The structure must include:
+
+- A warm ivory stone exterior.
+- A prominent midnight-blue domed roof.
+- Champagne-gold architectural trim.
+- Decorative arched windows.
+- Small ornamental columns.
+- Vintage wooden entrance doors.
+- A visible main entrance.
+- Elegant celestial relief decorations.
+
+The dome should be the main visual landmark.
+
+## 04. OBSERVATORY DOME
+
+Design a distinctive midnight-blue dome decorated with:
+
+- Small champagne-gold stars.
+- Delicate constellation motifs.
+- Fine gold ornamental lines.
+- A subtle crescent-moon detail.
+- A small golden finial at the top.
+
+The dome should look like an antique astronomical observatory rather than a modern planetarium.
+
+## 05. HILLTOP ENVIRONMENT
+
+Show the observatory sitting on an elevated grassy and rocky hill.
+
+Include:
+
+- A curved stone staircase.
+- A winding cobblestone path.
+- Small stone retaining walls.
+- Decorative flower clusters.
+- Storybook shrubs.
+- Small trees.
+- A few tiny golden ground lights.
+- Small decorative stone markers.
+
+The hill should feel naturally integrated into the carnival landscape.
+
+## 06. TELESCOPE LANDMARK
+
+Include a prominent antique brass telescope on a wooden tripod.
+
+Place it on a small viewing platform near the observatory.
+
+It should be recognizable and visually detailed.
+
+Use:
+
+- Antique brass.
+- Dark painted metal.
+- Warm wooden tripod legs.
+- Small gold decorative details.
+
+The telescope should look like a vintage astronomical instrument.
+
+## 07. SIDE GAZEBO
+
+Include a small decorative open-sided gazebo or viewing shelter on a lower section of the hill.
+
+Use:
+
+- Painted wooden supports.
+- A small decorative roof.
+- Champagne-gold trim.
+- Warm ivory details.
+- A few subtle celestial ornaments.
+
+Keep it secondary to the main observatory.
+
+## 08. LIGHTING
+
+Create a magical night-time hilltop atmosphere.
+
+Include:
+
+- Warm light from the observatory windows.
+- Small golden pathway lanterns.
+- Gentle dome illumination.
+- Subtle star reflections.
+- Soft ambient moonlight.
+
+The building must remain clearly visible against the midnight sky.
+
+## 09. ARCHITECTURAL DETAILS
+
+Include:
+
+- Antique stonework.
+- Painted wooden doors.
+- Curved decorative brackets.
+- Ornamental gold borders.
+- Arched windows.
+- Small celestial medallions.
+- Delicate star patterns.
+- Vintage lamp fixtures.
+
+Keep decorative details consistent with the MIDNIGHT CARNIVAL design system.
+
+## 10. MAIN SIGNAGE
+
+Include a clearly readable district sign:
+
+CELESTIAL HILL
+
+Integrate it naturally into a small vintage signboard near the main approach.
+
+Avoid additional random text.
+
+## 11. COMPOSITION AND CAMERA
+
+Use a slightly elevated three-quarter storybook view.
+
+Show the complete hilltop structure and enough surrounding terrain to communicate its elevation.
+
+The composition must include:
+
+- Main observatory.
+- Domed roof.
+- Telescope.
+- Winding staircase.
+- Main approach.
+- Side gazebo.
+- Surrounding vegetation.
+
+Do not crop the dome or important hill structures.
+
+## 12. OUTPUT REQUIREMENTS
+
+- One standalone exterior illustration.
+- Landscape orientation.
+- High resolution.
+- Complete hilltop composition.
+- Consistent hand-painted 2D style.
+- Clear architectural silhouette.
+- No collage.
+- No multiple alternate designs.
+
+## 13. STRICT RESTRICTIONS
+
+No people, characters, mascots, futuristic space architecture, science-fiction machinery, photorealism, 3D rendering, unrelated color palettes, or excessive fantasy effects.
+
+Do not turn the observatory into a castle.
+
+FINAL OBJECTIVE:
+
+Create the official exterior illustration of CELESTIAL HILL, featuring the recognizable midnight-blue observatory dome, antique brass telescope, elevated terrain, and winding staircase as a major landmark of MIDNIGHT CARNIVAL.

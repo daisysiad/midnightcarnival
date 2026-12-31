@@ -1,0 +1,206 @@
+# FORTUNE SQUARE — EXTERIOR ARCHITECTURE ILLUSTRATION
+# MIDNIGHT CARNIVAL
+
+Create a highly detailed standalone exterior architectural illustration of FORTUNE SQUARE, the fortune-telling and mysterious discovery district of MIDNIGHT CARNIVAL.
+
+This building complex houses three distinct visitor experiences:
+
+1. The Tarot Parlour.
+2. The Oracle Corner.
+3. The Fortune Machines.
+
+The exterior must visually communicate all three experiences while maintaining one cohesive architectural identity.
+
+## 01. MANDATORY REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed MIDNIGHT CARNIVAL map.
+
+Preserve the illustrated fortune district's placement and recognizable architectural character from the map.
+
+Do not redesign the overall carnival.
+
+## 01A. CHARACTER AND NAMING CONSISTENCY
+
+The Tarot Parlour is hosted by a tarot reader whose character identity is **REEVEINA YEMIMAVÉ**.
+
+Her visual appearance will be based on a separate character reference provided for the Tarot Parlour interior and character illustrations.
+
+For this exterior illustration:
+
+- Do not depict the tarot reader.
+- Do not use her personal name as the district's main signage.
+- Keep FORTUNE SQUARE as the official district name.
+- Treat the Tarot Parlour, Oracle Corner, and Fortune Machines as three equally established visitor experiences within one cohesive district.
+
+## 02. DISTRICT IDENTITY
+
+Fortune Square is mysterious, elegant, whimsical, and welcoming.
+
+Its visual identity combines:
+
+- Antique fortune-telling parlours.
+- Celestial decorative architecture.
+- Vintage travelling carnival booths.
+- Elegant ornamental woodwork.
+- Warm illuminated interiors.
+- Soft mystical atmosphere.
+
+It should feel magical without becoming gothic, frightening, or dark fantasy.
+
+## 03. ARCHITECTURAL COMPOSITION
+
+Create a cohesive fortune-telling pavilion complex with three distinguishable architectural sections.
+
+### CENTRAL TAROT PARLOUR
+
+A prominent rounded or circular vintage fortune-telling tent.
+
+It should feature:
+
+- Soft violet and burgundy canopy.
+- Champagne-gold ornamental edging.
+- Decorative scalloped fabric.
+- A prominent welcoming entrance.
+- A small crescent-moon emblem.
+- Warm glowing light visible through the entrance.
+- Ornamental tent supports.
+
+This should be the most recognizable structure in Fortune Square.
+
+### ORACLE CORNER
+
+A smaller but visually distinct architectural booth.
+
+Include:
+
+- An elegant arched entrance.
+- Painted wooden panels.
+- Champagne-gold decorative trim.
+- A small illuminated celestial emblem.
+- Soft turquoise, ivory, violet, and burgundy accents.
+
+It should feel like a separate discovery station within the same district.
+
+### FORTUNE MACHINES AREA
+
+Include a small cluster of two or more vintage fortune machine cabinets.
+
+Their exterior design should feature:
+
+- Painted wooden bodies.
+- Arched decorative glass fronts.
+- Small gold ornamental details.
+- Soft glowing internal illumination.
+- Vintage mechanical visual language.
+
+They should look like antique carnival curiosities, not modern vending machines.
+
+## 04. COLOR SYSTEM
+
+Use the official MIDNIGHT CARNIVAL palette.
+
+Emphasize:
+
+- Soft Violet.
+- Burgundy.
+- Champagne Gold.
+- Midnight Blue.
+- Warm Ivory.
+
+Use Coral Pink and Turquoise only as controlled accents.
+
+Do not introduce unrelated dominant colors.
+
+## 05. ARCHITECTURAL DETAILS
+
+Include:
+
+- Ornamental tent supports.
+- Painted wooden structural panels.
+- Vintage scalloped awnings.
+- Gold edging.
+- Small decorative finials.
+- Curved ornamental brackets.
+- Celestial motifs.
+- Small floral flourishes.
+- Elegant arched openings.
+
+The three architectural sections must share consistent decorative details.
+
+## 06. LIGHTING
+
+Create a soft, inviting magical nighttime atmosphere.
+
+Include:
+
+- Warm lanterns.
+- Small marquee bulbs.
+- Gentle golden light from within the Tarot Parlour.
+- Subtle illuminated details around the Oracle Corner.
+- Soft internal glow from the Fortune Machines.
+
+Avoid intense magical effects or excessive neon.
+
+## 07. SIGNAGE
+
+The main district sign must read exactly:
+
+FORTUNE SQUARE
+
+Where possible, include three smaller signs:
+
+TAROT PARLOUR
+
+ORACLE CORNER
+
+FORTUNE MACHINES
+
+Keep typography restrained and readable.
+
+Do not generate random writing or additional fake labels.
+
+## 08. ENVIRONMENT
+
+Include a modest cobblestone plaza, small flower beds, a few ornamental planters, vintage lanterns, and subtle decorative bunting.
+
+Leave sufficient open ground around the three structures.
+
+Do not recreate the full park.
+
+## 09. COMPOSITION
+
+Show the complete Fortune Square exterior as a standalone architectural scene.
+
+Use a slightly elevated three-quarter storybook perspective consistent with the map.
+
+All three experiences must be visually distinguishable.
+
+The Tarot Parlour should be the central focal point.
+
+The Oracle Corner and Fortune Machines must remain visible without competing excessively with the main tent.
+
+## 10. OUTPUT
+
+- One standalone exterior illustration.
+- Landscape orientation.
+- High resolution.
+- Complete architecture.
+- Clear visual hierarchy.
+- Hand-painted 2D storybook illustration.
+- No collage.
+- No alternate versions.
+
+## 11. STRICT RESTRICTIONS
+
+No people, characters, mascots, horror elements, modern storefronts, futuristic machinery, photorealism, 3D rendering, unrelated colors, or excessive environmental scenery.
+
+Do not depict individual tarot cards or oracle card illustrations here.
+
+FINAL OBJECTIVE:
+
+Create the official exterior architecture of FORTUNE SQUARE, clearly communicating the three experiences housed within it while maintaining the exact visual identity of MIDNIGHT CARNIVAL.

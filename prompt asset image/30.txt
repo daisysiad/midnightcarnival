@@ -1,0 +1,191 @@
+# 30 — THE 365TH STAR MASTER ILLUSTRATION
+**Filename:** `30_365th_star_master_illustration.png`
+
+Create one original, high-quality master illustration for THE 365TH STAR, a major celestial attraction inside MIDNIGHT CARNIVAL.
+
+This artwork will serve as the primary visual identity of the entire 365th Star collection.
+
+It must be recognizable, visually memorable, and reusable across multiple website sections.
+
+## 1. Project Context
+
+THE 365TH STAR is a fictional celestial discovery experience within MIDNIGHT CARNIVAL.
+
+Visitors can discover special stars through:
+- Star Finder.
+- Random Discovery.
+- Personal Discovery.
+- Choose Your Number.
+- Hidden Constellation.
+- Star Archive.
+- Constellation Room.
+- Cosmic Message.
+- Planetarium.
+- Shooting Star Wish.
+
+The website will contain 365 unique fictional star entries.
+
+Each entry will have its own:
+- Identification number.
+- Original star name.
+- Classification.
+- Symbolic color.
+- Constellation group.
+- Personal message.
+- Optional fun fact or discovery detail.
+
+These 365 entries will be created as website data.
+
+**Do not generate 365 separate star illustrations.**
+
+This prompt is only for the primary master illustration.
+
+## 2. Main Subject
+
+Create one extraordinary celestial star as the central subject.
+
+The star should feel:
+- Magical.
+- Radiant.
+- Whimsical.
+- Curious.
+- Gentle.
+- Slightly mysterious.
+- Full of possibility.
+
+It should look like a rare discovery from an enchanted storybook universe.
+
+The star must have a distinctive silhouette and recognizable visual identity.
+
+It can feature multiple delicate points, layered luminous shapes, and intricate internal patterns.
+
+However, it must remain a celestial object rather than a character.
+
+Do not give it a face, eyes, mouth, arms, legs, or anthropomorphic expressions.
+
+## 3. Illustration Composition
+
+Create a polished central illustration with one dominant star.
+
+Surround it with a small number of carefully arranged celestial details:
+- Tiny orbiting stars.
+- Small sparkles.
+- Delicate constellation lines.
+- A subtle crescent moon.
+- Fine celestial dust.
+- A few small decorative particles.
+
+The central star must remain the unmistakable focal point.
+
+Avoid filling the entire composition with random stars.
+
+The surrounding elements should create a sense of wonder and scale without distracting from the main subject.
+
+## 4. Visual Style
+
+Follow the MIDNIGHT CARNIVAL master art direction:
+
+- Whimsical vintage storybook illustration.
+- Hand-painted 2D artwork.
+- Refined vintage print details.
+- Soft painterly shading.
+- Delicate ink outlines.
+- Layered decorative textures.
+- Gentle luminous highlights.
+- Rich but controlled color transitions.
+
+The artwork should look like an illustration from an expensive, beautifully printed vintage storybook.
+
+Do not make it look like a generic children's cartoon, flat emoji, or modern app icon.
+
+## 5. Color Palette
+
+Use the official MIDNIGHT CARNIVAL palette:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+For the central star, prioritize champagne, butter, and warm ivory highlights.
+
+Use violet, midnight blue, turquoise, and burgundy for supporting celestial details.
+
+The star should remain visually distinguishable against both light and dark website backgrounds.
+
+## 6. Lighting and Atmosphere
+
+Use a soft celestial glow around the central star.
+
+The light should feel magical and atmospheric rather than like a harsh neon effect.
+
+Include:
+- Subtle inner radiance.
+- Soft layered highlights.
+- Gentle luminous particles.
+- Delicate surrounding light.
+
+Keep the outer silhouette clear.
+
+The glow must not become so large or blurry that it makes the illustration difficult to crop.
+
+## 7. Background and Asset Isolation
+
+Create the illustration as an isolated visual asset.
+
+- Use a plain solid ivory background.
+- Center the main star.
+- Leave generous empty margins.
+- Keep all surrounding decorative elements inside a clear composition boundary.
+- Do not include a complete night sky, landscape, building, observatory, or room.
+- Do not include a large rectangular frame.
+- Do not include any typography.
+
+The illustration must be easy to separate from its background during asset preparation.
+
+## 8. Reusability Requirements
+
+This master illustration may be used in:
+- The 365th Star landing section.
+- Star Finder introduction.
+- Star Archive decoration.
+- Cosmic Message screens.
+- Discovery results.
+- Star collection keepsakes.
+- Loading and transition scenes.
+
+Therefore, its silhouette must remain clear when displayed at different sizes.
+
+Do not place essential details too close to the edges.
+
+Do not include text, star names, numbers, or labels.
+
+## 9. Strict Exclusions
+
+Do not create:
+- 365 different stars.
+- A sheet of star icons.
+- Multiple alternative main stars.
+- A constellation collection.
+- A mascot or anthropomorphic star.
+- A human character.
+- A tarot card.
+- A fortune-telling object.
+- A complete observatory scene.
+- Photorealistic astronomy.
+- 3D rendering.
+- CGI.
+- Generic emoji-like artwork.
+- Watermarks or signatures.
+
+## 10. Final Objective
+
+Create one iconic celestial illustration that represents the entire THE 365TH STAR experience.
+
+It should feel like the visual heart of a magical midnight carnival: distinctive, beautiful, whimsical, and rich in possibility.
+
+The 365 individual star identities and messages will be generated separately through website data, not through additional illustrations.

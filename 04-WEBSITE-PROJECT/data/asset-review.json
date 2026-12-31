@@ -1,0 +1,827 @@
+{
+  "project": "MIDNIGHT CARNIVAL",
+  "pipeline_version": "3.0.0-production-shape-aware",
+  "total_flagged": 41,
+  "items": [
+    {
+      "id": "02_dividers_01",
+      "source_num": "02",
+      "original_filename": "01_VISUAL_IDENTITY/02_color_material_ornament_sheet.png",
+      "extracted_filename": "public/assets/extracted/ornaments/dividers/02_dividers_01.png",
+      "source_coordinates": {
+        "x": 2057,
+        "y": 1026,
+        "w": 353,
+        "h": 54
+      },
+      "dimensions": {
+        "w": 353,
+        "h": 54
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "02_dividers_02",
+      "source_num": "02",
+      "original_filename": "01_VISUAL_IDENTITY/02_color_material_ornament_sheet.png",
+      "extracted_filename": "public/assets/extracted/ornaments/dividers/02_dividers_02.png",
+      "source_coordinates": {
+        "x": 2058,
+        "y": 1109,
+        "w": 352,
+        "h": 54
+      },
+      "dimensions": {
+        "w": 352,
+        "h": 54
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "02_dividers_03",
+      "source_num": "02",
+      "original_filename": "01_VISUAL_IDENTITY/02_color_material_ornament_sheet.png",
+      "extracted_filename": "public/assets/extracted/ornaments/dividers/02_dividers_03.png",
+      "source_coordinates": {
+        "x": 2056,
+        "y": 1189,
+        "w": 354,
+        "h": 60
+      },
+      "dimensions": {
+        "w": 354,
+        "h": 60
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "02_dividers_04",
+      "source_num": "02",
+      "original_filename": "01_VISUAL_IDENTITY/02_color_material_ornament_sheet.png",
+      "extracted_filename": "public/assets/extracted/ornaments/dividers/02_dividers_04.png",
+      "source_coordinates": {
+        "x": 2056,
+        "y": 1267,
+        "w": 354,
+        "h": 70
+      },
+      "dimensions": {
+        "w": 354,
+        "h": 70
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "02_dividers_05",
+      "source_num": "02",
+      "original_filename": "01_VISUAL_IDENTITY/02_color_material_ornament_sheet.png",
+      "extracted_filename": "public/assets/extracted/ornaments/dividers/02_dividers_05.png",
+      "source_coordinates": {
+        "x": 2058,
+        "y": 1352,
+        "w": 352,
+        "h": 57
+      },
+      "dimensions": {
+        "w": 352,
+        "h": 57
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "02_dividers_07",
+      "source_num": "02",
+      "original_filename": "01_VISUAL_IDENTITY/02_color_material_ornament_sheet.png",
+      "extracted_filename": "public/assets/extracted/ornaments/dividers/02_dividers_07.png",
+      "source_coordinates": {
+        "x": 2536,
+        "y": 1039,
+        "w": 44,
+        "h": 365
+      },
+      "dimensions": {
+        "w": 44,
+        "h": 365
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "03_lighting_16",
+      "source_num": "03",
+      "original_filename": "01_VISUAL_IDENTITY/03_reusable_carnival_decorative_asset_collection.png",
+      "extracted_filename": "public/assets/extracted/decorations/lighting/03_lighting_16.png",
+      "source_coordinates": {
+        "x": 1179,
+        "y": 769,
+        "w": 133,
+        "h": 113
+      },
+      "dimensions": {
+        "w": 133,
+        "h": 113
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "03_clouds_03",
+      "source_num": "03",
+      "original_filename": "01_VISUAL_IDENTITY/03_reusable_carnival_decorative_asset_collection.png",
+      "extracted_filename": "public/assets/extracted/decorations/clouds/03_clouds_03.png",
+      "source_coordinates": {
+        "x": 136,
+        "y": 1150,
+        "w": 222,
+        "h": 118
+      },
+      "dimensions": {
+        "w": 222,
+        "h": 118
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "03_vintage_blanks_15",
+      "source_num": "03",
+      "original_filename": "01_VISUAL_IDENTITY/03_reusable_carnival_decorative_asset_collection.png",
+      "extracted_filename": "public/assets/extracted/decorations/vintage_blanks/03_vintage_blanks_15.png",
+      "source_coordinates": {
+        "x": 1202,
+        "y": 1299,
+        "w": 110,
+        "h": 114
+      },
+      "dimensions": {
+        "w": 110,
+        "h": 114
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "03_ui_accents_05",
+      "source_num": "03",
+      "original_filename": "01_VISUAL_IDENTITY/03_reusable_carnival_decorative_asset_collection.png",
+      "extracted_filename": "public/assets/extracted/decorations/ui_accents/03_ui_accents_05.png",
+      "source_coordinates": {
+        "x": 1872,
+        "y": 1079,
+        "w": 74,
+        "h": 29
+      },
+      "dimensions": {
+        "w": 74,
+        "h": 29
+      },
+      "flags": [
+        "small_crop_verify"
+      ],
+      "recommendation": "Small silhouette; confirm intentional icon and not stray fragment."
+    },
+    {
+      "id": "03_ui_accents_07",
+      "source_num": "03",
+      "original_filename": "01_VISUAL_IDENTITY/03_reusable_carnival_decorative_asset_collection.png",
+      "extracted_filename": "public/assets/extracted/decorations/ui_accents/03_ui_accents_07.png",
+      "source_coordinates": {
+        "x": 1411,
+        "y": 1134,
+        "w": 184,
+        "h": 29
+      },
+      "dimensions": {
+        "w": 184,
+        "h": 29
+      },
+      "flags": [
+        "small_crop_verify"
+      ],
+      "recommendation": "Small silhouette; confirm intentional icon and not stray fragment."
+    },
+    {
+      "id": "03_ui_accents_14",
+      "source_num": "03",
+      "original_filename": "01_VISUAL_IDENTITY/03_reusable_carnival_decorative_asset_collection.png",
+      "extracted_filename": "public/assets/extracted/decorations/ui_accents/03_ui_accents_14.png",
+      "source_coordinates": {
+        "x": 1653,
+        "y": 1306,
+        "w": 33,
+        "h": 40
+      },
+      "dimensions": {
+        "w": 33,
+        "h": 40
+      },
+      "flags": [
+        "small_crop_verify"
+      ],
+      "recommendation": "Small silhouette; confirm intentional icon and not stray fragment."
+    },
+    {
+      "id": "03_combinations_10",
+      "source_num": "03",
+      "original_filename": "01_VISUAL_IDENTITY/03_reusable_carnival_decorative_asset_collection.png",
+      "extracted_filename": "public/assets/extracted/decorations/combinations/03_combinations_10.png",
+      "source_coordinates": {
+        "x": 2424,
+        "y": 1340,
+        "w": 160,
+        "h": 70
+      },
+      "dimensions": {
+        "w": 160,
+        "h": 70
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "06_empty_plaques_12",
+      "source_num": "06",
+      "original_filename": "02_ENTRANCE_AND_MAP/06_carnival_signage_asset_sheet.png",
+      "extracted_filename": "public/assets/extracted/signage/empty_plaques/06_empty_plaques_12.png",
+      "source_coordinates": {
+        "x": 1528,
+        "y": 1300,
+        "w": 210,
+        "h": 118
+      },
+      "dimensions": {
+        "w": 210,
+        "h": 118
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "06_numbers_symbols_11",
+      "source_num": "06",
+      "original_filename": "02_ENTRANCE_AND_MAP/06_carnival_signage_asset_sheet.png",
+      "extracted_filename": "public/assets/extracted/signage/numbers_symbols/06_numbers_symbols_11.png",
+      "source_coordinates": {
+        "x": 1859,
+        "y": 1147,
+        "w": 20,
+        "h": 50
+      },
+      "dimensions": {
+        "w": 20,
+        "h": 50
+      },
+      "flags": [
+        "small_crop_verify"
+      ],
+      "recommendation": "Small silhouette; confirm intentional icon and not stray fragment."
+    },
+    {
+      "id": "06_numbers_symbols_12",
+      "source_num": "06",
+      "original_filename": "02_ENTRANCE_AND_MAP/06_carnival_signage_asset_sheet.png",
+      "extracted_filename": "public/assets/extracted/signage/numbers_symbols/06_numbers_symbols_12.png",
+      "source_coordinates": {
+        "x": 1895,
+        "y": 1147,
+        "w": 33,
+        "h": 50
+      },
+      "dimensions": {
+        "w": 33,
+        "h": 50
+      },
+      "flags": [
+        "small_crop_verify"
+      ],
+      "recommendation": "Small silhouette; confirm intentional icon and not stray fragment."
+    },
+    {
+      "id": "06_numbers_symbols_27",
+      "source_num": "06",
+      "original_filename": "02_ENTRANCE_AND_MAP/06_carnival_signage_asset_sheet.png",
+      "extracted_filename": "public/assets/extracted/signage/numbers_symbols/06_numbers_symbols_27.png",
+      "source_coordinates": {
+        "x": 2143,
+        "y": 1236,
+        "w": 33,
+        "h": 56
+      },
+      "dimensions": {
+        "w": 33,
+        "h": 56
+      },
+      "flags": [
+        "small_crop_verify"
+      ],
+      "recommendation": "Small silhouette; confirm intentional icon and not stray fragment."
+    },
+    {
+      "id": "22_balls_02",
+      "source_num": "22",
+      "original_filename": "05_GAME_ASSETS/22_toss_knockdown_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_toss_knockdown/balls/22_balls_02.png",
+      "source_coordinates": {
+        "x": 2239,
+        "y": 476,
+        "w": 129,
+        "h": 129
+      },
+      "dimensions": {
+        "w": 129,
+        "h": 129
+      },
+      "flags": [
+        "overlapping_cluster_in_source_art"
+      ],
+      "recommendation": "Original illustration paints teal & coral striped balls physically overlapping; kept intact rather than fabricating occluded pixels."
+    },
+    {
+      "id": "22_balls_04",
+      "source_num": "22",
+      "original_filename": "05_GAME_ASSETS/22_toss_knockdown_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_toss_knockdown/balls/22_balls_04.png",
+      "source_coordinates": {
+        "x": 2368,
+        "y": 478,
+        "w": 199,
+        "h": 161
+      },
+      "dimensions": {
+        "w": 199,
+        "h": 161
+      },
+      "flags": [
+        "overlapping_cluster_in_source_art"
+      ],
+      "recommendation": "Original illustration paints two red-star balls physically overlapping; kept intact rather than slicing through back ball."
+    },
+    {
+      "id": "22_balls_05",
+      "source_num": "22",
+      "original_filename": "05_GAME_ASSETS/22_toss_knockdown_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_toss_knockdown/balls/22_balls_05.png",
+      "source_coordinates": {
+        "x": 1852,
+        "y": 700,
+        "w": 217,
+        "h": 153
+      },
+      "dimensions": {
+        "w": 217,
+        "h": 153
+      },
+      "flags": [
+        "overlapping_cluster_in_source_art"
+      ],
+      "recommendation": "Original illustration paints burgundy & teal wooden balls physically overlapping; kept intact as paired cluster."
+    },
+    {
+      "id": "22_balls_08",
+      "source_num": "22",
+      "original_filename": "05_GAME_ASSETS/22_toss_knockdown_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_toss_knockdown/balls/22_balls_08.png",
+      "source_coordinates": {
+        "x": 2371,
+        "y": 695,
+        "w": 203,
+        "h": 158
+      },
+      "dimensions": {
+        "w": 203,
+        "h": 158
+      },
+      "flags": [
+        "overlapping_cluster_in_source_art"
+      ],
+      "recommendation": "Original illustration paints two stitched fabric balls physically overlapping; kept intact as paired cluster."
+    },
+    {
+      "id": "22_props_03",
+      "source_num": "22",
+      "original_filename": "05_GAME_ASSETS/22_toss_knockdown_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_toss_knockdown/props/22_props_03.png",
+      "source_coordinates": {
+        "x": 2105,
+        "y": 1029,
+        "w": 215,
+        "h": 159
+      },
+      "dimensions": {
+        "w": 215,
+        "h": 159
+      },
+      "flags": [
+        "overlapping_cluster_in_source_art"
+      ],
+      "recommendation": "Original illustration paints 3 stacked Game Tokens physically overlapping; kept intact as a coin stack cluster."
+    },
+    {
+      "id": "23_balloons_03",
+      "source_num": "23",
+      "original_filename": "05_GAME_ASSETS/23_pop_hit_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_pop_hit/balloons/23_balloons_03.png",
+      "source_coordinates": {
+        "x": 750,
+        "y": 498,
+        "w": 130,
+        "h": 291
+      },
+      "dimensions": {
+        "w": 130,
+        "h": 291
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "23_popped_states_04",
+      "source_num": "23",
+      "original_filename": "05_GAME_ASSETS/23_pop_hit_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_pop_hit/popped_states/23_popped_states_04.png",
+      "source_coordinates": {
+        "x": 1626,
+        "y": 503,
+        "w": 32,
+        "h": 234
+      },
+      "dimensions": {
+        "w": 32,
+        "h": 234
+      },
+      "flags": [
+        "small_crop_verify"
+      ],
+      "recommendation": "Small silhouette; confirm intentional icon and not stray fragment."
+    },
+    {
+      "id": "23_shooting_stars_04",
+      "source_num": "23",
+      "original_filename": "05_GAME_ASSETS/23_pop_hit_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_pop_hit/shooting_stars/23_shooting_stars_04.png",
+      "source_coordinates": {
+        "x": 1171,
+        "y": 1032,
+        "w": 141,
+        "h": 153
+      },
+      "dimensions": {
+        "w": 141,
+        "h": 153
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "24_mystery_boxes_03",
+      "source_num": "24",
+      "original_filename": "05_GAME_ASSETS/24_cards_dice_chance_assets.png",
+      "extracted_filename": "public/assets/extracted/games_cards_dice_chance/mystery_boxes/24_mystery_boxes_03.png",
+      "source_coordinates": {
+        "x": 2421,
+        "y": 501,
+        "w": 163,
+        "h": 155
+      },
+      "dimensions": {
+        "w": 163,
+        "h": 155
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "24_miniature_doors_06",
+      "source_num": "24",
+      "original_filename": "05_GAME_ASSETS/24_cards_dice_chance_assets.png",
+      "extracted_filename": "public/assets/extracted/games_cards_dice_chance/miniature_doors/24_miniature_doors_06.png",
+      "source_coordinates": {
+        "x": 331,
+        "y": 1227,
+        "w": 123,
+        "h": 191
+      },
+      "dimensions": {
+        "w": 123,
+        "h": 191
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "24_miniature_doors_07",
+      "source_num": "24",
+      "original_filename": "05_GAME_ASSETS/24_cards_dice_chance_assets.png",
+      "extracted_filename": "public/assets/extracted/games_cards_dice_chance/miniature_doors/24_miniature_doors_07.png",
+      "source_coordinates": {
+        "x": 475,
+        "y": 1227,
+        "w": 165,
+        "h": 191
+      },
+      "dimensions": {
+        "w": 165,
+        "h": 191
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "24_fortune_wheel_02",
+      "source_num": "24",
+      "original_filename": "05_GAME_ASSETS/24_cards_dice_chance_assets.png",
+      "extracted_filename": "public/assets/extracted/games_cards_dice_chance/fortune_wheel/24_fortune_wheel_02.png",
+      "source_coordinates": {
+        "x": 779,
+        "y": 1022,
+        "w": 269,
+        "h": 283
+      },
+      "dimensions": {
+        "w": 269,
+        "h": 283
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "25_memory_symbols_15",
+      "source_num": "25",
+      "original_filename": "05_GAME_ASSETS/25_puzzle_memory_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_puzzle_memory/memory_symbols/25_memory_symbols_15.png",
+      "source_coordinates": {
+        "x": 138,
+        "y": 740,
+        "w": 98,
+        "h": 121
+      },
+      "dimensions": {
+        "w": 98,
+        "h": 121
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "25_sequence_symbols_01",
+      "source_num": "25",
+      "original_filename": "05_GAME_ASSETS/25_puzzle_memory_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_puzzle_memory/sequence_symbols/25_sequence_symbols_01.png",
+      "source_coordinates": {
+        "x": 774,
+        "y": 1162,
+        "w": 59,
+        "h": 62
+      },
+      "dimensions": {
+        "w": 59,
+        "h": 62
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "25_sequence_symbols_09",
+      "source_num": "25",
+      "original_filename": "05_GAME_ASSETS/25_puzzle_memory_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_puzzle_memory/sequence_symbols/25_sequence_symbols_09.png",
+      "source_coordinates": {
+        "x": 1250,
+        "y": 1162,
+        "w": 60,
+        "h": 62
+      },
+      "dimensions": {
+        "w": 60,
+        "h": 62
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "25_sequence_symbols_22",
+      "source_num": "25",
+      "original_filename": "05_GAME_ASSETS/25_puzzle_memory_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_puzzle_memory/sequence_symbols/25_sequence_symbols_22.png",
+      "source_coordinates": {
+        "x": 1243,
+        "y": 1340,
+        "w": 67,
+        "h": 53
+      },
+      "dimensions": {
+        "w": 67,
+        "h": 53
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "26_clocks_timers_08",
+      "source_num": "26",
+      "original_filename": "05_GAME_ASSETS/26_reflex_timing_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_reflex_timing/clocks_timers/26_clocks_timers_08.png",
+      "source_coordinates": {
+        "x": 1836,
+        "y": 703,
+        "w": 30,
+        "h": 147
+      },
+      "dimensions": {
+        "w": 30,
+        "h": 147
+      },
+      "flags": [
+        "small_crop_verify"
+      ],
+      "recommendation": "Small silhouette; confirm intentional icon and not stray fragment."
+    },
+    {
+      "id": "26_clocks_timers_09",
+      "source_num": "26",
+      "original_filename": "05_GAME_ASSETS/26_reflex_timing_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_reflex_timing/clocks_timers/26_clocks_timers_09.png",
+      "source_coordinates": {
+        "x": 1874,
+        "y": 736,
+        "w": 29,
+        "h": 113
+      },
+      "dimensions": {
+        "w": 29,
+        "h": 113
+      },
+      "flags": [
+        "small_crop_verify"
+      ],
+      "recommendation": "Small silhouette; confirm intentional icon and not stray fragment."
+    },
+    {
+      "id": "26_mechanical_controls_11",
+      "source_num": "26",
+      "original_filename": "05_GAME_ASSETS/26_reflex_timing_game_assets.png",
+      "extracted_filename": "public/assets/extracted/games_reflex_timing/mechanical_controls/26_mechanical_controls_11.png",
+      "source_coordinates": {
+        "x": 1795,
+        "y": 1279,
+        "w": 153,
+        "h": 99
+      },
+      "dimensions": {
+        "w": 153,
+        "h": 99
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "27_score_counters_04",
+      "source_num": "27",
+      "original_filename": "05_GAME_ASSETS/27_arcade_game_machine_asset_sheet.png",
+      "extracted_filename": "public/assets/extracted/games_arcade_machines/score_counters/27_score_counters_04.png",
+      "source_coordinates": {
+        "x": 557,
+        "y": 1073,
+        "w": 117,
+        "h": 73
+      },
+      "dimensions": {
+        "w": 117,
+        "h": 73
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "27_score_counters_07",
+      "source_num": "27",
+      "original_filename": "05_GAME_ASSETS/27_arcade_game_machine_asset_sheet.png",
+      "extracted_filename": "public/assets/extracted/games_arcade_machines/score_counters/27_score_counters_07.png",
+      "source_coordinates": {
+        "x": 134,
+        "y": 1281,
+        "w": 138,
+        "h": 74
+      },
+      "dimensions": {
+        "w": 138,
+        "h": 74
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "27_structural_bases_08",
+      "source_num": "27",
+      "original_filename": "05_GAME_ASSETS/27_arcade_game_machine_asset_sheet.png",
+      "extracted_filename": "public/assets/extracted/games_arcade_machines/structural_bases/27_structural_bases_08.png",
+      "source_coordinates": {
+        "x": 1168,
+        "y": 1275,
+        "w": 144,
+        "h": 102
+      },
+      "dimensions": {
+        "w": 144,
+        "h": 102
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "27_decorative_trims_08",
+      "source_num": "27",
+      "original_filename": "05_GAME_ASSETS/27_arcade_game_machine_asset_sheet.png",
+      "extracted_filename": "public/assets/extracted/games_arcade_machines/decorative_trims/27_decorative_trims_08.png",
+      "source_coordinates": {
+        "x": 1814,
+        "y": 1255,
+        "w": 134,
+        "h": 127
+      },
+      "dimensions": {
+        "w": 134,
+        "h": 127
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    },
+    {
+      "id": "27_booth_accessories_08",
+      "source_num": "27",
+      "original_filename": "05_GAME_ASSETS/27_arcade_game_machine_asset_sheet.png",
+      "extracted_filename": "public/assets/extracted/games_arcade_machines/booth_accessories/27_booth_accessories_08.png",
+      "source_coordinates": {
+        "x": 2472,
+        "y": 1254,
+        "w": 112,
+        "h": 119
+      },
+      "dimensions": {
+        "w": 112,
+        "h": 119
+      },
+      "flags": [
+        "touches_panel_edge"
+      ],
+      "recommendation": "Silhouette touched panel edge; confirm no artwork clipping."
+    }
+  ]
+}

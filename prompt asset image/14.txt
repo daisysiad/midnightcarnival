@@ -1,0 +1,203 @@
+# PRIZE CORNER — INTERIOR ENVIRONMENT ILLUSTRATION
+# MIDNIGHT CARNIVAL
+
+Create a richly detailed standalone interior illustration of PRIZE CORNER, the souvenir and collectible pavilion inside MIDNIGHT CARNIVAL.
+
+This environment is where visitors explore and collect digital carnival keepsakes, decorative memorabilia, collectible badges, special tickets, ribbons, and other souvenir items.
+
+The interior must feel like a charming vintage carnival treasure shop.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed MIDNIGHT CARNIVAL map.
+- `13_prize_corner_building.png`, once generated.
+
+Preserve the exterior building's architectural identity.
+
+## 02. INTERIOR IDENTITY
+
+The interior should feel:
+
+- Cheerful.
+- Whimsical.
+- Colorful.
+- Nostalgic.
+- Carefully curated.
+- Festive.
+- Welcoming.
+
+It should resemble a vintage souvenir pavilion filled with beautiful collectible objects.
+
+Avoid modern department-store shelving or generic retail interiors.
+
+## 03. SPATIAL ORGANIZATION
+
+Organize the interior into several visually distinct display areas.
+
+### CENTRAL SOUVENIR COUNTER
+
+Create a prominent central wooden counter.
+
+Include:
+
+- Painted ivory counter panels.
+- Turquoise decorative trim.
+- Champagne-gold edging.
+- Small ornamental star details.
+- A clean central display surface.
+
+### CARNIVAL COLLECTIBLES WALL
+
+Create a display wall featuring:
+
+- Decorative visitor badges.
+- Collectible stamps.
+- Ribbon awards.
+- Special admission tickets.
+- Small ornamental medals.
+- Vintage carnival emblems.
+
+Arrange these objects neatly.
+
+### DIGITAL SOUVENIR DISPLAY
+
+Include a dedicated presentation area with:
+
+- Decorative postcard frames.
+- Souvenir certificate frames.
+- Keepsake display boards.
+- Small framed illustrations.
+- Decorative memory-card examples.
+
+Do not insert readable personal information or actual visitor names.
+
+### MYSTERY COLLECTION DISPLAY
+
+Create a smaller display cabinet containing:
+
+- Closed decorative boxes.
+- Mystery envelopes.
+- Special collectible tickets.
+- Ornamental sealed packages.
+- Small surprise containers.
+
+These should look like mysterious carnival collectibles.
+
+## 04. DISPLAY FURNITURE
+
+Include:
+
+- Vintage wooden shelves.
+- Small display cabinets.
+- Glass-fronted collectible cases.
+- Ornamental wall shelves.
+- Decorative wooden drawers.
+- Small presentation stands.
+- A few tiered display platforms.
+
+All furniture should belong to the same architectural family.
+
+## 05. COLOR AND MATERIALS
+
+Use the established palette.
+
+Emphasize:
+
+- Turquoise.
+- Warm Ivory.
+- Burgundy.
+- Champagne Gold.
+- Butter Cream.
+- Coral Pink.
+
+Use painted wood, vintage paper, decorative enamel, soft fabric, and antique gold accents.
+
+Avoid overly glossy surfaces.
+
+## 06. CEILING AND WALL DETAILS
+
+Include:
+
+- Painted wooden ceiling panels.
+- Warm ivory wall surfaces.
+- Decorative striped fabric sections.
+- Champagne-gold ornamental borders.
+- Small hanging ribbons.
+- Celestial motifs.
+- Vintage framed decorative artwork.
+- Small hanging lanterns.
+
+Maintain a visually balanced interior.
+
+## 07. LIGHTING
+
+Use warm, inviting illumination.
+
+Include:
+
+- Hanging vintage lamps.
+- Small display-case lights.
+- Warm counter illumination.
+- Decorative marquee bulbs.
+- Soft golden ambient light.
+
+Make all display areas clearly visible.
+
+## 08. COMPOSITION
+
+Use a slightly elevated three-quarter interior view.
+
+Show:
+
+- Central counter.
+- Collectible wall.
+- Souvenir display shelves.
+- Mystery collection cabinet.
+- Ceiling.
+- Main entrance.
+
+The composition should feel like a complete, explorable souvenir pavilion.
+
+Leave some open space between the display furniture.
+
+Do not allow every surface to become crowded with objects.
+
+## 09. DIGITAL IMPLEMENTATION COMPATIBILITY
+
+The interior will serve as the visual environment for an interactive digital souvenir collection.
+
+Preserve clean visual areas where the website can overlay:
+
+- Souvenir information.
+- Collection descriptions.
+- Preview panels.
+- Collect buttons.
+- Digital keepsake displays.
+- Download actions.
+
+These are website interface elements and must not be painted into the environment.
+
+Do not generate fake buttons, prices, or readable item descriptions.
+
+## 10. OUTPUT REQUIREMENTS
+
+- One complete interior illustration.
+- Landscape orientation.
+- High resolution.
+- Consistent hand-painted 2D storybook rendering.
+- Clearly organized display areas.
+- No collage.
+- No multiple alternate interiors.
+
+## 11. STRICT RESTRICTIONS
+
+No people, characters, mascots, modern retail furniture, shopping mall architecture, photorealism, 3D rendering, futuristic interface elements, random text, or unrelated visual styles.
+
+FINAL OBJECTIVE:
+
+Create the official PRIZE CORNER interior, a charming vintage souvenir pavilion with distinct collectible, keepsake, and mystery displays, ready to serve as the visual environment for the interactive digital souvenir shop.

@@ -1,0 +1,18 @@
+{
+  "name": "midnight-carnival",
+  "version": "1.0.0",
+  "description": "MIDNIGHT CARNIVAL — Where the Night Becomes a Little More Magical. Interactive New Year's Eve 2026-2027 digital carnival built with vanilla HTML, CSS, and JavaScript.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "validate": "node scripts/validate-production.mjs",
+    "slice-assets": "python scripts/slice-assets.py",
+    "slice-assets:force": "python scripts/slice-assets.py --force",
+    "build-previews": "python scripts/build-asset-previews.py",
+    "assets:all": "python scripts/slice-assets.py && python scripts/build-asset-previews.py"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

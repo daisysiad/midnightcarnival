@@ -1,0 +1,180 @@
+/* ==========================================================================
+   MIDNIGHT CARNIVAL — Interactive Illustrated Grand Carnival Map
+   Transparent hotspots aligned pixel-for-pixel over the 7 printed ribbons on
+   05_illustrated_carnival_map.webp (natural 3:2 coordinate space).
+   ========================================================================== */
+
+.map-page {
+  padding-block: var(--space-4) var(--space-6);
+}
+
+.map-top-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  margin-bottom: var(--space-3);
+}
+
+.map-top-note__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 1.8vw, 1.55rem);
+  color: var(--color-butter);
+  letter-spacing: 0.04em;
+}
+
+.map-top-note__cue {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-sm);
+  color: var(--color-ink-light-muted);
+}
+
+.map-viewport-scroll {
+  position: relative;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+/* Shared coordinate space: overlay & <img> lock identically to 3:2 aspect ratio */
+.map-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  line-height: 0;
+}
+
+.map-stage__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: fill; /* Safe because parent .map-stage enforces exact natural 3:2 ratio */
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.map-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+}
+
+/* Transparent interactive hotspot positioned directly over printed map lettering */
+.map-hotspot {
+  position: absolute;
+  background: transparent;
+  border: 1.5px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 0;
+  transition:
+    box-shadow 200ms var(--ease-storybook),
+    border-color 200ms ease,
+    background-color 200ms ease,
+    transform 180ms var(--ease-storybook);
+}
+
+/* Expanded invisible touch hit area (never obscures artwork, zero overlap between ribbons) */
+.map-hotspot::before {
+  content: "";
+  position: absolute;
+  inset: -8px -6px;
+  background: transparent;
+}
+
+/* Subtle hover & keyboard focus state: illuminates the printed ribbon without covering text */
+.map-hotspot:hover,
+.map-hotspot:focus-visible {
+  outline: none;
+  border-color: rgba(241, 220, 168, 0.92);
+  background-color: rgba(241, 220, 168, 0.14);
+  box-shadow:
+    0 0 0 2px rgba(100, 31, 56, 0.55),
+    0 0 18px rgba(241, 220, 168, 0.78),
+    inset 0 0 10px rgba(255, 248, 225, 0.25);
+  z-index: 8;
+}
+
+.map-hotspot:active {
+  background-color: rgba(217, 166, 78, 0.24);
+  transform: scale(0.985);
+}
+
+/* Whisper-quiet single status line below map (no bulky card or duplicate button list) */
+.map-whisper-bar {
+  min-height: 1.8rem;
+  margin-top: var(--space-3);
+  text-align: center;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-sm);
+  color: var(--color-butter);
+  opacity: 0.9;
+}
+
+.map-mobile-pan-cue {
+  display: none;
+  margin-top: var(--space-2);
+  text-align: center;
+  font-size: var(--text-xs);
+  color: var(--color-ink-light-muted);
+}
+
+/* Dev Calibration Mode (?calibrate=1) */
+.map-stage.is-calibrating .map-hotspot {
+  border: 2px dashed #55A9A4;
+  background: rgba(85, 169, 164, 0.18);
+}
+
+.map-calibration-panel {
+  margin-top: var(--space-4);
+  padding: var(--space-4);
+  border: 1.5px dashed var(--color-turquoise);
+  background: rgba(16, 22, 44, 0.94);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.map-view--desktop {
+  display: block;
+}
+
+.map-view--mobile {
+  display: none;
+}
+
+.map-stage--mobile {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 9 / 16;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: none;
+  background: transparent;
+}
+
+@media (max-width: 720px) {
+  .map-view--desktop {
+    display: none;
+  }
+
+  .map-view--mobile {
+    display: block;
+  }
+
+  .map-stage--mobile .map-hotspot::before {
+    inset: -12px -8px;
+  }
+
+  .map-mobile-pan-cue {
+    display: block;
+  }
+}

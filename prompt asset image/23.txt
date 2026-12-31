@@ -1,0 +1,298 @@
+# POP & HIT — REUSABLE GAME ASSET COLLECTION
+# MIDNIGHT CARNIVAL
+# BATCH 05 — PROMPT 23
+
+Create a comprehensive REUSABLE GAME ASSET SHEET for the POP & HIT category of MIDNIGHT CARNIVAL.
+
+This collection will provide illustrated objects for several different carnival arcade games, including:
+
+- Balloon Pop.
+- Whack-a-Mole.
+- Shooting Stars.
+- Quick Hit.
+- Pop the Target.
+- Other reflex-based popping and hitting challenges.
+
+IMPORTANT: This is a reusable visual asset collection, NOT a complete game scene.
+
+Every object must be separately illustrated, clearly visible, and suitable for extraction into individual image files.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- `07_main_midway_building.png`
+- `08_game_alley_interior.png`
+
+Follow the established MIDNIGHT CARNIVAL art direction.
+
+## 02. ART DIRECTION
+
+Create charming, colorful vintage carnival game props.
+
+Use:
+
+- Hand-painted 2D storybook illustration.
+- Refined clean outlines.
+- Soft painterly shading.
+- Rich but controlled colors.
+- Whimsical physical shapes.
+- Subtle vintage material details.
+- Consistent illustrated lighting.
+
+Use the official MIDNIGHT CARNIVAL palette:
+
+- Burgundy.
+- Champagne Gold.
+- Butter Yellow.
+- Coral Pink.
+- Turquoise.
+- Soft Violet.
+- Midnight Blue.
+- Warm Ivory.
+
+The assets should feel playful and festive without looking like generic mobile-game clip art.
+
+## 03. BALLOON COLLECTION
+
+Create a large variety of individual carnival balloons.
+
+Include:
+
+- Round balloons.
+- Oval balloons.
+- Heart-shaped balloons.
+- Star-shaped balloons.
+- Long narrow balloons.
+- Small decorative balloons.
+- Large decorative balloons.
+- Balloons with striped patterns.
+- Balloons with star patterns.
+- Balloons with simple ornamental patterns.
+- Metallic-looking illustrated balloons.
+- Matte painted balloons.
+
+Use multiple official palette combinations.
+
+Include individual balloon states:
+
+- Fully inflated balloon.
+- Slightly stretched balloon.
+- Popped balloon fragments.
+- Small balloon ribbon.
+- Detached balloon string.
+
+Popped fragments must be clean decorative shapes, not realistic debris.
+
+Keep each balloon and each state separately illustrated.
+
+## 04. WHACK-A-MOLE COLLECTION
+
+Create a collection of charming fictional carnival mole characters as simple game targets.
+
+IMPORTANT: These are small gameplay creatures, not mascots or recurring characters.
+
+Include:
+
+- A classic round mole head.
+- A mole with small rounded ears.
+- A mole peeking upward.
+- A surprised mole.
+- A sleepy mole.
+- A cheerful mole.
+- A mole wearing a tiny carnival cap.
+- Different fur color variations.
+
+Keep their anatomy simple and readable.
+
+Use cute, friendly, non-realistic storybook creature designs.
+
+Also include:
+
+- Individual wooden mole holes.
+- Circular pop-up platforms.
+- Small wooden target openings.
+- Empty mole holes.
+- Decorative hole frames.
+
+Show the mole heads separately from their holes so they can be animated independently.
+
+## 05. HAMMER AND HIT COLLECTION
+
+Create individual reusable carnival hitting tools.
+
+Include:
+
+- Small wooden mallet.
+- Rounded toy hammer.
+- Decorative carnival hammer.
+- Soft padded mallet.
+- Small wooden striking tool.
+- Ornamental handle variations.
+
+Create separate views where useful:
+
+- Upright mallet.
+- Slightly tilted mallet.
+- Raised striking position.
+- Lowered striking position.
+
+Keep all tools visually friendly and appropriate for a playful arcade game.
+
+Do not depict violence or realistic weapons.
+
+## 06. SHOOTING STAR COLLECTION
+
+Create a varied collection of individual illustrated shooting-star targets and effects.
+
+Include:
+
+- Small golden shooting star.
+- Coral shooting star.
+- Turquoise shooting star.
+- Violet shooting star.
+- Midnight-blue shooting star.
+- Large decorative shooting star.
+- Small fast-moving star.
+- Star with a short trail.
+- Star with a long curved trail.
+- Separate star trail components.
+
+Create different star silhouettes and trail directions.
+
+The stars must be usable as moving gameplay targets.
+
+Do not combine all stars into one large constellation illustration.
+
+## 07. POPPING AND HIT EFFECTS
+
+Create reusable illustrated visual effects.
+
+Include:
+
+- Small starburst.
+- Rounded pop effect.
+- Circular impact sparkle.
+- Golden glitter burst.
+- Small confetti burst.
+- Colorful burst fragments.
+- Tiny floating stars.
+- Short curved motion streaks.
+- Decorative sparkle clusters.
+
+Each effect must be a separate visual element.
+
+Keep the effects clean, readable, and suitable for short animations.
+
+Do not create realistic explosions.
+
+## 08. TARGET AND BONUS OBJECTS
+
+Include:
+
+- Star targets.
+- Round color targets.
+- Small bell targets.
+- Decorative hanging targets.
+- Moving target markers.
+- Bonus stars.
+- Special golden target.
+- Small score tokens.
+
+Each object should have a distinctive silhouette.
+
+## 09. GAME STATE VARIATIONS
+
+Where applicable, provide separate visual variants for:
+
+- Normal state.
+- Highlighted state.
+- Selected state.
+- Popped state.
+- Hit state.
+- Disappearing state.
+
+These are separate artwork variants, not animation frames.
+
+The website will handle timing, transitions, movement, and interaction through JavaScript.
+
+## 10. ASSET SHEET COMPOSITION
+
+Organize the collection into clearly separated groups:
+
+1. Balloons.
+2. Balloon strings and popped states.
+3. Mole heads and holes.
+4. Hammers and mallets.
+5. Shooting stars and trails.
+6. Pop and hit effects.
+7. Targets and bonus objects.
+
+Use a simple warm ivory background.
+
+Maintain generous spacing between all assets.
+
+No overlapping objects.
+
+No cropped silhouettes.
+
+Do not place the objects inside a complete game environment.
+
+## 11. DIGITAL ASSET PRODUCTION STANDARDS
+
+Every object must be suitable for individual extraction.
+
+Ensure:
+
+- Clear silhouettes.
+- Consistent outline thickness.
+- Readable details at small screen sizes.
+- Consistent lighting.
+- No unnecessary background shadows.
+- No objects touching one another.
+- Separate variations for different gameplay states.
+
+Avoid tiny decorative details that become unreadable when scaled down.
+
+## 12. OUTPUT REQUIREMENTS
+
+- One comprehensive asset sheet.
+- Landscape orientation.
+- High resolution.
+- Multiple distinct reusable objects.
+- Organized asset groups.
+- Consistent 2D storybook illustration.
+- Extraction-friendly composition.
+
+## 13. STRICT RESTRICTIONS
+
+No human characters.
+
+No recurring mascots.
+
+No full carnival scenes.
+
+No complete game interfaces.
+
+No realistic weapons.
+
+No realistic explosions.
+
+No photorealism.
+
+No 3D rendering.
+
+No random text.
+
+No fake labels.
+
+No watermarks.
+
+No overlapping assets.
+
+FINAL OBJECTIVE:
+
+Create the official POP & HIT reusable game asset collection for MIDNIGHT CARNIVAL, containing a wide variety of balloons, mole targets, mallets, shooting stars, impact effects, and bonus objects that can support several visually distinct interactive arcade games.

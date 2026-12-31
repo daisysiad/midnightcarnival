@@ -1,0 +1,270 @@
+# TOSS & KNOCKDOWN — REUSABLE GAME ASSET COLLECTION
+# MIDNIGHT CARNIVAL
+# BATCH 05 — PROMPT 22
+
+Create a comprehensive, highly detailed REUSABLE GAME ASSET SHEET for the TOSS & KNOCKDOWN category of MIDNIGHT CARNIVAL.
+
+This asset collection will provide reusable illustrated objects for multiple carnival arcade games, including:
+
+- Ring Toss.
+- Bottle Knockdown.
+- Target Toss.
+- Ball Toss.
+- Pin Knockdown.
+- Other throwing and aiming challenges.
+
+IMPORTANT: This is an asset production sheet, NOT a complete game scene, game interface, or carnival environment.
+
+Every object must be individually illustrated, clearly separated, and suitable for later extraction into individual image files.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- `07_main_midway_building.png`
+- `08_game_alley_interior.png`
+
+Follow the established MIDNIGHT CARNIVAL visual identity precisely.
+
+Do not introduce a new illustration style.
+
+## 02. ART DIRECTION
+
+The assets should look like charming physical props from a vintage travelling carnival.
+
+Visual characteristics:
+
+- Hand-painted 2D storybook illustration.
+- Refined, clean outlines.
+- Soft painterly shading.
+- Warm vintage materials.
+- Slightly whimsical proportions.
+- Rich but controlled colors.
+- Carefully illustrated surface details.
+- Consistent lighting and rendering.
+
+Use the official MIDNIGHT CARNIVAL palette:
+
+- Burgundy.
+- Champagne Gold.
+- Butter Yellow.
+- Coral Pink.
+- Turquoise.
+- Soft Violet.
+- Midnight Blue.
+- Warm Ivory.
+
+Objects may use different combinations of these colors while remaining visually cohesive.
+
+Avoid photorealism, 3D rendering, modern arcade aesthetics, or unrelated cartoon styles.
+
+## 03. RING TOSS COLLECTION
+
+Create several individual ring designs.
+
+Include:
+
+- Classic circular carnival rings.
+- Decorative gold-edged rings.
+- Colorful painted rings.
+- Slightly thicker wooden rings.
+- Small ornamental rings.
+- Rings with different diameters.
+- Rings with different decorative patterns.
+
+Show each ring as a complete circular object.
+
+Do not merge the rings together.
+
+Ensure their central holes are clearly visible.
+
+Create enough shape and color variation for different difficulty levels.
+
+## 04. BOTTLE AND KNOCKDOWN COLLECTION
+
+Create a varied collection of individual carnival bottles and knockdown objects.
+
+Include:
+
+- Classic glass milk-bottle silhouettes.
+- Vintage painted wooden bottles.
+- Colorful carnival bottles.
+- Decorative narrow-neck bottles.
+- Rounded bottle shapes.
+- Small ornamental bowling-style pins.
+- Tall knockdown pins.
+- Shorter knockdown pins.
+- Stacked bottle arrangements as separate optional composition assets.
+
+Every bottle or pin must have a distinct readable silhouette.
+
+Do not place labels or readable text on the bottles.
+
+Do not make the objects look like modern beverage product packaging.
+
+## 05. THROWING BALL COLLECTION
+
+Create several individual ball designs.
+
+Include:
+
+- Classic striped carnival balls.
+- Solid-color painted balls.
+- Decorative star-pattern balls.
+- Small wooden throwing balls.
+- Soft fabric-like balls.
+- Polished vintage game balls.
+- Different ball sizes.
+
+Each ball must be a separate complete object.
+
+Use distinct but coordinated color combinations.
+
+## 06. TARGET COLLECTION
+
+Create multiple target objects.
+
+Include:
+
+- Circular bullseye targets.
+- Painted wooden target boards.
+- Star-shaped targets.
+- Hanging circular targets.
+- Small standing targets.
+- Multi-ring target designs.
+- Decorative carnival target signs without text.
+
+Targets should have clear concentric shapes and readable visual boundaries.
+
+Do not create modern shooting range imagery.
+
+## 07. STANDS AND GAME STRUCTURES
+
+Create reusable structural props.
+
+Include:
+
+- Wooden bottle stands.
+- Small target stands.
+- Ring toss pegs.
+- Vertical peg boards.
+- Small carnival display platforms.
+- Decorative wooden counters.
+- Simple support frames.
+- Small ornamental pedestals.
+
+These structures must be visually separate from the game objects placed on them.
+
+## 08. SUPPORTING DECORATIVE PROPS
+
+Include:
+
+- Small prize stars.
+- Decorative wooden tokens.
+- Carnival ribbons.
+- Small golden bells.
+- Tiny ornamental flags.
+- Decorative number-shaped markers without text.
+- Small wooden platforms.
+- Simple game booth accents.
+
+These props will be reused to decorate different game arenas.
+
+## 09. OBJECT VARIATIONS AND GAME STATES
+
+Where useful, include separate visual variants for:
+
+- Upright objects.
+- Tilted objects.
+- Fallen objects.
+- Empty stands.
+- Full stands.
+- Individual target states.
+- Different ring positions.
+
+Keep these variants individually separated.
+
+Do not combine multiple game states into one object.
+
+The actual physics, movement, collision, and game logic will be implemented separately in JavaScript.
+
+## 10. ASSET SHEET COMPOSITION
+
+Arrange the objects into clearly separated visual groups.
+
+Use a clean asset-sheet layout.
+
+Requirements:
+
+- Every object must be fully visible.
+- No object may overlap another.
+- Maintain generous spacing between objects.
+- Keep consistent object scale within related groups.
+- Use a simple uniform warm ivory background.
+- Avoid perspective distortion.
+- Show objects from clear, useful angles.
+- Do not crop object edges.
+- Avoid complex shadows that merge objects into the background.
+
+The background must remain visually quiet so individual objects can be extracted later.
+
+## 11. DIGITAL ASSET PRODUCTION STANDARDS
+
+The illustrations will be extracted and converted into reusable website assets.
+
+Therefore:
+
+- Give every object a distinct silhouette.
+- Avoid thin decorative details that disappear at small sizes.
+- Keep outlines clear.
+- Preserve readable details when scaled down.
+- Keep object proportions consistent.
+- Avoid unnecessary background scenery.
+- Do not place objects inside a single shared illustration frame.
+
+Each object should be usable independently in different game layouts.
+
+## 12. OUTPUT REQUIREMENTS
+
+- One comprehensive asset sheet.
+- Landscape orientation.
+- High resolution.
+- Multiple distinct reusable objects.
+- Clear visual separation.
+- Consistent hand-painted 2D storybook style.
+- Clean extraction-friendly composition.
+- No collage of complete game scenes.
+- No alternate versions.
+
+## 13. STRICT RESTRICTIONS
+
+No people.
+
+No characters.
+
+No mascots.
+
+No complete carnival booths.
+
+No full game environments.
+
+No modern casino elements.
+
+No photorealism.
+
+No 3D rendering.
+
+No random writing.
+
+No fake labels.
+
+No watermarks.
+
+No objects merging together.
+
+FINAL OBJECTIVE:
+
+Create the official reusable TOSS & KNOCKDOWN game asset collection for MIDNIGHT CARNIVAL, containing a broad variety of rings, bottles, pins, balls, targets, stands, and supporting props that can be individually extracted and reused across multiple distinct carnival games.

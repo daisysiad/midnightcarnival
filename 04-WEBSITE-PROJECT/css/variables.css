@@ -1,0 +1,108 @@
+/* ==========================================================================
+   MIDNIGHT CARNIVAL — Design Tokens & Visual Variables
+   Official Storybook Carnival Palette + Typography + Rhythm + Elevation
+   ========================================================================== */
+
+:root {
+  /* --- Official 8-Color Palette --- */
+  --color-burgundy: #641F38;
+  --color-champagne: #D9A64E;
+  --color-butter: #F1DCA8;
+  --color-coral: #E77C83;
+  --color-turquoise: #55A9A4;
+  --color-violet: #8975B8;
+  --color-midnight: #202A50;
+  --color-ivory: #F5EAD7;
+
+  /* --- Derived Shades & Tints --- */
+  --color-midnight-deep: #131933;
+  --color-midnight-dark: #182040;
+  --color-midnight-soft: #2C3968;
+  --color-burgundy-deep: #441224;
+  --color-burgundy-rich: #7C2847;
+  --color-champagne-bright: #F0C778;
+  --color-champagne-deep: #A97B2E;
+  --color-ivory-warm: #EDE0C4;
+  --color-ivory-paper: #FAF2E3;
+  --color-ink-dark: #2B1A22;
+  --color-ink-muted: #5C444D;
+  --color-ink-light: #F5EAD7;
+  --color-ink-light-muted: rgba(245, 234, 215, 0.78);
+
+  /* --- Semantic Tokens --- */
+  --bg-sky: var(--color-midnight-deep);
+  --bg-surface-dark: rgba(32, 42, 80, 0.9);
+  --bg-surface-velvet: rgba(100, 31, 56, 0.92);
+  --bg-surface-parchment: var(--color-ivory);
+  --border-gold: rgba(217, 166, 78, 0.65);
+  --border-gold-strong: #D9A64E;
+  --border-ivory: rgba(245, 234, 215, 0.28);
+
+  /* --- District Identity Accents --- */
+  --district-midway: var(--color-coral);
+  --district-fortune: var(--color-violet);
+  --district-prize: var(--color-turquoise);
+  --district-celestial: var(--color-champagne);
+  --district-countdown: var(--color-butter);
+  --district-accent: var(--color-champagne);
+
+  /* --- Typography --- */
+  --font-display: 'Cinzel Decorative', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.84rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.18vw, 0.96rem);
+  --text-base: clamp(0.96rem, 0.92rem + 0.22vw, 1.06rem);
+  --text-lg: clamp(1.12rem, 1.04rem + 0.4vw, 1.32rem);
+  --text-xl: clamp(1.38rem, 1.2rem + 0.9vw, 1.85rem);
+  --text-2xl: clamp(1.75rem, 1.45rem + 1.5vw, 2.6rem);
+  --text-hero: clamp(2.15rem, 1.65rem + 2.6vw, 3.85rem);
+
+  /* --- Spacing Scale --- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  /* --- Radii --- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --scene-radius: 10px;
+
+  /* --- Elevation & Glows --- */
+  --shadow-card: 0 12px 32px rgba(10, 14, 30, 0.45), 0 2px 8px rgba(10, 14, 30, 0.35);
+  --shadow-ticket: 0 10px 26px rgba(15, 12, 24, 0.42);
+  --shadow-gold-glow: 0 0 18px rgba(217, 166, 78, 0.38), 0 0 42px rgba(241, 220, 168, 0.16);
+  --shadow-bulb-glow: 0 0 12px rgba(241, 220, 168, 0.85), 0 0 24px rgba(217, 166, 78, 0.5);
+
+  /* --- Layout & Touch --- */
+  --container-max: 1240px;
+  --container-narrow: 860px;
+  --touch-min: 44px;
+  --header-height: 68px;
+
+  /* --- Transitions --- */
+  --ease-storybook: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-base: 280ms;
+  --dur-slow: 520ms;
+
+  /* --- Z-Index Layers --- */
+  --z-base: 1;
+  --z-decor: 5;
+  --z-sticky: 40;
+  --z-header: 60;
+  --z-overlay: 100;
+  --z-modal: 120;
+  --z-toast: 150;
+}

@@ -1,0 +1,290 @@
+# 34 — PRIZE CORNER COLLECTIBLE ASSET COLLECTION
+**Filename:** `34_prize_collectible_asset_sheet.png`
+
+Create a comprehensive, original collection of digital collectible and prize illustrations for the PRIZE CORNER of MIDNIGHT CARNIVAL.
+
+The collection must contain a variety of recognizable carnival-inspired rewards that visitors can collect as digital souvenirs during their experience.
+
+The artwork should feel playful, festive, charming, and collectible while remaining consistent with the established vintage storybook aesthetic.
+
+## 1. Project Context
+
+PRIZE CORNER is a digital souvenir shop inside MIDNIGHT CARNIVAL.
+
+It contains several collectible categories:
+- Carnival Collectibles.
+- Digital Souvenirs.
+- Mystery Collection.
+- Special Attraction Rewards.
+
+Visitors may receive badges, medals, ribbons, stickers, collectible tokens, and other digital prizes.
+
+This is a purely digital collection.
+
+Do not design real-money purchases, gambling tokens, or a complicated currency system.
+
+The illustrations will be used as reusable digital reward assets.
+
+## 2. Required Asset Collection
+
+Create the following categories.
+
+**ASSET GROUP A — Carnival Badges**
+
+Create exactly six distinct badge designs.
+
+Suggested concepts:
+1. Carnival Visitor.
+2. Game Explorer.
+3. Fortune Seeker.
+4. Star Gazer.
+5. Mystery Hunter.
+6. Midnight Guest.
+
+Visual requirements:
+- Distinctive badge silhouettes.
+- Decorative vintage borders.
+- Small central symbolic illustrations.
+- Consistent badge proportions.
+- Clear separation between each badge.
+
+Do not write badge names into the artwork.
+
+**ASSET GROUP B — Decorative Medals**
+
+Create exactly four different medal designs.
+
+Suggested visual identities:
+1. A radiant star medal.
+2. A crescent moon medal.
+3. A carnival clock medal.
+4. A celestial compass medal.
+
+Each medal must have:
+- A recognizable central emblem.
+- An ornamental circular or custom-shaped body.
+- A decorative ribbon attachment.
+- A consistent illustration technique.
+
+These are digital keepsakes, not real-world competition awards.
+
+**ASSET GROUP C — Collectible Ribbons**
+
+Create exactly five individual ribbon designs.
+
+Suggested themes:
+- Burgundy and champagne.
+- Coral and ivory.
+- Turquoise and butter.
+- Violet and midnight.
+- Multicolored carnival celebration.
+
+Use elegant folded ribbon shapes, decorative tails, and small ornamental accents.
+
+Leave the central ribbon surface blank for possible text overlay.
+
+**ASSET GROUP D — Digital Stickers**
+
+Create exactly eight independent sticker illustrations.
+
+Suggested subjects:
+1. Crescent moon.
+2. Radiant star.
+3. Vintage carnival ticket.
+4. Tiny fireworks.
+5. Wishing fountain.
+6. Celestial telescope.
+7. Mystery key.
+8. Decorative carousel.
+
+Each sticker should have:
+- A clear silhouette.
+- A clean outer contour.
+- A cohesive hand-painted illustration style.
+- Enough spacing to be individually cropped.
+
+These are individual decorative objects, not characters or mascots.
+
+**ASSET GROUP E — Collectible Tokens**
+
+Create exactly six different collectible token designs.
+
+Suggested themes:
+- Star token.
+- Moon token.
+- Fortune token.
+- Carnival token.
+- Mystery token.
+- Midnight token.
+
+Each token should have a distinctive central symbol and an ornamental outer edge.
+
+Do not include numbers, values, currency symbols, or text.
+
+**ASSET GROUP F — Special Digital Prizes**
+
+Create exactly four larger special reward illustrations:
+
+1. **Golden Star Keepsake** — an ornate radiant star collectible.
+2. **Midnight Key** — an elegant decorative key with celestial detailing.
+3. **Celestial Compass** — a vintage-inspired compass with star ornamentation.
+4. **Carnival Bell** — a charming vintage bell decorated with carnival details.
+
+Each prize should feel like a special discovery.
+
+Keep them visually distinct from the smaller badges and tokens.
+
+## 3. Sheet Organization
+
+Arrange the entire collection in a structured asset sheet with clearly separated groups.
+
+Recommended layout:
+
+- Six badges in a 3-column by 2-row grid.
+- Four medals in a 4-column row.
+- Five ribbons in a 5-column row.
+- Eight stickers in a 4-column by 2-row grid.
+- Six tokens in a 3-column by 2-row grid.
+- Four special prizes in a 4-column row.
+
+Every object must be:
+- Fully visible.
+- Individually isolated.
+- Clearly separated.
+- Proportionally consistent within its category.
+- Easy to crop as an independent image.
+
+Do not allow decorative elements to overlap neighboring objects.
+
+Do not connect the assets with extra ribbons, chains, or decorative lines.
+
+## 4. Visual Style
+
+Follow the MIDNIGHT CARNIVAL master art direction:
+
+- Whimsical vintage storybook illustration.
+- Hand-painted 2D artwork.
+- Refined carnival ornamentation.
+- Antique-inspired collectible design.
+- Delicate ink outlines.
+- Soft painterly shading.
+- Subtle vintage printed texture.
+- Rich but controlled decorative details.
+
+The collection should feel like a treasure cabinet filled with memorable carnival keepsakes.
+
+Avoid generic mobile-game reward graphics.
+
+## 5. Official Color Palette
+
+Use:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+Use these colors consistently throughout the collection.
+
+Different asset groups may emphasize different colors, but all must belong to the same palette.
+
+Use champagne and butter for special highlights, not excessive artificial metallic effects.
+
+## 6. Material and Surface Treatment
+
+Use subtle material cues inspired by:
+- Enamel-like decorative surfaces.
+- Printed vintage paper.
+- Embossed ornamental details.
+- Painted wooden carnival objects.
+- Delicate stitched ribbon details.
+- Antique engraved metalwork.
+
+These should remain illustrated textures, not photorealistic material simulations.
+
+## 7. Functional Design Requirements
+
+These assets will appear at different sizes across the website.
+
+Therefore:
+- Keep badge symbols recognizable when small.
+- Make medal silhouettes distinctive.
+- Keep ribbon centers relatively blank.
+- Ensure sticker outlines remain clean.
+- Keep token central symbols readable.
+- Make special prizes visually recognizable even as small thumbnails.
+
+Avoid extremely thin details that disappear at mobile sizes.
+
+## 8. Background and Asset Isolation
+
+Use a plain solid ivory background for the entire sheet.
+
+Do not create a prize shop interior.
+
+Do not show prizes inside display cabinets.
+
+Do not create a photographed collection on a table.
+
+Every object must be presented as an isolated flat illustration.
+
+## 9. Text Restrictions
+
+Do not generate:
+- Badge names.
+- Medal titles.
+- Ribbon inscriptions.
+- Token numbers.
+- Currency symbols.
+- Prize descriptions.
+- Fake labels.
+- Random letters.
+- Watermarks.
+- Logos.
+
+The website will insert all text and collectible information dynamically.
+
+## 10. Strict Exclusions
+
+Do not create:
+- Real-money currency.
+- Casino chips.
+- Gambling symbols.
+- Betting tokens.
+- Real-world trophies.
+- Weapons.
+- Human characters.
+- Mascots.
+- Full carnival environments.
+- Photorealistic product photography.
+- 3D rendering.
+- CGI.
+- Generic mobile-game UI icons.
+
+## 11. Technical Quality Requirements
+
+- Exactly six badges.
+- Exactly four medals.
+- Exactly five ribbons.
+- Exactly eight stickers.
+- Exactly six collectible tokens.
+- Exactly four special prizes.
+- All assets individually separated.
+- No overlaps.
+- Consistent illustration technique.
+- Plain ivory background.
+- High-resolution output.
+
+## 12. Final Objective
+
+Create a complete visual collectible library for MIDNIGHT CARNIVAL PRIZE CORNER.
+
+The collection should feel abundant, charming, and worth exploring.
+
+Every item must look like a little treasure from the same magical carnival.
+
+Remember: the website handles collectible names, unlock conditions, descriptions, and visitor progress. This prompt creates only the reusable visual reward illustrations.

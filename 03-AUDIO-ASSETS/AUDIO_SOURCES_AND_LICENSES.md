@@ -1,0 +1,67 @@
+# MIDNIGHT CARNIVAL — Audio Sources & Licenses Registry
+
+Every background music track and sound effect in **MIDNIGHT CARNIVAL** is stored locally in `03-AUDIO-ASSETS/` and mirrored into `04-WEBSITE-PROJECT/public/assets/audio/` (zero external hotlinks).
+
+**License Verification Summary:** 100% of sourced audio assets are verified **CC0 1.0 Universal (Public Domain)** from OpenGameArt.org (including official Kenney CC0 audio packs). Commercial and non-commercial website use, looping, loudness normalization, and redistribution are explicitly permitted with no mandatory attribution (creators are credited below in full).
+
+## Complete Asset & License Table
+
+| Audio Key | Local File (`03-AUDIO-ASSETS/`) | Original Source File | Pack / Track Title | Creator | License | Size | Source URL |
+|---|---|---|---|---|---|---:|---|
+| `carnival-ambience` | `background-music/carnival-ambience.mp3` | `bgm_magic_town.mp3` | Magic Town | controllerhead | CC0 1.0 Universal (Public Domain) | 1307.4 KB | https://opengameart.org/content/magic-town |
+| `countdown-celebration` | `background-music/countdown-celebration.mp3` | `bgm_triumphant.mp3` | Triumphant | Emma_MA | CC0 1.0 Universal (Public Domain) | 1074.7 KB | https://opengameart.org/content/triumphant |
+| `ui-click` | `sound-effects/buttons/button-click.ogg` | `click_002.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 4.2 KB | https://opengameart.org/content/interface-sounds |
+| `ui-hover` | `sound-effects/buttons/button-soft-tick.ogg` | `tick_001.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 4.4 KB | https://opengameart.org/content/interface-sounds |
+| `ui-toggle` | `sound-effects/buttons/button-toggle.ogg` | `switch_002.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 6.9 KB | https://opengameart.org/content/interface-sounds |
+| `ui-open` | `sound-effects/interface/menu-open.ogg` | `maximize_001.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 11.8 KB | https://opengameart.org/content/interface-sounds |
+| `ui-close` | `sound-effects/interface/menu-close.ogg` | `close_002.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 14.4 KB | https://opengameart.org/content/interface-sounds |
+| `ui-modal-open` | `sound-effects/interface/modal-open.ogg` | `open_001.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 9.6 KB | https://opengameart.org/content/interface-sounds |
+| `ui-modal-close` | `sound-effects/interface/modal-close.ogg` | `back_002.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 6.9 KB | https://opengameart.org/content/interface-sounds |
+| `ui-transition` | `sound-effects/interface/page-transition.ogg` | `glass_004.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 8.1 KB | https://opengameart.org/content/interface-sounds |
+| `ui-notify` | `sound-effects/interface/notification.ogg` | `confirmation_002.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 13.8 KB | https://opengameart.org/content/interface-sounds |
+| `ui-success` | `sound-effects/interface/success.mp3` | `complete_task.mp3` | Completion Sound | HaelDB | CC0 1.0 Universal (Public Domain) | 17.8 KB | https://opengameart.org/content/completion-sound |
+| `ui-error` | `sound-effects/interface/error.ogg` | `error_004.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 6.2 KB | https://opengameart.org/content/interface-sounds |
+| `ui-entrance` | `sound-effects/interface/attraction-entrance.ogg` | `jingles_PIZZA00.ogg` | 85 Short Music Jingles | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 10.1 KB | https://opengameart.org/content/85-short-music-jingles |
+| `ticket-print` | `sound-effects/collectibles/ticket-print.ogg` | `card-slide-4.ogg` | 54 Casino Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 7.7 KB | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips |
+| `ticket-tear` | `sound-effects/collectibles/ticket-tear.ogg` | `bookFlip2.ogg` | 50 RPG Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 12.1 KB | https://opengameart.org/content/50-rpg-sound-effects |
+| `collect-stamp` | `sound-effects/collectibles/passport-stamp.ogg` | `bookPlace2.ogg` | 50 RPG Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 10.9 KB | https://opengameart.org/content/50-rpg-sound-effects |
+| `collect-prize` | `sound-effects/collectibles/prize-unlock.ogg` | `jingles_PIZZA10.ogg` | 85 Short Music Jingles | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 13.7 KB | https://opengameart.org/content/85-short-music-jingles |
+| `collect-token` | `sound-effects/collectibles/token-collect.ogg` | `chips-stack-2.ogg` | 54 Casino Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 5.5 KB | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips |
+| `game-pop` | `sound-effects/arcade-games/balloon-pop.ogg` | `pop1.ogg` | 3 Pop Sounds | wubitog | CC0 1.0 Universal (Public Domain) | 11.3 KB | https://opengameart.org/content/3-pop-sounds |
+| `game-pop-alt` | `sound-effects/arcade-games/balloon-pop-alt.ogg` | `pop2.ogg` | 3 Pop Sounds | wubitog | CC0 1.0 Universal (Public Domain) | 9.5 KB | https://opengameart.org/content/3-pop-sounds |
+| `game-coin` | `sound-effects/arcade-games/star-coin.ogg` | `gold_coin.ogg` | Gold Coin | Aeva | CC0 1.0 Universal (Public Domain) | 13.9 KB | https://opengameart.org/content/gold-coin-6 |
+| `game-toss` | `sound-effects/arcade-games/ring-toss.ogg` | `drop_002.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 6.3 KB | https://opengameart.org/content/interface-sounds |
+| `game-hit` | `sound-effects/arcade-games/whack-hit.ogg` | `chop.ogg` | 50 RPG Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 9.2 KB | https://opengameart.org/content/50-rpg-sound-effects |
+| `game-crash` | `sound-effects/arcade-games/bottle-knockdown.ogg` | `handleCoins.ogg` | 50 RPG Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 24.8 KB | https://opengameart.org/content/50-rpg-sound-effects |
+| `game-bell` | `sound-effects/arcade-games/carnival-bell.wav` | `bell_ding1.wav` | Bell Dings / Chimes | PWL | CC0 1.0 Universal (Public Domain) | 358.0 KB | https://opengameart.org/content/bell-dingschimes |
+| `game-card-flip` | `sound-effects/arcade-games/card-flip.ogg` | `card-place-2.ogg` | 54 Casino Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 7.9 KB | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips |
+| `game-dice` | `sound-effects/arcade-games/dice-roll.ogg` | `dice-throw-2.ogg` | 54 Casino Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 7.4 KB | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips |
+| `game-wheel-tick` | `sound-effects/arcade-games/wheel-tick.ogg` | `chip-lay-2.ogg` | 54 Casino Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 6.0 KB | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips |
+| `game-door` | `sound-effects/arcade-games/door-open.ogg` | `doorOpen_1.ogg` | 50 RPG Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 22.3 KB | https://opengameart.org/content/50-rpg-sound-effects |
+| `game-clock-tick` | `sound-effects/arcade-games/clock-tick.wav` | `ticking_clock.wav` | Ticking Clock | bart | CC0 1.0 Universal (Public Domain) | 77.6 KB | https://opengameart.org/content/ticking-clock |
+| `game-match` | `sound-effects/arcade-games/match-success.ogg` | `confirmation_003.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 9.3 KB | https://opengameart.org/content/interface-sounds |
+| `game-win` | `sound-effects/arcade-games/game-win.ogg` | `jingles_HIT01.ogg` | 85 Short Music Jingles | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 11.4 KB | https://opengameart.org/content/85-short-music-jingles |
+| `game-fail` | `sound-effects/arcade-games/game-fail.ogg` | `error_006.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 8.1 KB | https://opengameart.org/content/interface-sounds |
+| `tarot-shuffle` | `sound-effects/tarot-oracle/card-shuffle.ogg` | `card-shuffle.ogg` | 54 Casino Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 29.3 KB | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips |
+| `tarot-draw` | `sound-effects/tarot-oracle/card-draw.ogg` | `card-fan-1.ogg` | 54 Casino Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 12.2 KB | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips |
+| `tarot-reveal` | `sound-effects/tarot-oracle/mystical-reveal.mp3` | `magic_harp.mp3` | Magic Words + Healing Sound Effect | Spring Spring | CC0 1.0 Universal (Public Domain) | 42.9 KB | https://opengameart.org/content/magic-words-healing-sound-effect |
+| `oracle-reveal` | `sound-effects/tarot-oracle/oracle-chime.mp3` | `magic_words.mp3` | Magic Words + Healing Sound Effect | Spring Spring | CC0 1.0 Universal (Public Domain) | 41.5 KB | https://opengameart.org/content/magic-words-healing-sound-effect |
+| `machine-lever` | `sound-effects/fortune-machines/lever-pull.wav` | `clock_wind.wav` | Clock Wind Sounds | BMacZero | CC0 1.0 Universal (Public Domain) | 14.0 KB | https://opengameart.org/content/clock-wind-sounds |
+| `machine-spin` | `sound-effects/fortune-machines/gears-spin.wav` | `clock_multiwind.wav` | Clock Wind Sounds | BMacZero | CC0 1.0 Universal (Public Domain) | 86.0 KB | https://opengameart.org/content/clock-wind-sounds |
+| `machine-bell` | `sound-effects/fortune-machines/fortune-bell.wav` | `bell_ding2.wav` | Bell Dings / Chimes | PWL | CC0 1.0 Universal (Public Domain) | 248.0 KB | https://opengameart.org/content/bell-dingschimes |
+| `celestial-star` | `sound-effects/celestial/star-discover.ogg` | `glass_006.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 6.8 KB | https://opengameart.org/content/interface-sounds |
+| `celestial-constellation` | `sound-effects/celestial/constellation-chord.ogg` | `jingles_HIT08.ogg` | 85 Short Music Jingles | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 8.4 KB | https://opengameart.org/content/85-short-music-jingles |
+| `celestial-shooting-star` | `sound-effects/celestial/shooting-star.ogg` | `bong_001.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 4.7 KB | https://opengameart.org/content/interface-sounds |
+| `fountain-wish` | `sound-effects/special-attractions/fountain-splash.ogg` | `splash_02.ogg` | 40 CC0 Water / Splash / Slime SFX | rubberduck | CC0 1.0 Universal (Public Domain) | 37.0 KB | https://opengameart.org/content/40-cc0-water-splash-slime-sfx |
+| `fountain-bubble` | `sound-effects/special-attractions/fountain-sparkle.ogg` | `bubble_02.ogg` | 40 CC0 Water / Splash / Slime SFX | rubberduck | CC0 1.0 Universal (Public Domain) | 15.6 KB | https://opengameart.org/content/40-cc0-water-splash-slime-sfx |
+| `secret-unlock` | `sound-effects/special-attractions/secret-unlock.ogg` | `bookOpen.ogg` | 50 RPG Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 8.1 KB | https://opengameart.org/content/50-rpg-sound-effects |
+| `mystery-ticket` | `sound-effects/special-attractions/mystery-ticket-open.ogg` | `cards-pack-open-1.ogg` | 54 Casino Sound Effects | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 12.4 KB | https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips |
+| `countdown-tick` | `sound-effects/countdown/countdown-tick.ogg` | `tick_002.ogg` | Interface Sounds | Kenney (kenney.nl) | CC0 1.0 Universal (Public Domain) | 4.4 KB | https://opengameart.org/content/interface-sounds |
+| `countdown-firework-1` | `sound-effects/countdown/firework-burst-1.ogg` | `fw_01.ogg` | 25 CC0 Bang / Firework SFX | rubberduck | CC0 1.0 Universal (Public Domain) | 48.2 KB | https://opengameart.org/content/25-cc0-bang-firework-sfx |
+| `countdown-firework-2` | `sound-effects/countdown/firework-burst-2.ogg` | `fw_03.ogg` | 25 CC0 Bang / Firework SFX | rubberduck | CC0 1.0 Universal (Public Domain) | 50.1 KB | https://opengameart.org/content/25-cc0-bang-firework-sfx |
+| `countdown-celebrate` | `sound-effects/countdown/midnight-fireworks-cheer.mp3` | `fireworks_applause.mp3` | Fireworks With Applause Happy People | Almitory | CC0 1.0 Universal (Public Domain) | 3727.7 KB | https://opengameart.org/content/fireworks-with-applause-happy-people |
+
+## Mixing & Audibility Notes
+- **Default Application Mix:** Master volume `0.68`, BGM bus `0.65`, SFX bus `0.78`, routed through a gentle Web Audio `DynamicsCompressorNode` (`threshold -14 dB`, `ratio 3:1`) so the carnival ambience is clearly audible at normal device volume without distortion or clipping.
+- **WAV Normalization:** Sourced WAV files (`carnival-bell.wav`, `clock-tick.wav`, `lever-pull.wav`, `gears-spin.wav`, `fortune-bell.wav`) were peak-normalized with Python `scipy` + `numpy` to `-1.3 dBFS` (`0.86` peak) with smooth fade-outs.
+- **Per-Track Calibration:** Individual track gains are configured in `04-WEBSITE-PROJECT/data/audio-manifest.json`.

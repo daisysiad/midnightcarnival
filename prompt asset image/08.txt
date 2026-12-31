@@ -1,0 +1,216 @@
+# GAME ALLEY — INTERIOR ARCHITECTURE & ENVIRONMENT ILLUSTRATION
+# MIDNIGHT CARNIVAL
+
+Create a richly detailed standalone interior illustration of GAME ALLEY, the main interactive arcade and carnival games hall inside MAIN MIDWAY.
+
+This interior must represent a lively, colorful, spacious collection of traditional carnival games and vintage arcade attractions.
+
+It will serve as the official interior environment reference for the 26 playable games in the MIDNIGHT CARNIVAL website.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use the following references:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed MIDNIGHT CARNIVAL map.
+- `07_main_midway_building.png`, once generated.
+
+Maintain the same architecture, colors, materials, ornamentation, and illustration technique.
+
+This is the interior of the Main Midway building, not a separate unrelated arcade.
+
+## 02. INTERIOR IDENTITY
+
+Game Alley should feel like a magical indoor carnival arcade.
+
+Its atmosphere combines:
+
+- Traditional fairground game stalls.
+- Vintage arcade cabinets.
+- Colorful wooden booths.
+- Warm marquee lighting.
+- Decorative carnival signage.
+- Playful game counters.
+- A festive nighttime atmosphere.
+
+The interior must feel visually rich and full of activities without becoming overcrowded.
+
+## 03. SPATIAL ORGANIZATION
+
+Create a spacious interior with several recognizable areas.
+
+### CENTRAL GAME FLOOR
+
+A broad central walkway with visible floor space.
+
+It should provide visual breathing room and connect the different game sections.
+
+### CLASSIC CARNIVAL GAMES
+
+Include a series of wooden carnival game counters and small booth structures.
+
+Their architecture may suggest:
+
+- Ring toss.
+- Bottle knockdown.
+- Balloon games.
+- Target games.
+- Mystery games.
+- Prize-based games.
+
+These are environmental representations only.
+
+Do not depict complete gameplay instructions or detailed game mechanics.
+
+### VINTAGE ARCADE CORNER
+
+Include several old-fashioned upright arcade cabinets.
+
+Use distinctive cabinet silhouettes, colorful painted panels, illuminated screens, decorative buttons, and gold trim.
+
+### PUZZLE AND MEMORY CORNER
+
+Include a smaller area with decorative game counters and visual puzzle displays.
+
+### REFLEX AND CHALLENGE CORNER
+
+Include several compact game stations with illuminated indicators and vintage control panels.
+
+### GAME ALLEY PRIZE COUNTER
+
+Include a decorative prize display counter near one side of the interior.
+
+It should visually connect the arcade experience to the wider carnival prize collection.
+
+## 04. ARCHITECTURAL DETAILS
+
+Use a high-ceilinged pavilion interior with:
+
+- Exposed decorative wooden beams.
+- Painted ceiling panels.
+- Burgundy and ivory structural supports.
+- Champagne-gold trim.
+- Decorative hanging banners.
+- Small hanging lanterns.
+- Warm marquee light fixtures.
+- Ornamental wall panels.
+
+Use striped fabric awnings and decorative booth roofs as recurring architectural details.
+
+The ceiling should feel spacious and layered.
+
+## 05. GAME STATION DESIGN
+
+Create a varied arrangement of game stations.
+
+Each station should have a recognizable silhouette and distinct color treatment.
+
+Include:
+
+- Small counter-based games.
+- Upright arcade machines.
+- Compact mechanical game stations.
+- Decorative prize counters.
+- Vintage wooden game cabinets.
+- Small interactive-looking booths.
+
+Do not make every machine identical.
+
+Use different rooflines, counter shapes, cabinet sizes, and decorative details.
+
+## 06. FLOOR AND SURFACE MATERIALS
+
+Use warm painted wooden flooring or decorative vintage floor tiles.
+
+Include subtle floor patterns that guide the visitor through the room.
+
+Use the official materials:
+
+- Painted wood.
+- Warm ivory surfaces.
+- Burgundy panels.
+- Champagne-gold trims.
+- Striped canvas.
+- Subtle enamel details.
+
+Avoid modern polished mall flooring.
+
+## 07. LIGHTING AND ATMOSPHERE
+
+Create a warm nighttime carnival atmosphere.
+
+Include:
+
+- Golden hanging lights.
+- Warm marquee bulbs.
+- Small illuminated game signs.
+- Soft light from arcade screens.
+- Decorative lanterns.
+- Gentle ambient illumination.
+
+Maintain sufficient brightness to make every game station visible.
+
+Avoid excessive darkness or overwhelming neon.
+
+## 08. DECORATIVE DETAILS
+
+Include:
+
+- Star-shaped ornaments.
+- Crescent moons.
+- Vintage ribbons.
+- Small hanging bunting.
+- Decorative wooden plaques.
+- Ornamental borders.
+- Painted stars.
+- Small gold flourishes.
+
+All signage should be blank or contain only a few clear, intentional labels.
+
+Do not generate random text.
+
+## 09. CAMERA AND COMPOSITION
+
+Use a slightly elevated interior three-quarter view.
+
+The camera must show:
+
+- The central floor.
+- Multiple game stations.
+- Arcade cabinets.
+- Ceiling details.
+- Prize counter.
+- Clear spatial separation between activity areas.
+
+The composition should feel like a complete interior environment that visitors could explore.
+
+Avoid extreme wide-angle distortion.
+
+Do not crop important game stations or major structural elements.
+
+## 10. OUTPUT REQUIREMENTS
+
+- One complete interior environment illustration.
+- Landscape-oriented.
+- High resolution.
+- Consistent hand-painted 2D style.
+- Clear spatial organization.
+- Detailed architecture.
+- No collage.
+- No multiple alternative interiors.
+
+## 11. STRICT RESTRICTIONS
+
+No people, characters, mascots, modern shopping mall elements, futuristic arcade design, photorealism, 3D rendering, unrelated architecture, or excessive neon.
+
+Do not depict a specific game as the entire focus.
+
+The purpose is to show the complete Game Alley environment.
+
+FINAL OBJECTIVE:
+
+Create the official interior environment illustration for GAME ALLEY.
+
+It must feel like a spacious, magical vintage carnival arcade containing multiple recognizable game areas and provide a consistent environment for all 26 playable games.

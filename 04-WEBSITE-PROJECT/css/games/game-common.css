@@ -1,0 +1,485 @@
+/* ==========================================================================
+   MIDNIGHT CARNIVAL — Shared Arcade Booth & Game Controls Styling
+   ========================================================================== */
+
+.arcade-booth-page {
+  padding-block: var(--space-4) var(--space-7);
+}
+
+.arcade-booth-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.arcade-booth-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: var(--text-xs);
+  color: var(--color-ink-light-muted);
+}
+
+.arcade-cabinet-shell {
+  border: 2px solid var(--color-champagne);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #161C3A;
+  box-shadow: 0 22px 58px rgba(7, 9, 22, 0.72);
+}
+
+.arcade-marquee {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  background: linear-gradient(180deg, #5D1C34 0%, #421224 100%);
+  border-bottom: 2px solid var(--color-champagne);
+}
+
+.arcade-marquee__icon {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.arcade-marquee__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.3vw, 1.7rem);
+  color: var(--color-butter);
+  line-height: 1.15;
+}
+
+.arcade-marquee__tagline {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-sm);
+  color: var(--color-ivory);
+  margin-top: 0.15rem;
+}
+
+.arcade-hud {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #121730;
+  border-bottom: 1px solid rgba(217, 166, 78, 0.42);
+}
+
+.arcade-hud__slot {
+  padding: 0.55rem 0.75rem;
+  text-align: center;
+  border-right: 1px solid rgba(217, 166, 78, 0.22);
+}
+
+.arcade-hud__slot:last-child {
+  border-right: 0;
+}
+
+.arcade-hud__lbl {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-ink-light-muted);
+}
+
+.arcade-hud__val {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: clamp(0.95rem, 1.8vw, 1.25rem);
+  color: var(--color-butter);
+}
+
+.arcade-stage {
+  padding: var(--space-5);
+  min-height: 410px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.arcade-intro,
+.arcade-result {
+  max-width: 560px;
+  margin-inline: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding-block: var(--space-4);
+}
+
+.arcade-intro__art {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+}
+
+.arcade-intro__instructions {
+  font-size: var(--text-base);
+  color: var(--color-ivory);
+  line-height: 1.65;
+}
+
+.arcade-result__kicker {
+  font-family: var(--font-serif);
+  font-size: var(--text-xs);
+  letter-spacing: 0.18em;
+  color: var(--color-champagne-bright);
+  text-transform: uppercase;
+}
+
+.arcade-result__headline {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.6vw, 2rem);
+  color: var(--color-butter);
+}
+
+.arcade-result__score {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.6vw, 2.8rem);
+  color: var(--color-ivory);
+  padding: 0.45rem 1.4rem;
+  border-top: 1px solid var(--color-champagne);
+  border-bottom: 1px solid var(--color-champagne);
+}
+
+.arcade-result__summary {
+  font-size: var(--text-sm);
+  color: var(--color-ink-light-muted);
+}
+
+/* Shared Canvas & Interactive Board Primitives */
+.arcade-canvas {
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  display: block;
+  border: 1.5px solid rgba(217, 166, 78, 0.55);
+  border-radius: 4px;
+  touch-action: none;
+  cursor: crosshair;
+  background: #141A36;
+}
+
+.arcade-board {
+  width: 100%;
+  max-width: 700px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.arcade-feedback {
+  min-height: 1.6rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-base);
+  color: var(--color-butter);
+  text-align: center;
+}
+
+/* Whack-a-Mole 3x3 Grid */
+.mole-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(84px, 140px));
+  gap: var(--space-3);
+  width: 100%;
+  justify-content: center;
+}
+
+.mole-hole {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border: 1.5px solid rgba(217, 166, 78, 0.45);
+  border-radius: 6px;
+  background: radial-gradient(circle at 50% 78%, #2E1A14 0%, #171E3E 75%);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 0.4rem;
+}
+
+.mole-hole img {
+  width: 78%;
+  height: 78%;
+  object-fit: contain;
+  transition: transform 110ms ease;
+}
+
+.mole-hole.is-up img {
+  transform: translateY(-4px) scale(1.06);
+}
+
+/* Memory Match Grid */
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(66px, 120px));
+  gap: var(--space-3);
+  width: 100%;
+  justify-content: center;
+}
+
+.memory-tile {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 1.5px solid var(--color-champagne);
+  border-radius: 6px;
+  background: #232D58;
+  transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+}
+
+.memory-tile img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  max-width: 74%;
+  max-height: 76%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.memory-tile.is-open {
+  background: var(--color-ivory);
+}
+
+.memory-tile.is-matched {
+  background: #F4E7C8;
+  border-color: var(--color-turquoise);
+  opacity: 0.85;
+}
+
+/* Choice Plaques & Visual Puzzle Options */
+.puzzle-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+  gap: var(--space-3);
+  width: 100%;
+  max-width: 560px;
+}
+
+.puzzle-choice-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 92px;
+  padding: 0.75rem;
+  border: 1.5px solid rgba(217, 166, 78, 0.55);
+  border-radius: 5px;
+  background: rgba(32, 42, 80, 0.82);
+  color: var(--color-ivory);
+  transition: transform 140ms ease, border-color 140ms ease, background 140ms ease;
+}
+
+.puzzle-choice-btn:hover:not(:disabled),
+.puzzle-choice-btn:focus-visible {
+  border-color: var(--color-butter);
+  background: rgba(100, 31, 56, 0.75);
+  transform: translateY(-2px);
+}
+
+.puzzle-choice-btn img {
+  width: 66px;
+  height: 66px;
+  object-fit: contain;
+}
+
+.puzzle-choice-btn.is-correct {
+  border-color: var(--color-turquoise);
+  background: rgba(85, 169, 164, 0.28);
+}
+
+.puzzle-choice-btn.is-wrong {
+  border-color: var(--color-coral);
+  background: rgba(231, 124, 131, 0.25);
+}
+
+/* Sequence Strip */
+.sequence-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid rgba(217, 166, 78, 0.4);
+  background: rgba(15, 20, 42, 0.7);
+  border-radius: 5px;
+}
+
+.sequence-slot {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+  background: rgba(245, 234, 215, 0.08);
+  border: 1px solid rgba(217, 166, 78, 0.35);
+}
+
+.sequence-slot img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.sequence-slot--mystery {
+  border: 2px dashed var(--color-champagne);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--color-butter);
+}
+
+/* Shell Game Stage */
+.shell-stage {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  height: 220px;
+  border-bottom: 3px solid var(--color-champagne-deep);
+  background: linear-gradient(180deg, rgba(20, 26, 54, 0.5), rgba(68, 36, 26, 0.55));
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.shell-cup {
+  position: absolute;
+  bottom: 24px;
+  width: 112px;
+  height: 120px;
+  transform: translateX(-50%);
+  transition: left 260ms var(--ease-storybook), bottom 220ms ease;
+  display: grid;
+  place-items: center;
+}
+
+.shell-cup.is-lifted {
+  bottom: 84px;
+}
+
+.shell-cup img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.shell-ball {
+  position: absolute;
+  bottom: 28px;
+  width: 34px;
+  height: 34px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #FFF8D8, #D9A64E 68%, #7F5318);
+  box-shadow: 0 0 16px rgba(241, 220, 168, 0.7);
+  transition: left 260ms var(--ease-storybook), opacity 180ms ease;
+}
+
+/* Follow the Lights 2x2 Pad */
+.lights-pad-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(110px, 160px));
+  gap: var(--space-4);
+}
+
+.light-pad-btn {
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  border: 2px solid rgba(217, 166, 78, 0.55);
+  background: rgba(20, 26, 54, 0.85);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  transition: transform 100ms ease, box-shadow 120ms ease, background 120ms ease;
+}
+
+.light-pad-btn img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.light-pad-btn.is-lit {
+  transform: scale(1.05);
+  background: var(--pad-glow, rgba(241, 220, 168, 0.32));
+  box-shadow: 0 0 28px var(--pad-color, #F1DCA8);
+  border-color: #FFF6DC;
+}
+
+/* Hidden Objects Scene */
+.hidden-scene-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  aspect-ratio: 16 / 9;
+  border: 2px solid var(--color-champagne);
+  border-radius: 4px;
+  overflow: hidden;
+  background: #141A36;
+}
+
+.hidden-scene-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.84);
+}
+
+.hidden-prop-btn {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  padding: 2px;
+  transition: transform 150ms ease, opacity 240ms ease;
+}
+
+.hidden-prop-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.65));
+}
+
+.hidden-prop-btn:hover {
+  transform: translate(-50%, -50%) scale(1.18);
+}
+
+.hidden-prop-btn.is-found {
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(1.4);
+}
+
+@media (max-width: 600px) {
+  .arcade-stage {
+    padding: var(--space-3);
+    min-height: 360px;
+  }
+
+  .memory-grid {
+    grid-template-columns: repeat(3, minmax(74px, 1fr));
+  }
+
+  .arcade-marquee {
+    padding: var(--space-3) var(--space-4);
+  }
+}

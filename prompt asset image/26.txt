@@ -1,0 +1,357 @@
+# REFLEX & TIMING — REUSABLE GAME ASSET COLLECTION
+# MIDNIGHT CARNIVAL
+# BATCH 05 — PROMPT 26
+
+Create a comprehensive REUSABLE GAME ASSET SHEET for the REFLEX & TIMING category of MIDNIGHT CARNIVAL.
+
+This collection will provide reusable visual elements for fast-response, timing, sequence-following, and reflex-based carnival arcade games, including:
+
+- Quick Click.
+- Color Rush.
+- Don't Blink.
+- Stop the Clock.
+- Follow the Lights.
+- Star Collector.
+- Reaction Challenges.
+- Other timing and reflex games.
+
+IMPORTANT: This is an asset production sheet, NOT a complete game interface or a finished game scene.
+
+Create individual illustrated components that can be extracted and animated independently by the website.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- `07_main_midway_building.png`
+- `08_game_alley_interior.png`
+
+Follow the official MIDNIGHT CARNIVAL visual identity.
+
+## 02. ART DIRECTION
+
+Create charming vintage arcade timing props with a festive carnival personality.
+
+The collection should feel like antique mechanical game equipment rather than modern electronic devices.
+
+Use:
+
+- Hand-painted 2D storybook illustration.
+- Refined clean outlines.
+- Soft painterly shading.
+- Painted wooden surfaces.
+- Ornamental brass details.
+- Colored glass.
+- Vintage mechanical components.
+- Warm illustrated lighting.
+
+Use the official MIDNIGHT CARNIVAL palette:
+
+- Burgundy.
+- Champagne Gold.
+- Butter Yellow.
+- Coral Pink.
+- Turquoise.
+- Soft Violet.
+- Midnight Blue.
+- Warm Ivory.
+
+Avoid modern minimalist interface graphics.
+
+## 03. COLORED LIGHT COLLECTION
+
+Create individual colored light objects.
+
+Include:
+
+- Circular red light.
+- Circular coral light.
+- Golden light.
+- Turquoise light.
+- Violet light.
+- Midnight-blue light.
+- Warm ivory light.
+- Small decorative star light.
+- Oval glass indicator.
+- Small lantern-shaped indicator.
+
+Create separate visual states for each relevant light:
+
+- Unlit.
+- Dimly illuminated.
+- Fully illuminated.
+- Highlighted.
+- Fading.
+
+Keep each state as a separate static illustration.
+
+The light itself must remain recognizable in all states.
+
+## 04. BUTTON COLLECTION
+
+Create several reusable illustrated arcade buttons.
+
+Include:
+
+- Round wooden button.
+- Burgundy button.
+- Turquoise button.
+- Golden button.
+- Violet button.
+- Ivory button.
+- Star-shaped button.
+- Small mechanical push button.
+- Large ornamental push button.
+- Decorative circular button with gold trim.
+
+Create separate states:
+
+- Raised.
+- Pressed.
+- Illuminated.
+- Highlighted.
+- Inactive.
+
+Each button must be illustrated from a consistent three-quarter or slightly elevated front angle.
+
+Do not draw text or symbols that resemble modern keyboard keys.
+
+## 05. CLOCK AND STOPWATCH COLLECTION
+
+Create vintage timekeeping props suitable for Stop the Clock and timing games.
+
+Include:
+
+- Small antique pocket watch.
+- Round mechanical clock.
+- Decorative wall clock face.
+- Small tabletop timer.
+- Vintage stopwatch.
+- Ornamental hourglass.
+- Small clock hand components.
+- Clock face without hands.
+- Decorative timer dial.
+
+Create separate hand positions where practical.
+
+The clock faces should be clean and readable.
+
+Use simple numerals or clear tick marks where appropriate.
+
+Do not generate incorrect or distorted clock markings.
+
+## 06. SEQUENCE INDICATOR COLLECTION
+
+Create visual indicators for Follow the Lights and sequence-based games.
+
+Include:
+
+- Circular light sequence markers.
+- Star-shaped sequence markers.
+- Colored glass indicators.
+- Small illuminated dots.
+- Directional arrows.
+- Repeating light segments.
+- Decorative sequence tiles.
+- Small mechanical indicator windows.
+
+Provide individual color variants.
+
+The components must be easy to arrange into different sequences through website code.
+
+Do not create a complete fixed sequence board.
+
+## 07. STAR COLLECTOR OBJECTS
+
+Create individual collectible stars and moving target objects.
+
+Include:
+
+- Small golden star.
+- Coral star.
+- Turquoise star.
+- Violet star.
+- Midnight-blue star.
+- Butter-yellow star.
+- Small shooting star.
+- Star with short trail.
+- Star with curved trail.
+- Special glowing star.
+- Tiny bonus star.
+- Large rare star.
+
+Provide several sizes and clear silhouette variations.
+
+Create separate versions for:
+
+- Normal.
+- Highlighted.
+- Collected.
+- Fading.
+- Bonus.
+
+These are static asset variants, not animation frames.
+
+## 08. REFLEX TARGET COLLECTION
+
+Create a collection of small, distinct reflex targets.
+
+Include:
+
+- Circular target.
+- Star target.
+- Colored glass target.
+- Small bell target.
+- Illuminated disc.
+- Decorative moving marker.
+- Small wooden target.
+- Round ornamental target.
+- Tiny floating star target.
+
+Make each target visually distinct.
+
+## 09. MECHANICAL SUPPORT COMPONENTS
+
+Create reusable mechanical props.
+
+Include:
+
+- Small lever.
+- Brass switch.
+- Mechanical toggle.
+- Rotating indicator.
+- Small gear.
+- Decorative dial.
+- Wooden control panel.
+- Brass control knob.
+- Small mechanical counter.
+- Ornamental support frame.
+
+Create separate lever positions:
+
+- Neutral.
+- Pulled.
+- Pushed.
+
+Keep the components visually simple enough to animate separately.
+
+## 10. FEEDBACK AND TIMING EFFECTS
+
+Create individual visual feedback elements.
+
+Include:
+
+- Small golden sparkle.
+- Circular highlight.
+- Starburst.
+- Short motion streak.
+- Small success sparkle cluster.
+- Gentle fading glow.
+- Decorative countdown star.
+- Small completion ornament.
+- Tiny confetti burst.
+
+Do not create realistic explosions or overwhelming visual effects.
+
+## 11. OBJECT STATE CONSISTENCY
+
+Where applicable, provide visually consistent states for:
+
+- Inactive.
+- Active.
+- Highlighted.
+- Pressed.
+- Selected.
+- Collected.
+- Completed.
+- Fading.
+
+The same object must retain its exact silhouette and proportions across its different states.
+
+Only the lighting, color intensity, or relevant mechanical position should change.
+
+## 12. ASSET SHEET COMPOSITION
+
+Organize the collection into separate visual groups:
+
+1. Colored lights.
+2. Arcade buttons.
+3. Clocks and timers.
+4. Sequence indicators.
+5. Collectible stars.
+6. Reflex targets.
+7. Mechanical controls.
+8. Feedback effects.
+
+Use a clean warm ivory background.
+
+Keep every object fully visible.
+
+Maintain generous spacing between individual components.
+
+Do not place the objects inside complete arcade machines or full game interfaces.
+
+## 13. DIGITAL ASSET PRODUCTION STANDARDS
+
+The assets will be used in animated HTML, CSS, and JavaScript games.
+
+Therefore:
+
+- Keep each component independent.
+- Use consistent viewing angles.
+- Preserve clean silhouettes.
+- Avoid excessive fine detail.
+- Provide clear state variations.
+- Make buttons and indicators readable at small sizes.
+- Keep mechanical parts visually separable.
+- Avoid complex background shadows.
+- Leave sufficient space for extraction.
+
+Do not bake animations into the illustration.
+
+The website will control all movement, timing, flashing, fading, and interaction.
+
+## 14. OUTPUT REQUIREMENTS
+
+- One comprehensive asset sheet.
+- Landscape orientation.
+- High resolution.
+- Multiple reusable individual components.
+- Clearly organized asset groups.
+- Consistent hand-painted 2D storybook style.
+- Crop-friendly composition.
+
+## 15. STRICT RESTRICTIONS
+
+No people.
+
+No characters.
+
+No mascots.
+
+No complete game screens.
+
+No modern digital interfaces.
+
+No futuristic technology.
+
+No casino machines.
+
+No photorealism.
+
+No 3D rendering.
+
+No random text.
+
+No fake labels.
+
+No watermarks.
+
+No overlapping objects.
+
+FINAL OBJECTIVE:
+
+Create the official REFLEX & TIMING reusable game asset collection for MIDNIGHT CARNIVAL, providing a broad selection of colored lights, buttons, clocks, timers, sequence indicators, collectible stars, reflex targets, mechanical controls, and visual feedback components for multiple distinct interactive arcade games.

@@ -1,0 +1,142 @@
+/* ==========================================================================
+   MIDNIGHT CARNIVAL - Keepsakes & Visitor Archive Styles
+   Clean editorial layout for the 3 final downloadable keepsakes:
+   My Midnight Carnival Record (PDF), Admission Ticket (PNG), Passport (PNG).
+   ========================================================================== */
+
+.keepsakes-page {
+  padding-block: var(--space-4) var(--space-7);
+}
+
+.ks-intro {
+  max-width: 62ch;
+}
+
+.ks-overview-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 280px);
+  gap: var(--space-5);
+  align-items: center;
+}
+
+.ks-summary-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: rgba(19, 25, 51, 0.55);
+}
+
+.ks-summary-strip span {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--color-ink-light-muted);
+  margin-bottom: 0.2rem;
+}
+
+.ks-summary-strip strong {
+  font-size: var(--text-base);
+}
+
+.ks-title-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+/* Consolidated Visitor Archive PDF Band */
+.ks-record-archive {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background: rgba(19, 25, 51, 0.72);
+  border: 1px solid rgba(217, 166, 78, 0.42);
+  border-left: 3px solid var(--color-turquoise);
+}
+
+.ks-record-archive__copy {
+  flex: 1 1 340px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.ks-record-archive__desc {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-ivory);
+  line-height: 1.62;
+  max-width: 68ch;
+}
+
+.ks-record-archive__action {
+  flex: 0 0 auto;
+}
+
+/* Official PNG Keepsakes Ledger */
+.ks-archive {
+  padding-top: var(--space-2);
+  gap: var(--space-4);
+}
+
+.ks-archive__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+}
+
+.ks-ledger {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+  gap: var(--space-3) var(--space-5);
+}
+
+.ks-ledger-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: rgba(19, 25, 51, 0.65);
+  border: 1px solid rgba(217, 166, 78, 0.3);
+}
+
+.ks-ledger-row__title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-base);
+  color: var(--color-butter);
+}
+
+.ks-ledger-row__detail {
+  margin: 0.25rem 0 0;
+  font-size: var(--text-xs);
+  color: var(--color-ink-light-muted);
+  line-height: 1.5;
+}
+
+.ks-ledger-row__action {
+  flex-shrink: 0;
+}
+
+@media (max-width: 860px) {
+  .ks-overview-bar {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .ks-summary-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ks-record-archive {
+    padding: var(--space-4);
+  }
+}

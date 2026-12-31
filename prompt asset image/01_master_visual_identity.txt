@@ -1,0 +1,597 @@
+# MASTER VISUAL IDENTITY & ART DIRECTION BIBLE
+# MIDNIGHT CARNIVAL
+
+Create an exceptionally detailed, professional visual identity reference board and art direction bible for an elaborate illustrated interactive New Year's Eve experience called **MIDNIGHT CARNIVAL**.
+
+This is NOT merely a promotional illustration or a decorative carnival poster.
+
+This artwork must establish the complete visual language, illustration standards, environmental design principles, material treatments, decorative vocabulary, architectural characteristics, lighting behavior, and composition rules for an entire illustrated digital world.
+
+The resulting reference will be used as the PRIMARY VISUAL AUTHORITY for approximately 38 subsequent illustration assets, including buildings, environments, game props, decorative elements, signage, character illustrations, collectibles, and digital souvenirs.
+
+Every subsequent artwork must be visually derived from this reference.
+
+---
+
+# 01. PROJECT IDENTITY
+
+**Project Name:** MIDNIGHT CARNIVAL
+
+**Tagline:** Where the Night Becomes a Little More Magical.
+
+**Event:** New Year's Eve 2026–2027.
+
+**Concept:** An elaborate, enchanting, whimsical vintage carnival that appears during the final night of the year, offering visitors a world of games, fortunes, discoveries, celestial wonders, keepsakes, and midnight celebrations.
+
+**Core Experience:** Visitors enter a magical illustrated carnival and explore its interconnected attractions through an interactive digital experience.
+
+The visual identity must communicate:
+
+- Wonder and discovery.
+- Festivity and celebration.
+- Nostalgia and storybook charm.
+- Celestial mystery.
+- Playfulness and warmth.
+- Intricate vintage craftsmanship.
+- A sense of a complete fictional destination.
+
+The world should feel imaginative and full of life, but never childish, gloomy, frightening, or excessively luxurious.
+
+It must have a distinctive identity that remains recognizable even when an individual illustration is viewed separately.
+
+---
+
+# 02. PRIMARY ART DIRECTION
+
+Establish a carefully balanced visual language combining:
+
+1. Whimsical European vintage storybook illustration.
+2. Traditional travelling carnival aesthetics.
+3. Antique amusement park architecture.
+4. Celestial fantasy and astronomical ornamentation.
+5. Vintage illustrated children's literature.
+6. Decorative fairground craftsmanship.
+7. Festive New Year's Eve atmosphere.
+
+The aesthetic should feel like discovering a beautifully illustrated vintage carnival storybook with a sophisticated, colorful, magical visual identity.
+
+Avoid generic fantasy aesthetics.
+
+Avoid turning the carnival into a medieval fantasy kingdom, a gothic fairground, a circus horror attraction, or a modern amusement park.
+
+The visual identity should be whimsical and vintage without looking outdated, gloomy, or excessively distressed.
+
+---
+
+# 03. MASTER ILLUSTRATION TECHNIQUE
+
+This section is extremely important.
+
+Define one consistent illustration technique for every subsequent asset.
+
+## Rendering characteristics
+
+- High-quality hand-painted 2D illustration.
+- Carefully controlled expressive outlines.
+- Delicate, refined linework.
+- Painterly shading with soft color transitions.
+- Layered illustrated details.
+- Subtle highlights and shadow variations.
+- Carefully rendered decorative surfaces.
+- Rich visual details without excessive micro-textures.
+- A cohesive illustrated finish across architectural and object illustrations.
+
+## Linework
+
+Establish a recognizable linework character:
+
+- Fine but visible outlines.
+- Slightly organic hand-drawn character.
+- Controlled variation in line thickness.
+- Delicate ornamental detailing.
+- Clearly defined silhouettes.
+- No excessively thick cartoon outlines.
+- No sharp technical vector appearance.
+
+The outlines should feel handcrafted and expressive.
+
+## Shading and texture
+
+Use:
+
+- Soft painterly shadows.
+- Subtle dimensional shading.
+- Controlled highlights.
+- Gentle color blending.
+- Fine illustrated surface details.
+- Light paper grain where appropriate.
+
+Textures must enhance the illustration rather than obscure its shapes.
+
+Avoid excessive grunge, heavy noise, dirty paper, distressed surfaces, or rough sketch rendering.
+
+## Strict rendering direction
+
+The entire project must remain 2D.
+
+No 3D rendering, CGI, photorealism, realistic photography, plastic-looking surfaces, or artificial 3D game assets.
+
+---
+
+# 04. MASTER COLOR SYSTEM
+
+Establish the official MIDNIGHT CARNIVAL color palette.
+
+These colors are mandatory primary references.
+
+## Primary colors
+
+- Deep Burgundy: #641F38
+- Champagne Gold: #D9A64E
+- Butter Cream: #F1DCA8
+- Coral Pink: #E77C83
+- Turquoise: #55A9A4
+- Soft Violet: #8975B8
+- Midnight Blue: #202A50
+- Warm Ivory: #F5EAD7
+
+## Color hierarchy
+
+Define how the colors should be distributed throughout the visual world.
+
+**Grounding colors:**
+Midnight Blue and Deep Burgundy.
+
+These establish the visual identity of major buildings, night environments, important structures, and elegant decorative elements.
+
+**Highlight colors:**
+Champagne Gold and Butter Cream.
+
+These are used for illuminated details, ornamental borders, signage, celestial accents, metallic decorations, and important visual focal points.
+
+**Festive accent colors:**
+Coral Pink, Turquoise, and Soft Violet.
+
+These introduce variety into carnival booths, game props, decorative elements, collectibles, and attraction details.
+
+**Neutral supporting color:**
+Warm Ivory.
+
+This is used for paper surfaces, signage backgrounds, ticket materials, decorative frames, and lighter architectural details.
+
+## Color behavior
+
+Establish the following rules:
+
+- Colors must remain harmonious across different illustrations.
+- Burgundy and midnight blue should provide visual depth.
+- Gold must feel warm and antique rather than bright yellow.
+- Coral, turquoise, and violet should provide controlled festive contrast.
+- Ivory should prevent dark compositions from becoming visually heavy.
+- Individual districts may have different dominant colors while retaining the shared palette.
+
+Include subtle lighter and darker tonal variations without introducing unrelated color families.
+
+---
+
+# 05. SHAPE LANGUAGE AND SILHOUETTE SYSTEM
+
+Establish a consistent visual vocabulary for the shapes used throughout MIDNIGHT CARNIVAL.
+
+## Architectural shapes
+
+Use a combination of:
+
+- Rounded vintage arches.
+- Elegant curved rooflines.
+- Decorative gables.
+- Striped tent silhouettes.
+- Ornamental towers.
+- Small domes.
+- Curved awnings.
+- Arched windows.
+- Decorative wooden doors.
+- Layered roof structures.
+
+Architecture should feel charming, handcrafted, and slightly theatrical.
+
+## Object shapes
+
+Game props, collectible objects, and decorative items should use:
+
+- Clear recognizable silhouettes.
+- Rounded or gently ornamental forms.
+- Carefully defined edges.
+- Expressive but controlled proportions.
+- Decorative vintage detailing.
+
+Avoid overly geometric modern UI-like shapes.
+
+## Ornamental shapes
+
+Establish recurring motifs:
+
+- Crescent moons.
+- Five-pointed and decorative celestial stars.
+- Floral curls.
+- Scalloped edges.
+- Curved ribbons.
+- Ornamental corner flourishes.
+- Decorative arches.
+- Small symmetrical flourishes.
+- Vintage medallion silhouettes.
+
+These motifs should become recognizable recurring elements throughout the project.
+
+---
+
+# 06. ARCHITECTURAL DESIGN LANGUAGE
+
+Define the architectural characteristics of the entire carnival.
+
+The carnival consists of several distinct districts, but all buildings must belong to one architectural family.
+
+## Common architectural characteristics
+
+- Vintage travelling carnival inspiration.
+- Painted wooden structures.
+- Decorative columns.
+- Curved awnings.
+- Ornamental window frames.
+- Layered rooflines.
+- Small towers and cupolas.
+- Striped canvas details.
+- Antique gold trims.
+- Warm illuminated windows.
+- Decorative signs integrated into the architecture.
+
+## Building personality
+
+Each building should have:
+
+- A distinct silhouette.
+- A recognizable entrance.
+- A clear roof structure.
+- Distinctive windows and decorative details.
+- A coherent color identity.
+- An identifiable function.
+
+However, every building must still feel as though it belongs to MIDNIGHT CARNIVAL.
+
+The architecture must never look like unrelated buildings collected from different fantasy worlds.
+
+---
+
+# 07. MATERIAL AND SURFACE LANGUAGE
+
+Define how different materials are illustrated.
+
+## Painted wood
+
+- Warm painted wooden surfaces.
+- Subtle wood-grain suggestions.
+- Carefully illustrated edges.
+- Vintage painted finishes.
+
+## Antique metal and gold
+
+- Warm champagne-gold appearance.
+- Refined highlights.
+- Decorative metalwork.
+- Subtle antique finish.
+
+Avoid highly reflective chrome or realistic metallic rendering.
+
+## Fabric and canvas
+
+- Soft painted fabric surfaces.
+- Vintage stripes.
+- Decorative folds.
+- Subtle fabric shading.
+
+## Glass
+
+- Gentle translucent highlights.
+- Soft reflections.
+- Warm illuminated interior windows.
+- Delicate glass details.
+
+## Paper and printed materials
+
+- Warm ivory paper.
+- Subtle parchment texture.
+- Refined printed ornamentation.
+- Vintage ticket and certificate appearance.
+
+All material treatments must remain consistent with the hand-painted 2D illustration technique.
+
+---
+
+# 08. LIGHTING AND ATMOSPHERIC SYSTEM
+
+MIDNIGHT CARNIVAL takes place at night, but the environment must remain warm, colorful, and clearly visible.
+
+Establish one consistent lighting language.
+
+## Main lighting sources
+
+- Warm carnival bulbs.
+- Decorative lanterns.
+- Illuminated marquee signs.
+- Warm interior windows.
+- Soft celestial illumination.
+- Gentle golden reflections.
+
+## Ambient atmosphere
+
+Use:
+
+- Deep but readable midnight-blue skies.
+- Soft warm light around important structures.
+- Subtle atmospheric depth.
+- Small glowing decorative accents.
+- Carefully controlled light contrast.
+
+## Lighting restrictions
+
+Avoid:
+
+- Strong neon glow.
+- Cyberpunk lighting.
+- Excessive bloom.
+- Extremely dark shadows.
+- High-contrast horror lighting.
+- Blinding white highlights.
+
+The lighting should feel like a warm magical carnival glowing against a beautiful midnight sky.
+
+---
+
+# 09. ENVIRONMENT AND LANDSCAPE LANGUAGE
+
+Establish the visual treatment for environmental elements.
+
+## Vegetation
+
+- Storybook trees.
+- Decorative shrubs.
+- Small flower beds.
+- Curved ornamental plants.
+- Vintage garden arrangements.
+- Delicate foliage.
+
+## Ground and pathways
+
+- Painted stone pathways.
+- Curved carnival walkways.
+- Decorative paving patterns.
+- Small ornamental borders.
+- Carefully illustrated grass areas.
+
+## Sky and celestial environment
+
+- Midnight-blue sky.
+- Delicate stars.
+- Crescent moons.
+- Small constellation patterns.
+- Subtle atmospheric clouds.
+- Gentle decorative sparkles.
+
+These elements should complement architecture without overwhelming it.
+
+---
+
+# 10. DECORATIVE VOCABULARY
+
+Establish the recurring decorative language.
+
+Use a consistent combination of:
+
+- Antique gold ornamentation.
+- Vintage floral curls.
+- Celestial motifs.
+- Decorative stars and moons.
+- Scalloped borders.
+- Vintage bunting.
+- Curved ribbons.
+- Ornamental signage.
+- Decorative ticket shapes.
+- Small hanging ornaments.
+- Carnival light strings.
+- Elegant frame corners.
+
+Decorations should be intricate enough to create a rich visual identity but controlled enough to remain readable in digital interfaces.
+
+---
+
+# 11. TYPOGRAPHY AND SIGNAGE DIRECTION
+
+Establish a visual direction for all future lettering and signage.
+
+The carnival should use typography inspired by:
+
+- Vintage carnival posters.
+- Antique amusement park signs.
+- Decorative storybook chapter headings.
+- Classic admission tickets.
+- Ornamental illustrated labels.
+
+Typography should feel expressive, warm, and distinctive.
+
+Use decorative lettering for major attraction titles and more restrained vintage lettering for smaller informational signs.
+
+Avoid overly elaborate lettering that becomes unreadable.
+
+Do not force decorative text into every illustration.
+
+Text can be added separately through website code whenever precision is important.
+
+---
+
+# 12. COMPOSITION AND PERSPECTIVE RULES
+
+Establish consistent composition principles for future illustrations.
+
+## Environmental illustrations
+
+- Clear visual focal point.
+- Readable architectural silhouettes.
+- Balanced decorative details.
+- Layered environmental depth.
+- Consistent perspective within each scene.
+- Sufficient negative space where practical.
+
+## Isolated object illustrations
+
+- Clearly separated objects.
+- Complete silhouettes.
+- No accidental cropping.
+- Consistent relative scale.
+- Readable shapes.
+- Minimal distracting background.
+
+## Asset sheets
+
+- Organized categories.
+- Objects separated from one another.
+- Consistent rendering.
+- No overlapping assets.
+- Clean extraction-friendly presentation.
+
+## Perspective
+
+Environmental artwork may use front-facing, slightly elevated, or illustrated isometric perspectives depending on the scene.
+
+However, perspective must remain coherent within each illustration.
+
+Never combine incompatible viewpoints in one scene.
+
+---
+
+# 13. DIGITAL ASSET PRODUCTION STANDARDS
+
+This visual identity will be used in a large interactive website.
+
+Therefore, establish practical visual production standards.
+
+All future artwork must be designed with potential web implementation in mind.
+
+Important requirements:
+
+- Major buildings should have identifiable silhouettes.
+- Small props should remain recognizable at reduced sizes.
+- Decorative objects should be easy to crop and reuse.
+- Asset sheets should separate individual objects clearly.
+- Important details should not depend on extremely tiny rendering.
+- Illustrations should remain visually attractive on mobile screens.
+- Background compositions should leave usable space where website text may appear.
+- Individual objects should not be unnecessarily attached to complex backgrounds.
+
+When a prompt requests an asset sheet, prioritize clear isolated objects over elaborate environmental composition.
+
+---
+
+# 14. MASTER VISUAL REFERENCE BOARD COMPOSITION
+
+The final artwork must function as a professional visual identity and art direction reference board.
+
+Do not simply create a single scenic carnival landscape.
+
+Create one carefully organized landscape-oriented reference board containing several coordinated visual studies.
+
+Include:
+
+**A. HERO ENVIRONMENT STUDY**
+
+A small but richly detailed illustration of a magical vintage carnival environment showing its architectural and atmospheric identity.
+
+**B. ARCHITECTURAL LANGUAGE STUDY**
+
+A selection of small architectural examples demonstrating roof shapes, arches, windows, awnings, doors, and decorative structures.
+
+**C. MATERIAL AND SURFACE STUDY**
+
+Visual samples of painted wood, antique gold, striped canvas, warm paper, and softly illuminated glass.
+
+**D. COLOR PALETTE STUDY**
+
+Clearly distinguishable swatches of all eight official colors, including their exact color relationships.
+
+**E. DECORATIVE VOCABULARY STUDY**
+
+Examples of celestial ornaments, floral flourishes, decorative ribbons, scalloped shapes, and carnival details.
+
+**F. LIGHTING STUDY**
+
+A small comparison of warm carnival bulbs, illuminated signs, midnight ambient light, and gentle celestial highlights.
+
+**G. OBJECT AND SILHOUETTE STUDY**
+
+Several representative small decorative objects demonstrating the shape language and rendering technique.
+
+Arrange these sections in a coherent, premium visual art direction board.
+
+The board should be visually rich but carefully organized.
+
+Do not make it look like an ordinary corporate presentation or a plain technical document.
+
+It should itself feel like a beautifully illustrated vintage carnival design bible.
+
+---
+
+# 15. STRICT GLOBAL CONSISTENCY RULES
+
+This image is the primary visual authority for every subsequent MIDNIGHT CARNIVAL illustration.
+
+All future assets must follow these rules:
+
+1. Maintain the same hand-painted 2D illustration technique.
+2. Preserve the official eight-color palette.
+3. Preserve the same linework character.
+4. Preserve the same painterly shading.
+5. Preserve the same material treatment.
+6. Preserve the same architectural vocabulary.
+7. Preserve the same ornamental motifs.
+8. Preserve the same warm midnight lighting.
+9. Preserve the same whimsical vintage storybook atmosphere.
+10. Preserve the same visual balance between detailed decoration and readable silhouettes.
+
+Individual districts may have their own visual personalities, but must remain part of the same world.
+
+Do not randomly introduce new illustration styles, rendering techniques, or unrelated aesthetics.
+
+---
+
+# 16. EXCLUSIONS
+
+The master reference must not introduce any mascot or recurring character.
+
+Do not include:
+
+- Human characters.
+- Character portraits.
+- Mascots.
+- Animals.
+- Tarot card illustrations.
+- Individual game scenes.
+- Modern technology.
+- Futuristic or cyberpunk elements.
+- Horror imagery.
+- Photorealistic objects.
+- 3D models.
+- Existing brand logos.
+- Copyrighted franchise references.
+- Watermarks.
+- Random or malformed typography.
+
+---
+
+# FINAL OBJECTIVE
+
+Produce an exceptionally cohesive, detailed, high-resolution, landscape-oriented visual identity reference board for MIDNIGHT CARNIVAL.
+
+The result must be comprehensive enough to guide the creation of dozens of subsequent illustrations without losing visual consistency.
+
+This artwork must establish not only what MIDNIGHT CARNIVAL looks like, but also HOW every future element should be illustrated.
+
+Treat this as the definitive MASTER ART DIRECTION BIBLE for the entire project.

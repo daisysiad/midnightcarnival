@@ -1,0 +1,145 @@
+# 28 — ORACLE CARD BACK DESIGN
+**Filename:** `28_oracle_card_back_design.png`
+
+Create one complete, original, high-quality oracle card back design for the Fortune Booth of MIDNIGHT CARNIVAL, a whimsical vintage New Year carnival experience.
+
+## 1. Project Context
+
+This design will be used as the universal backside for an entire digital oracle deck.
+
+The website will contain many different oracle messages, categories, and reading results, but every card must use this exact same backside design. The messages and interpretations will be stored as website data and displayed separately.
+
+Therefore, create ONE distinctive, reusable card back design only.
+
+Do not create a collection of different card backs.
+
+## 2. Visual Direction
+
+Follow the established MIDNIGHT CARNIVAL visual identity:
+
+- Whimsical vintage storybook illustration.
+- Elegant old-fashioned carnival ornamentation.
+- Celestial and mystical atmosphere.
+- Refined decorative details inspired by vintage playing cards, antique stationery, and old fortune-telling objects.
+- Hand-painted 2D illustration.
+- Rich but balanced decorative composition.
+
+The result should feel like a treasured object from an enchanting midnight carnival, not a dark occult artifact.
+
+## 3. Card Shape and Composition
+
+Create one complete vertical rectangular card.
+
+Recommended aspect ratio: approximately 2:3.
+
+The card must be:
+- Perfectly front-facing.
+- Vertically aligned.
+- Symmetrical in its overall composition.
+- Fully visible, including all four corners.
+- Surrounded by a clearly defined decorative border.
+- Centered on the canvas.
+- Presented without perspective distortion.
+
+Do not show the card in someone's hand, on a table, or inside a room.
+
+The output must show the card artwork itself, not a product mockup.
+
+## 4. Central Artwork
+
+Create a distinctive celestial emblem in the center.
+
+The emblem may combine:
+- A radiant midnight star.
+- A delicate crescent moon.
+- Small surrounding stars.
+- Fine celestial orbit lines.
+- Subtle ornamental flourishes.
+- Tiny decorative sparkles.
+
+The central emblem should be memorable and recognizable even at a small display size.
+
+It must remain decorative rather than becoming a character or mascot.
+
+Do not include a human figure, face, animal mascot, or anthropomorphic star.
+
+## 5. Decorative Border
+
+Create a sophisticated ornamental border around the entire card.
+
+Use a combination of:
+- Fine double-line framing.
+- Vintage corner flourishes.
+- Small celestial symbols.
+- Delicate geometric ornamentation.
+- Subtle floral or scrollwork accents.
+- Tiny decorative dots and stars.
+
+The border should look carefully designed and balanced.
+
+Keep the decorative elements away from the card's outermost edge so that the artwork can be cropped without cutting important details.
+
+## 6. Color Palette
+
+Use the MIDNIGHT CARNIVAL palette:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+For this card back, prioritize midnight blue, burgundy, champagne gold, and ivory.
+
+Use gold as an ornamental accent rather than covering the entire design in metallic effects.
+
+## 7. Texture and Illustration Technique
+
+Use:
+- Fine hand-painted shading.
+- Subtle vintage paper texture.
+- Delicate ink outlines.
+- Controlled watercolor-like color transitions.
+- Small engraved-style ornamental details.
+
+The design should remain visually crisp and readable when scaled down for mobile screens.
+
+Avoid excessive grain, blurry details, and overly thin lines.
+
+## 8. Asset Production Requirements
+
+- Produce exactly ONE card back.
+- Keep the card isolated against a plain solid ivory background.
+- Leave generous empty space around the card.
+- Do not add extra cards, props, hands, tables, or environmental scenery.
+- Do not add drop shadows that merge with the background.
+- Make the card silhouette and edges clearly distinguishable.
+- Do not include any readable text, letters, numbers, or card titles.
+- Do not include a logo or watermark.
+
+## 9. Strict Exclusions
+
+Do not create:
+- Tarot card artwork.
+- Multiple card variations.
+- A card front.
+- A deck spread.
+- A fortune-telling room.
+- A person or tarot reader.
+- A mascot.
+- Photorealistic objects.
+- 3D rendering.
+- CGI.
+- Modern minimalist playing-card graphics.
+- Horror, demonic, or sinister occult imagery.
+
+## 10. Final Objective
+
+The final image must function as the universal backside of the MIDNIGHT CARNIVAL oracle deck.
+
+It should be visually distinctive, elegant, whimsical, and immediately recognizable as belonging to the same carnival universe.
+
+Every oracle card on the website will reuse this exact design.

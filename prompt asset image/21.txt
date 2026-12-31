@@ -1,0 +1,235 @@
+# REEVEINA YEMIMAVÉ — OFFICIAL TAROT READER SCENE
+# MIDNIGHT CARNIVAL
+# BATCH 04 — PROMPT 21
+
+Create the official MAIN CHARACTER SCENE ILLUSTRATION of REEVEINA YEMIMAVÉ, the Tarot Reader of THE TAROT PARLOUR inside FORTUNE SQUARE, MIDNIGHT CARNIVAL.
+
+This illustration must depict Reeveina naturally inhabiting her established Tarot Parlour environment.
+
+She is the central character of this scene.
+
+The result should feel like a beautifully illustrated moment from a magical vintage carnival storybook.
+
+IMPORTANT CHARACTER IDENTITY:
+
+The character's official name is REEVEINA YEMIMAVÉ.
+
+Her facial appearance must follow the supplied Karina (Yoo Ji-min) visual reference, as established in `18_reeveina_character_reference.png`.
+
+Karina is the facial visual reference only. Do not use Karina as the character's name or replace Reeveina's identity.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `18_reeveina_character_reference.png`
+- `19_reeveina_expression_sheet.png`
+- `20_reeveina_pose_sheet.png`
+- `10_tarot_parlour_interior.png`
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+
+All references must be respected.
+
+Priority order:
+
+1. Prompt 18 determines Reeveina's facial appearance, hairstyle, costume, and proportions.
+2. Prompt 19 determines her expression style.
+3. Prompt 20 determines her body language and pose.
+4. Prompt 10 determines the Tarot Parlour environment.
+5. The master visual identity determines the overall rendering style.
+
+Do not redesign any established element.
+
+## 02. CHARACTER APPEARANCE
+
+Depict REEVEINA YEMIMAVÉ exactly as established in the master character reference.
+
+Preserve:
+
+- Facial structure.
+- Recognizable facial characteristics.
+- Eye shape.
+- Hair color and hairstyle.
+- Skin tone.
+- Body proportions.
+- Official tarot reader costume.
+- All established costume details.
+
+Her outfit must remain identical to Prompt 18.
+
+Do not invent a new costume for this scene.
+
+## 03. MAIN CHARACTER POSE
+
+Place Reeveina seated naturally behind the central tarot reading table.
+
+Her posture should communicate that she is ready to welcome a visitor for a personal reading.
+
+Include:
+
+- A graceful seated posture.
+- Relaxed shoulders.
+- Natural hand placement.
+- An approachable and composed expression.
+- Gentle eye contact toward the viewer.
+
+Her body language should feel inviting rather than theatrical.
+
+She should appear to be the resident reader of this room, not a visitor or decorative background character.
+
+## 04. TAROT READING TABLE
+
+Use the exact central table design established in `10_tarot_parlour_interior.png`.
+
+Preserve:
+
+- Table shape.
+- Burgundy velvet covering.
+- Champagne-gold ornamental edging.
+- Existing decorative details.
+- Overall table proportions.
+
+Keep the table surface mostly clear.
+
+A small generic deck of tarot cards may be placed neatly near Reeveina's hands.
+
+Do not generate random card spreads.
+
+Do not generate recognizable tarot card faces.
+
+The actual 78 tarot card images will be supplied and rendered separately by the website.
+
+## 05. CHARACTER AND ENVIRONMENT INTEGRATION
+
+Reeveina must be naturally integrated into the illustrated room.
+
+Ensure:
+
+- Her scale matches the furniture.
+- Her chair supports her seated posture.
+- Her body interacts naturally with the table.
+- Lighting matches the room.
+- Shadows and highlights are consistent with the environment.
+- Her illustrated outlines and textures match the background.
+
+Do not make her look like a separate photograph, sticker, cutout, or pasted character.
+
+## 06. BACKGROUND ENVIRONMENT
+
+Use the established Tarot Parlour interior.
+
+Retain the recognizable details:
+
+- Burgundy velvet drapery.
+- Soft violet fabric panels.
+- Champagne-gold ornaments.
+- Vintage wooden cabinet.
+- Celestial wall decorations.
+- Warm lanterns.
+- Decorative shelves.
+- Soft ambient lighting.
+- Antique furniture.
+
+Do not redesign the room or introduce unrelated architecture.
+
+The background should remain detailed but must not compete with Reeveina.
+
+## 07. ATMOSPHERE AND LIGHTING
+
+Create a warm, intimate, gently mysterious atmosphere.
+
+Use:
+
+- Soft golden illumination.
+- Warm lantern light.
+- Subtle reflected light on the table.
+- Gentle shadows.
+- Soft highlights on Reeveina's hair and costume.
+- Delicate ambient lighting.
+
+Avoid dramatic horror lighting, intense magical effects, or excessive glowing particles.
+
+## 08. COMPOSITION AND CAMERA
+
+Use a medium-wide three-quarter interior composition.
+
+Show:
+
+- Reeveina seated behind the central table.
+- Her upper body and hands clearly.
+- The central tarot reading surface.
+- Her reader's chair.
+- Enough surrounding interior to establish the location.
+
+Reeveina should be the primary focal point.
+
+Her face must be large enough to recognize.
+
+Do not hide her hands behind the table or crop her face.
+
+Maintain a balanced composition with sufficient negative space around the character.
+
+## 09. WEBSITE IMPLEMENTATION CONSIDERATIONS
+
+This illustration will serve as the main visual scene for the Tarot Parlour experience.
+
+The website will place interactive digital tarot cards and reading controls over or alongside the scene.
+
+Therefore:
+
+- Keep the reading table visually clear.
+- Do not place important decorative elements over the central table surface.
+- Avoid unnecessary objects around Reeveina's hands.
+- Preserve a readable visual hierarchy.
+- Make the character and environment distinguishable on mobile screens.
+
+Do not paint website buttons, interface panels, text boxes, or digital controls into the illustration.
+
+## 10. OUTPUT REQUIREMENTS
+
+- One complete character-and-environment illustration.
+- Landscape orientation.
+- High resolution.
+- Hand-painted 2D storybook illustration.
+- Consistent character identity.
+- Consistent costume and hairstyle.
+- Consistent Tarot Parlour architecture.
+- Natural character integration.
+- No collage.
+- No alternate versions.
+
+## 11. STRICT RESTRICTIONS
+
+No additional people.
+
+No substitute tarot reader.
+
+No alternate character face.
+
+No costume changes.
+
+No hairstyle changes.
+
+No distorted anatomy.
+
+No malformed hands.
+
+No photorealism.
+
+No 3D rendering.
+
+No horror elements.
+
+No random writing.
+
+No fake typography.
+
+No generated tarot card spreads.
+
+FINAL OBJECTIVE:
+
+Create the definitive official scene of REEVEINA YEMIMAVÉ working as the resident Tarot Reader inside THE TAROT PARLOUR. Her facial appearance must follow the supplied Karina visual reference, while her name, character identity, costume, and role remain REEVEINA YEMIMAVÉ.
+
+The final illustration must seamlessly combine the established character design with the official Tarot Parlour interior of MIDNIGHT CARNIVAL.

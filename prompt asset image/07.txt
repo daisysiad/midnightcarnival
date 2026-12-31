@@ -1,0 +1,219 @@
+# MAIN MIDWAY — EXTERIOR ARCHITECTURE ILLUSTRATION
+# MIDNIGHT CARNIVAL
+
+Create a highly detailed, standalone exterior architectural illustration of MAIN MIDWAY, the central vintage carnival games district of MIDNIGHT CARNIVAL.
+
+This illustration will serve as the official exterior building reference for the Main Midway district in a large interactive New Year carnival website.
+
+It must depict a complete, visually distinctive carnival games pavilion that feels like an authentic part of the established MIDNIGHT CARNIVAL world.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use the supplied MIDNIGHT CARNIVAL visual references:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed illustrated MIDNIGHT CARNIVAL map.
+
+The master identity determines the illustration technique and overall atmosphere.
+
+The design system determines the official colors, material appearance, and ornamental language.
+
+The decorative asset sheet provides the established visual vocabulary for stars, ribbons, lights, flowers, and vintage embellishments.
+
+The map is the spatial and architectural reference for the existing Main Midway district.
+
+Preserve the established world. Do not redesign the carnival.
+
+## 02. BUILDING IDENTITY
+
+Main Midway is the lively central games and amusement district.
+
+Its exterior should communicate:
+
+- Playfulness.
+- Vintage travelling carnival charm.
+- Colorful arcade entertainment.
+- Warm festive lighting.
+- A welcoming atmosphere.
+- A rich collection of traditional carnival games.
+
+It should look like a permanent illustrated carnival pavilion rather than a generic modern arcade building.
+
+## 03. ARCHITECTURAL FORM
+
+Design a large, open-front carnival pavilion with a collection of connected game stalls and decorative structures.
+
+The building should have:
+
+- A prominent central entrance.
+- Several smaller open-front game booths.
+- A recognizable main pavilion roof.
+- Decorative side structures.
+- A welcoming front arcade walkway.
+- A balanced arrangement of individual game-stall entrances.
+- A clear architectural silhouette.
+
+Use a combination of vintage carnival pavilion architecture and traditional travelling fairground booth design.
+
+Include a mixture of peaked tent roofs, striped awnings, painted wooden structures, and small decorative roof extensions.
+
+The architecture should feel cohesive rather than like unrelated stalls placed together.
+
+## 04. ROOF AND FACADE DESIGN
+
+Use the established carnival palette:
+
+- Burgundy.
+- Champagne Gold.
+- Butter Cream.
+- Coral Pink.
+- Turquoise.
+- Soft Violet.
+- Midnight Blue.
+- Warm Ivory.
+
+Create visually interesting roof sections using:
+
+- Coral-and-ivory stripes.
+- Turquoise-and-ivory stripes.
+- Burgundy painted wooden trim.
+- Champagne-gold roof edging.
+- Small decorative scalloped awnings.
+- Vintage roof finials.
+- Small ornamental stars.
+
+The central pavilion roof should be more prominent than the smaller side stalls.
+
+Use carefully balanced roof heights to establish visual hierarchy.
+
+## 05. GAME BOOTH EXTERIORS
+
+Include several visually distinct game booth entrances.
+
+Examples of architectural booth styles:
+
+- Pointed striped carnival tents.
+- Rectangular wooden game stalls.
+- Open-front arcade booths.
+- Small decorative ticket-style kiosks.
+- Vintage counter windows.
+- Small game pavilion extensions.
+
+These structures should suggest that the district contains many different games without depicting specific gameplay.
+
+Do not turn the exterior into a game asset sheet.
+
+The game booths must look like architectural structures.
+
+## 06. LIGHTING
+
+Use warm carnival lighting.
+
+Include:
+
+- Warm marquee bulbs.
+- Small hanging lanterns.
+- Decorative festoon lights.
+- Illuminated roof edges.
+- Warm light spilling from open booth windows.
+- Small golden star-shaped lights.
+
+Lighting should create a festive nighttime atmosphere without obscuring architectural details.
+
+## 07. DECORATIVE DETAILS
+
+Use established decorative motifs:
+
+- Champagne-gold stars.
+- Crescent moons.
+- Vintage floral ornaments.
+- Burgundy ribbons.
+- Small decorative banners.
+- Painted wooden signs.
+- Ornamental corner details.
+- Small scalloped trims.
+- Decorative gold brackets.
+
+Keep signage surfaces clean and readable.
+
+The main district sign must read exactly:
+
+MAIN MIDWAY
+
+Do not generate additional random words or fake branding.
+
+## 08. SURROUNDING ENVIRONMENT
+
+Include only a restrained amount of environmental context:
+
+- A clean cobblestone forecourt.
+- Small flower beds.
+- A few decorative planters.
+- Small vintage lamp posts.
+- A limited number of trees and shrubs.
+- Subtle festive bunting.
+
+The environment should support the building without competing with it.
+
+Do not recreate the entire carnival map.
+
+## 09. COMPOSITION AND CAMERA
+
+Show the complete Main Midway exterior as a standalone architectural illustration.
+
+Use a slightly elevated three-quarter storybook view, consistent with the illustrated carnival map.
+
+The main facade must remain clearly visible.
+
+Show enough of the side structures to communicate the pavilion's depth and connected layout.
+
+Do not crop the roof, entrance, or major architectural features.
+
+Maintain clear visual separation between the building and surrounding environment.
+
+## 10. LIGHTING AND ATMOSPHERE
+
+Set the scene during a magical carnival night.
+
+Use a deep midnight-blue sky, warm golden illumination, and subtle ambient lighting.
+
+The building should remain bright enough for its architectural details to be inspected.
+
+Maintain the warm, colorful, inviting atmosphere of MIDNIGHT CARNIVAL.
+
+## 11. OUTPUT REQUIREMENTS
+
+- One standalone exterior illustration.
+- Landscape-oriented composition.
+- High resolution.
+- Complete architectural silhouette.
+- Consistent hand-painted 2D rendering.
+- Clearly visible entrance and facade.
+- No collage.
+- No multiple alternative designs.
+- No typography beyond the main district sign.
+
+## 12. STRICT RESTRICTIONS
+
+Do not include:
+
+- People.
+- Characters.
+- Mascots.
+- Modern shopping mall architecture.
+- Contemporary neon arcade aesthetics.
+- Photorealistic rendering.
+- 3D rendering.
+- Futuristic structures.
+- Unrelated architectural styles.
+- Excessive environmental scenery.
+
+Do not introduce new colors or decorative styles outside the established MIDNIGHT CARNIVAL identity.
+
+FINAL OBJECTIVE:
+
+Create the official exterior architectural illustration of MAIN MIDWAY.
+
+It must look like the recognizable entrance and exterior of the carnival games district shown on the MIDNIGHT CARNIVAL map, while providing enough architectural detail to serve as a standalone destination illustration in the website.

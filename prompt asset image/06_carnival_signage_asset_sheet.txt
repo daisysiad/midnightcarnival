@@ -1,0 +1,239 @@
+# CARNIVAL SIGNAGE AND WAYFINDING ASSET SHEET — MIDNIGHT CARNIVAL
+
+Create a comprehensive collection of reusable vintage carnival signage illustrations for MIDNIGHT CARNIVAL.
+
+Use the previously established MASTER VISUAL IDENTITY, COLOR AND MATERIAL SYSTEM, DECORATIVE ASSET SHEET, and CARNIVAL PARK MAP as mandatory visual references.
+
+These signage assets will be reused throughout the interactive website.
+
+They must work across:
+
+- The grand entrance.
+- Carnival park map.
+- Main Midway and Game Alley.
+- Fortune Square and all Fortune Booth sections.
+- Wonder Arcade and Prize Corner.
+- Celestial Hill and the observatory.
+- Wishing Fountain.
+- Grand Countdown Plaza.
+- Secret attractions.
+- Individual game interfaces.
+- Decorative navigation elements.
+
+The goal is to create a complete, cohesive signage collection that feels as if every sign belongs to the same fictional carnival.
+
+## 1. ART DIRECTION
+
+Use the established MIDNIGHT CARNIVAL visual identity:
+
+- Whimsical vintage storybook.
+- Classic travelling carnival aesthetics.
+- Hand-painted 2D illustration.
+- Decorative antique-gold details.
+- Burgundy and warm ivory surfaces.
+- Celestial ornamental motifs.
+- Delicate linework.
+- Painterly texture.
+
+Every sign should look professionally illustrated and visually consistent.
+
+## 2. CATEGORY A — LARGE DISTRICT SIGNS
+
+Create large decorative signs for:
+
+1. GRAND ENTRANCE.
+2. MAIN MIDWAY.
+3. GAME ALLEY.
+4. FORTUNE SQUARE.
+5. FORTUNE BOOTH.
+6. WONDER ARCADE.
+7. PRIZE CORNER.
+8. CELESTIAL HILL.
+9. THE 365TH STAR.
+10. WISHING FOUNTAIN.
+11. GRAND COUNTDOWN PLAZA.
+
+Each sign must have its own suitable shape and decorative treatment.
+
+Examples of shapes:
+
+- Arched vintage marquee.
+- Ornamental rectangular plaque.
+- Rounded carnival sign.
+- Decorative hanging sign.
+- Celestial-shaped plaque.
+
+Keep the typography readable and spell every supplied name exactly.
+
+## 3. CATEGORY B — DIRECTIONAL SIGNS
+
+Create reusable directional signs including:
+
+- Left-pointing arrows.
+- Right-pointing arrows.
+- Upward-pointing arrows.
+- Downward-pointing arrows.
+- Multi-directional signposts.
+- Small hanging direction boards.
+- Decorative pathway markers.
+
+Include both blank versions and versions with a small amount of clearly readable sample text such as:
+
+- THIS WAY
+- ENTRANCE
+- EXIT
+- NEXT STOP
+- DISCOVER MORE
+
+Do not invent additional place names.
+
+## 4. CATEGORY C — BOOTH AND ATTRACTION SIGNS
+
+Create smaller signs suitable for individual booths and attractions.
+
+Include:
+
+- GAME OPEN.
+- PLAY HERE.
+- FORTUNE READING.
+- TAROT PARLOUR.
+- ORACLE CORNER.
+- FORTUNE MACHINES.
+- PRIZE COUNTER.
+- STAR ARCHIVE.
+- OBSERVATORY.
+- WISHING FOUNTAIN.
+- SECRET ATTRACTION.
+- SPECIAL EVENT.
+
+Provide variations in size and shape.
+
+## 5. CATEGORY D — GAME AND INTERACTION LABELS
+
+Create small vintage decorative labels that can be used inside arcade game interfaces.
+
+Include:
+
+- PLAY.
+- START.
+- TRY AGAIN.
+- GAME OVER.
+- YOU DID IT.
+- COLLECT.
+- DISCOVERED.
+- NEW RECORD.
+- MYSTERY.
+- LUCKY.
+- BONUS.
+- REWARD.
+
+These should resemble small vintage carnival plaques, ticket labels, or enamel signs.
+
+Avoid making them look like modern digital buttons.
+
+## 6. CATEGORY E — DECORATIVE EMPTY PLAQUES
+
+Create a large assortment of blank signage shapes for future text insertion.
+
+Include:
+
+- Small rectangular plaques.
+- Large ornamental plaques.
+- Rounded labels.
+- Arched signs.
+- Circular emblems.
+- Ticket-shaped signs.
+- Hanging wooden boards.
+- Gold-edged decorative labels.
+- Small ribbon banners.
+- Ornamental title panels.
+
+The center of every blank plaque must remain empty and clearly visible.
+
+These will be used as backgrounds for text rendered through website code.
+
+## 7. CATEGORY F — NUMBER AND SYMBOL SIGNS
+
+Create a consistent collection of:
+
+- Numbers 0–9 in vintage carnival typography.
+- Roman numerals I–XII.
+- Small stars.
+- Crescent moons.
+- Decorative arrows.
+- Simple location markers.
+- Ornamental circular symbols.
+
+Keep all numbers and symbols visually consistent.
+
+Avoid generating random or malformed lettering.
+
+## 8. MATERIAL AND COLOR
+
+Use the established palette:
+
+- Burgundy #641F38
+- Champagne Gold #D9A64E
+- Butter Cream #F1DCA8
+- Coral Pink #E77C83
+- Turquoise #55A9A4
+- Soft Violet #8975B8
+- Midnight Blue #202A50
+- Warm Ivory #F5EAD7
+
+Use a combination of:
+
+- Painted wood.
+- Antique gold edging.
+- Vintage printed paper.
+- Decorative enamel.
+- Soft velvet-inspired details.
+- Subtle aged ivory surfaces.
+
+Keep the overall appearance warm and festive.
+
+## 9. ASSET SHEET ORGANIZATION
+
+Arrange the signs into a clearly organized, high-resolution landscape asset sheet.
+
+Requirements:
+
+- Group signs by category.
+- Keep each sign visually separate.
+- Do not overlap objects.
+- Maintain consistent illustration proportions.
+- Make text readable.
+- Include multiple shape variations.
+- Use sufficient space between assets.
+- Show the complete silhouette of every sign.
+
+All objects must be easy to crop and reuse individually.
+
+Use a plain warm ivory background to make the assets easy to extract.
+
+## 10. TECHNICAL AND STYLE REQUIREMENTS
+
+- High-resolution 2D illustration.
+- Landscape asset sheet.
+- Clean edges.
+- Consistent lighting.
+- Clear silhouettes.
+- No perspective distortion on flat signage.
+- Consistent visual language.
+- Suitable for desktop and mobile website interfaces.
+
+## STRICT RESTRICTIONS
+
+- No people.
+- No mascots.
+- No buildings.
+- No complete environments.
+- No modern UI button designs.
+- No photorealism.
+- No 3D rendering.
+- No watermarks.
+- No unrelated logos.
+- No random decorative text.
+- No malformed typography.
+
+The final result must be a practical, beautifully illustrated, reusable vintage carnival signage library that matches MIDNIGHT CARNIVAL perfectly.

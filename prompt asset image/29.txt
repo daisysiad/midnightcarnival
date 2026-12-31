@@ -1,0 +1,203 @@
+# 29 — ORACLE CARD FRONT TEMPLATE
+**Filename:** `29_oracle_card_front_template.png`
+
+Create one complete, original, reusable oracle card FRONT TEMPLATE for the Fortune Booth of MIDNIGHT CARNIVAL.
+
+This is a functional digital asset template, not a finished oracle card containing a specific message.
+
+The website will use this one template to display many different oracle readings. Card names, category labels, messages, and additional information will be inserted dynamically through HTML, CSS, and JavaScript.
+
+Therefore, the artwork must deliberately reserve clear, empty spaces for text placement.
+
+## 1. Project Context
+
+MIDNIGHT CARNIVAL is a whimsical vintage New Year carnival.
+
+Its Fortune Booth contains three distinct experiences:
+- The Tarot Parlour.
+- The Oracle Corner.
+- The Fortune Machines.
+
+This asset belongs specifically to the Oracle Corner.
+
+The oracle deck is separate from the 78-card tarot deck. Do not imitate tarot card layouts or use tarot card names and symbols.
+
+## 2. Card Shape and Composition
+
+Create exactly ONE vertical oracle card.
+
+Recommended aspect ratio: approximately 2:3.
+
+Requirements:
+- Front-facing, perfectly straight composition.
+- Fully visible four corners.
+- Clearly defined card silhouette.
+- Symmetrical outer structure.
+- Decorative but functional layout.
+- Centered on a plain ivory background.
+- No perspective distortion.
+- No environmental mockup.
+
+The card should look like an elegant printed object from a vintage carnival fortune booth.
+
+## 3. Required Layout Zones
+
+The design must contain five clearly separated zones.
+
+**ZONE A — Category Header**
+
+Reserve a small horizontal area at the top for a dynamically inserted category name.
+
+Examples of categories that may later appear:
+- New Beginnings.
+- Courage.
+- Connection.
+- Unexpected Joy.
+- Self-Discovery.
+- Little Reminders.
+
+Do not write any of these words into the image.
+
+Create only the decorative header area.
+
+**ZONE B — Main Illustration Window**
+
+Reserve a prominent central area for a small dynamically selected symbol or decorative illustration.
+
+This area may contain a simple decorative frame, but its center must remain visually quiet.
+
+Do not fill the entire window with complex artwork.
+
+The website may later insert a small star, moon, key, flower, lantern, ribbon, or other symbolic image.
+
+**ZONE C — Oracle Message Area**
+
+Reserve the largest text area in the lower-middle portion of the card.
+
+This area must remain clean, light, and spacious enough for a variable-length oracle message.
+
+It should support multiple lines of text.
+
+Use a subtle decorative frame or delicate corner ornamentation, but do not put illustrations behind the future text.
+
+**ZONE D — Card Title Area**
+
+Reserve a distinct area for a dynamically inserted oracle title.
+
+The title should be visually distinguishable from the message but must not compete with the central illustration.
+
+**ZONE E — Footer Detail**
+
+Reserve a small area at the bottom for optional supplementary information, such as a short reading category, a symbolic number, or a decorative identifier.
+
+Do not write actual numbers or words.
+
+## 4. Important Text-Safe Areas
+
+The template must be designed for actual website text overlay.
+
+This is a strict functional requirement.
+
+- Keep all five text and illustration zones clearly separated.
+- Maintain enough empty space for text to be readable.
+- Do not place decorative illustrations behind the message area.
+- Avoid busy patterns inside text-safe areas.
+- Avoid tiny ornamental elements that could interfere with text.
+- Ensure the card remains readable at mobile display sizes.
+
+The artwork should frame the content, not compete with it.
+
+## 5. Visual Style
+
+Follow the established MIDNIGHT CARNIVAL art direction:
+
+- Whimsical vintage storybook aesthetic.
+- Refined carnival stationery design.
+- Celestial decorative vocabulary.
+- Hand-painted 2D illustration.
+- Antique paper-inspired surface treatment.
+- Elegant ornamental borders.
+- Playful but sophisticated composition.
+
+The card should feel like a little message delivered by an enchanting midnight carnival.
+
+## 6. Color Palette
+
+Use the established palette:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+Prioritize ivory and butter for the text-safe areas.
+
+Use burgundy, midnight blue, violet, and champagne for borders and ornaments.
+
+Keep the contrast strong enough for dark website typography to be placed on the blank areas.
+
+## 7. Decorative Details
+
+Possible details:
+- Small stars.
+- Crescent moons.
+- Tiny ornamental flowers.
+- Fine corner flourishes.
+- Delicate dotted lines.
+- Subtle celestial geometry.
+- Small vintage frame details.
+
+Decorations should be concentrated around the outer border and between content zones.
+
+Do not overdecorate the center.
+
+## 8. Technical Asset Requirements
+
+- Exactly ONE blank oracle card front template.
+- Plain solid ivory background outside the card.
+- Clear card silhouette and clean edges.
+- Generous spacing around the card.
+- No additional cards or props.
+- No hands, tables, books, or room scenery.
+- No shadows that obscure the card outline.
+- No watermark or signature.
+
+## 9. Strict Text Restrictions
+
+Do not generate:
+- Placeholder words.
+- Fake handwriting.
+- Random letters.
+- Random numbers.
+- Decorative pseudo-language.
+- Fake card titles.
+- Fake oracle messages.
+- Logos or watermarks.
+
+All actual text will be generated by the website.
+
+## 10. Strict Exclusions
+
+Do not create:
+- Tarot card illustrations.
+- A full oracle deck.
+- Multiple card variations.
+- A card back.
+- A tarot reader.
+- People or mascots.
+- A fortune-telling room.
+- 3D card mockups.
+- Photorealistic artwork.
+- Dark horror or sinister occult imagery.
+
+## 11. Final Objective
+
+Create a beautiful, reusable oracle card front template that can accommodate different messages without requiring new artwork for every reading.
+
+The final design must be decorative enough to feel special, but restrained enough to function as a real interface asset.
+
+**Remember: the website supplies the content. The image supplies the reusable card design.**

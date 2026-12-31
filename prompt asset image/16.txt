@@ -1,0 +1,220 @@
+# CELESTIAL OBSERVATORY — INTERIOR ENVIRONMENT ILLUSTRATION
+# MIDNIGHT CARNIVAL
+
+Create a richly detailed standalone interior illustration of the CELESTIAL OBSERVATORY inside CELESTIAL HILL.
+
+This is the primary interior environment for THE 365TH STAR experience.
+
+Visitors will use this environment to explore a collection of 365 fictional stars, discover constellations, browse the Star Archive, receive cosmic messages, and explore educational astronomy experiences.
+
+The room must feel like a magical antique observatory and celestial discovery library.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed MIDNIGHT CARNIVAL map.
+- `15_celestial_hill_building.png`, once generated.
+
+Preserve the observatory's architectural identity.
+
+## 02. INTERIOR IDENTITY
+
+Combine:
+
+- Antique astronomical instruments.
+- Vintage observatory architecture.
+- Storybook celestial decoration.
+- Midnight-blue surfaces.
+- Champagne-gold ornamentation.
+- Warm ivory stone.
+- Painted wooden furniture.
+- Subtle star-chart details.
+
+The room should feel like a place dedicated to curiosity, wonder, and discovery.
+
+It should be visually rich but not dark or intimidating.
+
+## 03. CENTRAL PLANETARIUM AREA
+
+Create a prominent central open area.
+
+Include:
+
+- A large decorative celestial globe or planetarium model.
+- An ornamental circular display platform.
+- A small antique astronomical instrument.
+- Decorative celestial floor markings.
+- A few illuminated star motifs.
+
+The central area should feel like the heart of the observatory.
+
+Do not depict a modern digital planetarium projector.
+
+## 04. STAR ARCHIVE
+
+Create a dedicated archive wall.
+
+Include:
+
+- Tall antique wooden cabinets.
+- Small labeled drawers.
+- Decorative celestial storage compartments.
+- Vintage document shelves.
+- A collection of star-chart folders.
+- Small ornamental display cases.
+
+The archive should visually suggest a large organized collection of discoveries.
+
+Do not generate hundreds of individual star names or random text.
+
+All drawer labels should be blank or minimally decorative.
+
+## 05. CONSTELLATION DISPLAY
+
+Create a wall dedicated to constellation illustrations.
+
+Include:
+
+- Several framed constellation diagrams.
+- Delicate gold linework.
+- Midnight-blue chart backgrounds.
+- Small decorative celestial symbols.
+- A few framed star maps.
+
+These should be visual astronomical decorations, not a complete set of scientific diagrams.
+
+Leave enough clear space around the frames.
+
+## 06. ASTRONOMICAL INSTRUMENTS
+
+Include a collection of antique instruments:
+
+- Brass telescope.
+- Celestial globe.
+- Small armillary sphere.
+- Vintage star chart viewer.
+- Antique measuring instrument.
+- Decorative brass compass.
+- Small mechanical astronomical model.
+
+Keep the instruments visually distinct.
+
+Use painted brass and warm wooden materials.
+
+## 07. OBSERVATION WINDOWS AND DOME
+
+Show the observatory's distinctive domed ceiling.
+
+Include:
+
+- A curved midnight-blue ceiling.
+- Champagne-gold constellation details.
+- Arched observation windows.
+- A visible portion of the dome's interior structure.
+- Decorative brass framework.
+- Small celestial ornaments.
+
+The dome should clearly connect the interior to the exterior architecture.
+
+## 08. PLANETARIUM AND EDUCATIONAL DISPLAY AREAS
+
+Create several smaller presentation areas.
+
+Include:
+
+- A solar-system display table.
+- A moon-phase decorative panel.
+- A framed constellation chart.
+- A small astronomical bookcase.
+- A decorative observation desk.
+
+These are environmental displays, not modern computer stations.
+
+## 09. LIGHTING
+
+Use warm and gentle illumination.
+
+Include:
+
+- Small golden wall lamps.
+- Decorative hanging lanterns.
+- Soft light from observation windows.
+- Gentle illumination around the central globe.
+- Subtle golden highlights on brass instruments.
+
+Maintain sufficient brightness for all interior objects to remain visible.
+
+## 10. FLOOR AND MATERIALS
+
+Use:
+
+- Warm ivory stone flooring.
+- Subtle circular ornamental patterns.
+- Midnight-blue decorative inlays.
+- Champagne-gold lines.
+- Painted wooden cabinets.
+- Antique brass details.
+
+Avoid modern polished flooring.
+
+## 11. DIGITAL IMPLEMENTATION COMPATIBILITY
+
+The interior will host several interactive website experiences.
+
+Preserve clear visual zones for:
+
+- Star Finder.
+- Constellation Room.
+- Star Archive.
+- Cosmic Message.
+- Planetarium.
+- Shooting Star Wish.
+- Hidden Constellation.
+
+These experiences will be implemented through HTML and JavaScript.
+
+Do not paint website buttons, interface text, or digital result panels into the illustration.
+
+Leave enough visual space for interactive panels to be layered over the environment.
+
+## 12. COMPOSITION AND CAMERA
+
+Use a slightly elevated three-quarter interior perspective.
+
+Show:
+
+- Central celestial display.
+- Star Archive.
+- Constellation wall.
+- Astronomical instruments.
+- Observation windows.
+- Domed ceiling.
+- Overall room arrangement.
+
+The composition must communicate the room's full spatial organization.
+
+Do not crop major furniture or architectural features.
+
+## 13. OUTPUT REQUIREMENTS
+
+- One complete interior illustration.
+- Landscape orientation.
+- High resolution.
+- Consistent hand-painted 2D style.
+- Clear interior zones.
+- No collage.
+- No multiple alternative designs.
+
+## 14. STRICT RESTRICTIONS
+
+No people, characters, mascots, futuristic technology, science-fiction machinery, photorealism, 3D rendering, excessive magical effects, or random typography.
+
+Do not turn the observatory into a spaceship or laboratory.
+
+FINAL OBJECTIVE:
+
+Create the official interior environment of the CELESTIAL OBSERVATORY, a beautiful antique celestial discovery room that supports all interactive experiences of THE 365TH STAR while maintaining the established MIDNIGHT CARNIVAL visual identity.

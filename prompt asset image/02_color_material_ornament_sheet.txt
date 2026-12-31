@@ -1,0 +1,516 @@
+# COLOR, MATERIAL, TEXTURE & ORNAMENT DESIGN SYSTEM
+# MIDNIGHT CARNIVAL
+
+Create an exceptionally detailed, professional visual design system reference board for **MIDNIGHT CARNIVAL**.
+
+This artwork is the SECOND foundational visual reference in the MIDNIGHT CARNIVAL visual production system.
+
+It must translate the established MASTER VISUAL IDENTITY into a practical, cohesive, reusable design language covering color, material, surface texture, decorative borders, frames, repeating patterns, and ornamental motifs.
+
+This is NOT a generic moodboard, a collection of unrelated textures, or a decorative poster.
+
+It must function as a comprehensive visual specification sheet that can guide the creation of dozens of subsequent website illustrations and digital assets.
+
+## 01. MANDATORY MASTER REFERENCE
+
+Use the previously generated `01_master_visual_identity.png` as the mandatory primary reference.
+
+Study and preserve its:
+
+- Illustration technique.
+- Linework character.
+- Painterly rendering.
+- Color relationships.
+- Decorative vocabulary.
+- Vintage storybook atmosphere.
+- Celestial carnival identity.
+- Material treatment.
+- Overall visual refinement.
+
+Do not reinterpret, replace, or redesign the established identity.
+
+This artwork must SYSTEMATIZE the existing visual identity, not create a new one.
+
+Every material, frame, pattern, and ornament must look as though it belongs to the exact same illustrated world.
+
+## 02. OVERALL ART DIRECTION
+
+Maintain the established visual language:
+
+- Whimsical vintage storybook illustration.
+- Classic European travelling carnival aesthetics.
+- Antique amusement park ornamentation.
+- Celestial midnight atmosphere.
+- Hand-painted 2D decorative artwork.
+- Elegant but playful vintage craftsmanship.
+
+The result should feel magical, colorful, refined, warm, and richly detailed.
+
+Avoid excessive luxury, gloomy gothic decoration, horror aesthetics, modern minimalist branding, or generic fantasy ornamentation.
+
+## 03. OFFICIAL COLOR SYSTEM
+
+Establish the official MIDNIGHT CARNIVAL color system.
+
+The following eight colors are mandatory and must be reproduced as accurately as possible.
+
+### Primary palette
+
+1. Deep Burgundy — #641F38
+2. Champagne Gold — #D9A64E
+3. Butter Cream — #F1DCA8
+4. Coral Pink — #E77C83
+5. Turquoise — #55A9A4
+6. Soft Violet — #8975B8
+7. Midnight Blue — #202A50
+8. Warm Ivory — #F5EAD7
+
+### Color hierarchy
+
+Organize the palette according to its intended visual function.
+
+**FOUNDATION COLORS**
+
+- Deep Burgundy.
+- Midnight Blue.
+- Warm Ivory.
+
+These provide the principal surfaces, backgrounds, architectural foundations, and visual contrast.
+
+**ORNAMENTAL COLORS**
+
+- Champagne Gold.
+- Butter Cream.
+
+These are used for decorative borders, metallic details, highlights, illuminated elements, lettering accents, and vintage ornamentation.
+
+**FESTIVE ACCENT COLORS**
+
+- Coral Pink.
+- Turquoise.
+- Soft Violet.
+
+These provide visual variety for carnival attractions, game props, decorative objects, collectibles, and special interfaces.
+
+### Color variation studies
+
+For each official color, demonstrate:
+
+- Original base color.
+- A lighter variation.
+- A darker variation.
+- A suitable complementary combination.
+
+Keep variations within the established color family.
+
+Do not introduce unrelated hues.
+
+### Color combination studies
+
+Show several coordinated combinations, including:
+
+- Burgundy with Champagne Gold.
+- Midnight Blue with Champagne Gold.
+- Warm Ivory with Burgundy.
+- Turquoise with Butter Cream.
+- Coral Pink with Burgundy.
+- Soft Violet with Midnight Blue.
+
+Demonstrate how these combinations can be used in small decorative compositions.
+
+The colors must remain harmonious and readable.
+
+### Color accuracy
+
+The specified hexadecimal values are authoritative.
+
+Do not approximate the palette with unrelated colors.
+
+Include clearly separated swatches with their corresponding hexadecimal labels.
+
+If exact typography rendering is unreliable, prioritize the visual accuracy of the swatches over decorative lettering.
+
+## 04. MATERIAL AND SURFACE TEXTURE LIBRARY
+
+Create a carefully curated collection of distinct material samples.
+
+All materials must be interpreted through the established hand-painted 2D illustration technique.
+
+They should look illustrated, not like realistic photographs or 3D material renders.
+
+### PAPER MATERIALS
+
+Create:
+
+1. Warm ivory stationery paper.
+2. Subtle parchment.
+3. Vintage admission ticket paper.
+4. Antique printed paper.
+5. Smooth decorative certificate paper.
+6. Slightly textured storybook paper.
+
+Paper textures must remain subtle, clean, and readable.
+
+Avoid excessive stains, dirt, torn edges, or heavy aging.
+
+### FABRIC MATERIALS
+
+Create:
+
+1. Burgundy velvet.
+2. Midnight-blue decorative fabric.
+3. Vintage striped carnival canvas.
+4. Warm ivory fabric.
+5. Decorative patterned fabric.
+6. Soft ribbon material.
+
+Demonstrate subtle folds, painted shading, and gentle surface texture.
+
+### WOOD MATERIALS
+
+Create:
+
+1. Burgundy-painted wooden surfaces.
+2. Warm ivory-painted wood.
+3. Antique carnival booth wood.
+4. Decorative painted wooden panels.
+5. Subtle wooden sign surfaces.
+
+Wood grain must be understated and illustrated.
+
+### METAL AND ORNAMENT MATERIALS
+
+Create:
+
+1. Antique champagne-gold metal.
+2. Decorative gold edging.
+3. Brushed vintage gold.
+4. Ornamental metalwork.
+5. Decorative enamel surfaces.
+
+Gold must feel warm, refined, and antique.
+
+Avoid chrome, silver-heavy finishes, or highly reflective photorealistic metal.
+
+### GLASS AND TRANSLUCENT MATERIALS
+
+Create:
+
+1. Soft translucent glass.
+2. Warm illuminated glass.
+3. Vintage decorative glass.
+4. Subtle colored glass.
+5. Small ornamental glass details.
+
+Use gentle highlights and carefully controlled transparency.
+
+### MATERIAL CONSISTENCY
+
+Every material must retain the same painterly rendering style.
+
+Avoid switching between realistic photography, flat vector graphics, and 3D material rendering.
+
+## 05. DECORATIVE BORDER SYSTEM
+
+Create a comprehensive family of reusable decorative borders.
+
+Each border must be displayed as a flat, front-facing design.
+
+Create:
+
+1. Thin antique-gold border.
+2. Double-line vintage border.
+3. Ornamental corner border.
+4. Rounded vintage ticket border.
+5. Celestial star-pattern border.
+6. Floral storybook border.
+7. Elegant tarot-inspired border.
+8. Carnival admission ticket border.
+9. Vintage certificate border.
+10. Ornamental label border.
+11. Decorative scalloped border.
+12. Classic storybook chapter border.
+
+### Border design rules
+
+- Maintain consistent linework.
+- Use the official color palette.
+- Keep ornamentation balanced.
+- Preserve clear interior space.
+- Avoid excessive decoration that reduces readability.
+- Ensure corners connect naturally.
+- Avoid uneven or broken lines.
+
+These borders will be reused for cards, tickets, digital keepsakes, interface panels, and collectible displays.
+
+## 06. FRAME SYSTEM
+
+Create a separate collection of complete reusable frames.
+
+Include:
+
+- Portrait rectangular frame.
+- Landscape rectangular frame.
+- Square decorative frame.
+- Rounded ornamental frame.
+- Tall vintage ticket frame.
+- Circular decorative frame.
+- Celestial medallion frame.
+- Certificate frame.
+- Decorative portrait frame.
+- Small collectible frame.
+
+Each frame must be shown as a complete, symmetrical or intentionally balanced design.
+
+Keep the center empty.
+
+The interior must be suitable for adding images, text, or interactive website content later.
+
+Provide distinct corner treatments and border thicknesses.
+
+Do not insert illustrations, characters, or text inside the frames.
+
+## 07. REPEATING PATTERN LIBRARY
+
+Create a collection of reusable repeating decorative patterns.
+
+Every pattern must be designed as a clean, flat, repeatable surface.
+
+Include:
+
+### CELESTIAL PATTERNS
+
+- Tiny golden stars.
+- Crescent moon repetitions.
+- Star clusters.
+- Delicate constellation linework.
+- Small celestial symbols.
+
+### FLORAL PATTERNS
+
+- Small vintage floral motifs.
+- Repeating decorative leaves.
+- Delicate botanical curls.
+- Tiny storybook flowers.
+
+### GEOMETRIC VINTAGE PATTERNS
+
+- Vintage diamond patterns.
+- Small ornamental dots.
+- Repeating scallops.
+- Classic decorative grids.
+- Elegant repeating lines.
+
+### CARNIVAL PATTERNS
+
+- Vintage striped canvas patterns.
+- Decorative bunting-inspired patterns.
+- Alternating festive motifs.
+- Repeating carnival ornaments.
+
+### DECORATIVE GOLD PATTERNS
+
+- Fine repeating gold accents.
+- Small ornamental flourishes.
+- Repeating celestial details.
+- Delicate decorative line patterns.
+
+### Pattern requirements
+
+- Consistent spacing.
+- Clear repeating structure.
+- Balanced density.
+- No random scattered placement.
+- No unnecessary perspective.
+- No complex environmental background.
+
+Patterns must be suitable for website backgrounds, small decorative panels, ticket surfaces, and digital souvenir designs.
+
+## 08. ORNAMENT COLLECTION
+
+Create a large, carefully organized collection of individual decorative motifs.
+
+### CELESTIAL ORNAMENTS
+
+- Small champagne-gold stars.
+- Decorative crescent moons.
+- Ornamental star clusters.
+- Tiny celestial sparkles.
+- Decorative constellation symbols.
+- Small planetary motifs.
+
+### FLORAL ORNAMENTS
+
+- Vintage floral curls.
+- Decorative botanical flourishes.
+- Small flower ornaments.
+- Symmetrical leaf ornaments.
+- Delicate ornamental branches.
+
+### VINTAGE ORNAMENTS
+
+- Antique corner flourishes.
+- Curved ornamental dividers.
+- Decorative scrollwork.
+- Small symmetrical embellishments.
+- Vintage ornamental seals.
+- Decorative scalloped motifs.
+
+### CARNIVAL ORNAMENTS
+
+- Small ribbons.
+- Curled streamers.
+- Decorative bows.
+- Miniature bunting.
+- Carnival-inspired ornamental symbols.
+- Small ticket-inspired embellishments.
+
+### DIVIDERS AND SEPARATORS
+
+Create several reusable horizontal and vertical ornamental dividers.
+
+Include:
+
+- Thin gold dividers.
+- Celestial dividers.
+- Floral dividers.
+- Symmetrical vintage dividers.
+- Small decorative separator motifs.
+
+Each object must be visually separated and easy to extract individually.
+
+## 09. DESIGN FAMILY AND CONSISTENCY
+
+This section is essential.
+
+All borders, frames, patterns, and ornaments must belong to one coherent design family.
+
+They must share:
+
+- Similar linework.
+- Similar ornamental proportions.
+- Consistent corner construction.
+- Consistent gold treatment.
+- Consistent painterly texture.
+- Consistent decorative complexity.
+- Consistent use of the official palette.
+
+Do not make each category look like it came from a different design collection.
+
+The visual language should be recognizable even when only one small ornament is shown.
+
+## 10. COMPOSITION AND REFERENCE BOARD ORGANIZATION
+
+Create one large, high-resolution, landscape-oriented design system reference board.
+
+Organize the board into clearly separated visual sections:
+
+A. Official color palette and color combinations.
+
+B. Paper, fabric, wood, metal, and glass materials.
+
+C. Decorative border collection.
+
+D. Complete frame collection.
+
+E. Repeating pattern library.
+
+F. Individual ornamental motif collection.
+
+G. Decorative dividers and separators.
+
+Use a warm ivory presentation background.
+
+Each section should have sufficient space to display its samples clearly.
+
+Use neat alignment and consistent spacing.
+
+The composition should feel like a premium illustrated design bible, not a generic corporate presentation.
+
+Avoid making the board so dense that individual samples become tiny or difficult to inspect.
+
+Prioritize visual clarity and extraction usability over fitting excessive objects into one small area.
+
+## 11. DIGITAL ASSET EXTRACTION REQUIREMENTS
+
+The reference board will guide future digital asset production.
+
+Therefore:
+
+- Every sample must have clearly defined boundaries.
+- Individual ornaments must not overlap.
+- Frames must be complete.
+- Borders must be displayed without perspective distortion.
+- Patterns must have clear repeating structure.
+- Material samples must be visually distinct.
+- No decorative object should be unintentionally cropped.
+- Use consistent relative scale within each category.
+- Keep the center of frames empty.
+- Avoid shadows that merge separate objects into the background.
+
+The result should be easy to use as a reference when recreating or extracting assets for website implementation.
+
+## 12. PRESENTATION STYLE
+
+Use a refined vintage illustrated design-board presentation.
+
+The board should be:
+
+- Highly organized.
+- Visually rich.
+- Carefully spaced.
+- Consistent.
+- Detailed.
+- Easy to inspect.
+- Professionally art-directed.
+
+Use subtle category headings where text is reliable.
+
+Avoid long paragraphs, excessive labels, random lettering, or decorative typography that competes with the actual assets.
+
+## 13. STRICT RESTRICTIONS
+
+Do not introduce any new visual identity.
+
+Do not include:
+
+- Characters.
+- Human figures.
+- Mascots.
+- Buildings.
+- Complete carnival environments.
+- Game-specific props.
+- Tarot card illustrations.
+- Photographic textures.
+- 3D materials.
+- Futuristic interface elements.
+- Modern minimalist graphics.
+- Excessive grunge.
+- Random logos.
+- Watermarks.
+- Unrelated colors.
+
+Do not change the established MIDNIGHT CARNIVAL illustration technique.
+
+## FINAL OBJECTIVE
+
+Produce a comprehensive, exceptionally cohesive, high-resolution, landscape-oriented COLOR, MATERIAL, TEXTURE & ORNAMENT DESIGN SYSTEM reference board.
+
+This image must establish the practical decorative design language for the entire MIDNIGHT CARNIVAL project.
+
+It must provide reliable visual references for:
+
+- Website backgrounds.
+- Building decorations.
+- Game interfaces.
+- Tarot and oracle presentation.
+- Fortune Machine interfaces.
+- Tickets and passports.
+- Collectibles.
+- Digital souvenirs.
+- Decorative frames.
+- Borders and labels.
+- Celestial environments.
+- General carnival ornamentation.
+
+The final result must feel like the official decorative design system of the exact same fictional world established in `01_master_visual_identity.png`.

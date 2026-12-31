@@ -1,0 +1,199 @@
+# REEVEINA YEMIMAVÉ — MASTER CHARACTER REFERENCE SHEET
+# MIDNIGHT CARNIVAL
+# BATCH 04 — PROMPT 18
+
+Create a highly detailed MASTER CHARACTER REFERENCE SHEET for REEVEINA YEMIMAVÉ, the official Tarot Reader of THE TAROT PARLOUR inside FORTUNE SQUARE, MIDNIGHT CARNIVAL.
+
+IMPORTANT: A separate photograph of Karina (Yoo Ji-min) will be supplied as the facial visual reference.
+
+Use the supplied photograph as the primary reference for Reeveina's facial appearance. The character's official name and identity are REEVEINA YEMIMAVÉ. Karina is only the visual face reference.
+
+The result must establish one consistent illustrated character design that can be reused across multiple expressions, poses, and scenes.
+
+## 01. MANDATORY REFERENCES
+
+Use:
+
+- The supplied Karina photograph as the facial reference.
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- `09_fortune_square_building.png`
+- `10_tarot_parlour_interior.png`, if available.
+
+The master visual identity must determine the illustration technique, color treatment, materials, outlines, and decorative language.
+
+Do not imitate the photography style of the supplied face reference. Translate the character into the established hand-painted 2D storybook illustration style of MIDNIGHT CARNIVAL.
+
+## 02. CHARACTER IDENTITY
+
+Character name: REEVEINA YEMIMAVÉ.
+
+Role: The resident Tarot Reader of MIDNIGHT CARNIVAL.
+
+Character atmosphere:
+
+- Elegant.
+- Warm.
+- Composed.
+- Mysterious in a gentle way.
+- Approachable.
+- Observant.
+- Graceful.
+- Quietly charismatic.
+
+She should feel like a memorable fortune reader in a whimsical vintage carnival, not a frightening supernatural character.
+
+Avoid making her expression permanently serious, emotionless, or intimidating.
+
+## 03. FACIAL REFERENCE CONSISTENCY
+
+Study the supplied Karina reference carefully.
+
+Preserve the recognizable facial characteristics that make the reference identifiable, including:
+
+- Overall facial structure.
+- Eye shape and placement.
+- Eyebrow shape.
+- Nose structure.
+- Lip shape.
+- Facial proportions.
+- Recognizable hairstyle and hairline.
+
+Translate these features into the illustration style without making the face photorealistic.
+
+Do not arbitrarily change her facial proportions, eye shape, hairstyle, or apparent age between views.
+
+Do not create a generic fantasy woman who only loosely resembles the supplied reference.
+
+## 04. HAIRSTYLE AND APPEARANCE
+
+Use the supplied photograph as the primary hairstyle reference.
+
+Preserve its recognizable hairstyle, hair length, color, and overall silhouette wherever possible.
+
+The hair must be illustrated with clear, consistent shapes and carefully painted strands.
+
+Avoid adding elaborate headpieces that obscure the face.
+
+Small decorative hair accessories may be used only if they complement the character's outfit.
+
+## 05. OFFICIAL TAROT READER COSTUME
+
+Design one signature outfit for Reeveina that will remain consistent across all subsequent character illustrations.
+
+The outfit should combine vintage fortune-teller elegance with the MIDNIGHT CARNIVAL visual identity.
+
+Suggested design:
+
+- A refined burgundy or deep-violet main garment.
+- Soft ivory details around the collar and sleeves.
+- Champagne-gold ornamental embroidery.
+- Elegant fitted waist detailing.
+- Subtle celestial motifs.
+- Delicate vintage fabric textures.
+- Tasteful decorative buttons.
+- Optional small crescent-moon or star accessory.
+
+The costume should feel sophisticated and distinctive without becoming an exaggerated fantasy costume.
+
+Avoid revealing clothing, excessive jewelry, oversized hats, elaborate crowns, or theatrical accessories that obscure her face.
+
+## 06. CHARACTER PROPORTIONS
+
+Establish a consistent illustrated body proportion.
+
+Show the character in:
+
+- Full-body front view.
+- Full-body three-quarter view.
+- Full-body side view.
+- Upper-body front view.
+- Upper-body three-quarter view.
+
+All views must depict the same person, same hairstyle, same facial structure, and same outfit.
+
+Maintain consistent body proportions, garment construction, and accessory placement.
+
+## 07. CHARACTER DESIGN SHEET LAYOUT
+
+Arrange the character reference sheet as a clean professional illustration model sheet.
+
+Include:
+
+1. Full-body front view.
+2. Full-body three-quarter view.
+3. Full-body side view.
+4. Upper-body portrait.
+5. A small close-up facial reference.
+
+Keep each view separate and clearly visible.
+
+Use a simple warm ivory or neutral background with restrained decorative accents.
+
+Do not place decorative objects over the character.
+
+## 08. ILLUSTRATION STYLE
+
+Use:
+
+- Hand-painted 2D storybook illustration.
+- Refined clean outlines.
+- Soft painterly shading.
+- Delicate facial details.
+- Rich but controlled color.
+- Vintage illustrated character-book aesthetics.
+- Consistent proportions.
+- Subtle fabric texture.
+
+The character must visually belong inside MIDNIGHT CARNIVAL.
+
+No photorealism, no 3D rendering, no anime exaggeration, and no unrelated illustration style.
+
+## 09. COLOR AND MATERIAL CONSISTENCY
+
+Use the official MIDNIGHT CARNIVAL palette.
+
+Prioritize:
+
+- Burgundy.
+- Soft Violet.
+- Champagne Gold.
+- Warm Ivory.
+- Midnight Blue.
+
+Keep skin tones natural and consistent with the supplied reference.
+
+Use gold as an ornamental accent rather than covering the entire costume.
+
+## 10. OUTPUT REQUIREMENTS
+
+- One complete master character reference sheet.
+- Landscape orientation.
+- High resolution.
+- Multiple clearly separated character views.
+- Consistent facial appearance.
+- Consistent costume.
+- Consistent body proportions.
+- Clean readable presentation.
+- No collage of unrelated characters.
+
+## 11. STRICT RESTRICTIONS
+
+Do not substitute another face.
+
+Do not create multiple character designs.
+
+Do not change the character's hairstyle between views.
+
+Do not invent a second costume.
+
+Do not add other people, mascots, or background characters.
+
+Do not add tarot cards or unrelated props.
+
+Do not include random text, fake labels, or illegible typography.
+
+FINAL OBJECTIVE:
+
+Establish the definitive illustrated character design of REEVEINA YEMIMAVÉ, using the supplied Karina photograph as her facial visual reference. This sheet will serve as the mandatory character consistency reference for every subsequent Reeveina illustration in MIDNIGHT CARNIVAL.

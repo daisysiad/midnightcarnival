@@ -1,0 +1,147 @@
+/* ==========================================================================
+   MIDNIGHT CARNIVAL — Layout, Sky Backdrop & Scene Framing
+   ========================================================================== */
+
+.mc-sky-backdrop {
+  position: relative;
+  min-height: 100dvh;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(137, 117, 184, 0.24) 0%, transparent 42%),
+    radial-gradient(circle at 82% 18%, rgba(217, 166, 78, 0.16) 0%, transparent 38%),
+    radial-gradient(circle at 50% 88%, rgba(100, 31, 56, 0.34) 0%, transparent 52%),
+    linear-gradient(180deg, #131933 0%, #202A50 48%, #281B38 100%);
+}
+
+/* Subtle painted star-dust speckle layer */
+.mc-sky-backdrop::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.55;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 16%, rgba(241, 220, 168, 0.9) 50%, transparent 100%),
+    radial-gradient(2px 2px at 28% 8%, rgba(245, 234, 215, 0.8) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 46% 24%, rgba(217, 166, 78, 0.85) 50%, transparent 100%),
+    radial-gradient(2px 2px at 68% 14%, rgba(241, 220, 168, 0.9) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 84% 28%, rgba(245, 234, 215, 0.75) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 91% 11%, rgba(217, 166, 78, 0.85) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 22% 42%, rgba(245, 234, 215, 0.55) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 76% 48%, rgba(241, 220, 168, 0.65) 50%, transparent 100%);
+}
+
+.mc-page-content {
+  position: relative;
+  z-index: var(--z-base);
+}
+
+.mc-container {
+  width: min(100% - 2rem, var(--container-max));
+  margin-inline: auto;
+}
+
+.mc-container--narrow {
+  width: min(100% - 2rem, var(--container-narrow));
+  margin-inline: auto;
+}
+
+.mc-section {
+  padding-block: var(--space-6);
+}
+
+.mc-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.mc-stack--lg {
+  gap: var(--space-6);
+}
+
+.mc-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.mc-grid {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.mc-grid--2 {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+
+.mc-grid--3 {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+}
+
+.mc-grid--4 {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+}
+
+/* --- Top Carnival Navigation Header --- */
+.mc-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  min-height: var(--header-height);
+  display: flex;
+  align-items: center;
+  background: linear-gradient(180deg, rgba(19, 25, 51, 0.96), rgba(32, 42, 80, 0.9));
+  border-bottom: 2px solid var(--border-gold);
+  box-shadow: 0 6px 24px rgba(10, 12, 26, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+.mc-header__inner {
+  width: min(100% - 2rem, var(--container-max));
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block: var(--space-2);
+}
+
+/* --- Illustrated Scene Wrapper (Respects Full-Bleed vs Baked-Border Scenes) --- */
+.mc-scene-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--scene-radius);
+  background: var(--color-midnight-deep);
+  box-shadow: var(--shadow-card);
+}
+
+/* Full-bleed scenes (04, 12, 13, 15, 16, 17, 36, 38) get an ornate brass border */
+.mc-scene-frame--fullbleed {
+  border: 2px solid var(--border-gold-strong);
+  outline: 1px solid rgba(241, 220, 168, 0.3);
+  outline-offset: -7px;
+}
+
+/* Scenes with transparent outer storybook gold border (05, 07-11, 14, 21) float cleanly on midnight sky */
+.mc-scene-frame--baked {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.mc-scene-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* Isolated sprites & character illustrations always preserve full proportions */
+.mc-sprite {
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}

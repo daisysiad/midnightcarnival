@@ -1,0 +1,363 @@
+# 37 — SECRET ATTRACTIONS PROPS & DECORATIVE ASSET COLLECTION
+**Filename:** `37_secret_attractions_asset_sheet.png`
+
+Create a comprehensive, carefully organized illustration asset sheet containing original props and decorative objects for the six hidden secret attractions inside MIDNIGHT CARNIVAL.
+
+The collection must provide distinct visual identities for all six secret discoveries while maintaining one consistent illustration style.
+
+This is a reusable asset sheet for website implementation.
+
+Do not create six complete environments or six screenshots.
+
+Instead, create the individual objects, props, and decorative elements needed to visually represent each secret attraction.
+
+## 1. Project Context
+
+MIDNIGHT CARNIVAL contains a Hidden Secrets experience.
+
+Visitors can discover hidden attractions through exploration and small discovery mechanics.
+
+The six planned secret attractions are:
+
+1. The Forgotten Ticket.
+2. The Clockmaker's Room.
+3. The Starless Observatory.
+4. The Empty Carousel.
+5. Pip's Secret Stash — without Pip or any mascot.
+6. The Last Midnight Letter.
+
+Each secret should have a distinct visual identity and recognizable objects.
+
+The website will handle discovery interactions, animations, text, hidden triggers, and rewards through HTML, CSS, and JavaScript.
+
+This prompt generates only the reusable illustrated objects and decorative props.
+
+## 2. Required Asset Groups
+
+Create exactly six clearly separated groups.
+
+Each group must contain the objects specified below.
+
+### GROUP A — THE FORGOTTEN TICKET
+
+Theme: an overlooked admission ticket discovered in a quiet corner of the carnival.
+
+Create exactly five individual props:
+
+1. An old, slightly worn carnival admission ticket with decorative perforated edges.
+2. A small vintage ticket stub.
+3. An ornate key attached to a short ribbon.
+4. A tiny brass ticket holder or decorative ticket stand.
+5. A small cluster of forgotten carnival stars and dust particles.
+
+Visual direction:
+
+- Burgundy, ivory, and champagne.
+- Slightly aged paper surfaces.
+- Vintage carnival typography-inspired ornamentation without actual readable text.
+- Delicate signs of age.
+- Gentle mysterious atmosphere.
+
+The ticket must remain blank enough for the website to insert its own text if needed.
+
+### GROUP B — THE CLOCKMAKER'S ROOM
+
+Theme: a hidden room filled with old timekeeping objects and delicate mechanical curiosities.
+
+Create exactly six individual props:
+
+1. An ornate vintage pocket watch.
+2. A decorative clock face without readable numbers.
+3. A small brass winding key.
+4. A collection of separate clockwork gears.
+5. A delicate pendulum ornament.
+6. A small mechanical star-shaped clockwork component.
+
+Visual direction:
+
+- Burgundy, champagne, ivory, and midnight blue.
+- Antique brass-inspired details.
+- Fine mechanical ornamentation.
+- Refined vintage craftsmanship.
+- Whimsical storybook illustration.
+
+Keep all gears and mechanisms decorative and non-functional.
+
+### GROUP C — THE STARLESS OBSERVATORY
+
+Theme: an unusual celestial room where the sky appears empty, but a hidden discovery remains.
+
+Create exactly six individual props:
+
+1. A vintage telescope.
+2. A decorative empty celestial chart.
+3. An ornate star map frame containing a mostly blank night-sky area.
+4. A small brass celestial compass.
+5. A delicate moon-shaped ornament.
+6. A small cluster of faintly glowing celestial particles.
+
+Visual direction:
+
+- Midnight blue, violet, ivory, and champagne.
+- Quiet and mysterious rather than frightening.
+- Antique astronomical instrument details.
+- Elegant celestial atlas aesthetics.
+
+Important: the star map should have a mostly empty central sky area.
+
+This is a deliberate visual concept for the Starless Observatory.
+
+Do not fill the map with hundreds of random stars.
+
+### GROUP D — THE EMPTY CAROUSEL
+
+Theme: a beautiful vintage carousel after the visitors have left.
+
+Create exactly six individual props:
+
+1. A decorative carousel horse.
+2. An ornate carousel pole.
+3. A small decorative carousel roof ornament.
+4. A vintage carousel ticket.
+5. A delicate carousel light ornament.
+6. A small decorative carousel music-box component.
+
+Visual direction:
+
+- Ivory, burgundy, coral, turquoise, and champagne.
+- Elegant hand-painted wooden details.
+- Vintage carnival ornamentation.
+- Soft, slightly nostalgic atmosphere.
+- Beautifully detailed but not gloomy.
+
+The carousel horse must be a standalone decorative object.
+
+It is not a mascot or recurring character.
+
+Do not create a complete carousel scene.
+
+### GROUP E — PIP'S SECRET STASH — WITHOUT PIP
+
+Theme: a hidden collection of forgotten carnival treasures.
+
+IMPORTANT CHARACTER RESTRICTION:
+
+Do not depict Pip.
+
+Do not create a mascot, animal character, human character, character silhouette, character portrait, or character-shaped object.
+
+The name Pip's Secret Stash is retained as the attraction title, but this asset group must contain only objects and treasure props.
+
+Create exactly six individual props:
+
+1. A small ornate treasure chest, slightly open.
+2. A collection of decorative carnival tokens.
+3. A small sealed envelope.
+4. A folded vintage ribbon.
+5. A tiny golden star ornament.
+6. A small collection of colorful collectible trinkets.
+
+Visual direction:
+
+- Champagne, burgundy, turquoise, coral, and ivory.
+- Charming vintage treasure aesthetic.
+- Warm and playful.
+- Decorative rather than pirate-themed.
+- Small details that suggest a secret personal collection.
+
+The treasure chest must remain the main object in this group.
+
+Do not include gold piles, weapons, pirate skulls, or gambling imagery.
+
+### GROUP F — THE LAST MIDNIGHT LETTER
+
+Theme: a final mysterious letter waiting to be discovered before the year changes.
+
+Create exactly six individual props:
+
+1. An elegant sealed midnight letter.
+2. A decorative envelope with a celestial wax-seal-inspired ornament.
+3. A small vintage fountain pen.
+4. A delicate folded paper ribbon.
+5. A tiny crescent moon ornament.
+6. A small glowing star attached to a decorative string.
+
+Visual direction:
+
+- Burgundy, midnight blue, ivory, champagne, and violet.
+- Elegant vintage stationery.
+- Gentle emotional atmosphere.
+- Refined storybook illustration.
+- Subtle New Year midnight symbolism.
+
+Keep the letter and envelope surfaces blank.
+
+Do not write any actual letter content.
+
+## 3. Total Asset Count
+
+The asset sheet must contain exactly:
+
+| Group | Individual props |
+|---|---:|
+| Forgotten Ticket | 5 |
+| Clockmaker's Room | 6 |
+| Starless Observatory | 6 |
+| Empty Carousel | 6 |
+| Pip's Secret Stash | 6 |
+| Last Midnight Letter | 6 |
+| **Total** | **35** |
+
+Do not omit any requested prop.
+
+Do not add extra objects that could make extraction and asset identification difficult.
+
+## 4. Sheet Layout and Organization
+
+Arrange the 35 individual props in six clearly separated groups.
+
+Use a clean, structured asset-sheet layout.
+
+Requirements:
+
+- Each group must occupy its own visual section.
+- Each prop must be completely visible.
+- Props must be individually isolated.
+- Maintain enough spacing for cropping.
+- Keep consistent illustration scale within each group.
+- Do not overlap props.
+- Do not connect separate objects with decorative lines.
+- Avoid decorative elements crossing into neighboring groups.
+- Ensure all 35 objects can be extracted individually.
+
+Use a plain solid ivory background for the entire sheet.
+
+The group separation should be achieved through spacing and composition, not through large decorative backgrounds.
+
+## 5. Visual Style
+
+Follow the official MIDNIGHT CARNIVAL master visual identity:
+
+- Whimsical vintage storybook illustration.
+- Hand-painted 2D artwork.
+- Refined antique carnival ornamentation.
+- Delicate ink outlines.
+- Soft painterly shading.
+- Subtle printed-paper textures.
+- Carefully controlled decorative details.
+- Elegant but playful object design.
+
+All six groups must look as if their objects belong to the same illustrated carnival universe.
+
+However, each group must retain its own distinct visual personality.
+
+## 6. Official Color Palette
+
+Use the established MIDNIGHT CARNIVAL palette:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+Color guidance:
+
+- Forgotten Ticket: burgundy, ivory, champagne.
+- Clockmaker's Room: champagne, burgundy, midnight blue.
+- Starless Observatory: midnight blue, violet, ivory.
+- Empty Carousel: coral, turquoise, ivory, champagne.
+- Pip's Secret Stash: champagne, turquoise, burgundy, coral.
+- Last Midnight Letter: burgundy, midnight blue, ivory, violet.
+
+All groups must retain a consistent overall color harmony.
+
+## 7. Material and Surface Language
+
+Use subtle illustrated material details inspired by:
+
+- Antique printed paper.
+- Aged stationery.
+- Painted wooden carnival objects.
+- Engraved brass.
+- Vintage clockwork.
+- Decorative enamel.
+- Soft fabric ribbons.
+- Antique celestial instruments.
+
+Avoid photorealistic textures.
+
+The materials must feel hand-painted and belong to the same storybook universe.
+
+## 8. Technical Asset Requirements
+
+This sheet is intended for later cropping and use as independent website assets.
+
+Therefore:
+
+- Use a plain ivory background.
+- Keep every object fully visible.
+- Maintain clear separation.
+- Avoid excessive soft shadows.
+- Avoid overlapping silhouettes.
+- Do not crop any object.
+- Keep small details readable.
+- Use consistent visual proportions within groups.
+- Produce a high-resolution image.
+
+The objects must remain recognizable when scaled down for mobile screens.
+
+## 9. Text Restrictions
+
+Do not generate:
+
+- Actual attraction names.
+- Ticket numbers.
+- Clock numbers.
+- Letter content.
+- Fake handwriting.
+- Random words.
+- Random dates.
+- Placeholder text.
+- Logos.
+- Watermarks.
+
+The website will provide all text, names, descriptions, and secret-discovery messages.
+
+## 10. Strict Exclusions
+
+Do not create:
+
+- Pip.
+- Any mascot.
+- Human characters.
+- Animal characters.
+- Character silhouettes.
+- Six complete environment illustrations.
+- Website interface mockups.
+- UI buttons.
+- Screenshots.
+- Tarot cards.
+- Weapons.
+- Gambling props.
+- Horror objects.
+- Photorealistic photography.
+- 3D rendering.
+- CGI.
+
+## 11. Final Objective
+
+Create a complete collection of 35 individual props for all six MIDNIGHT CARNIVAL hidden secret attractions.
+
+Each group must communicate a distinct atmosphere and story through its objects alone.
+
+The assets must be visually cohesive, independently crop-friendly, and suitable for interactive website integration.
+
+Remember: all secret discovery mechanics, descriptions, animations, and rewards will be implemented through website code.
+
+This image generates only the 35 reusable illustrated props.
+
+Pip's Secret Stash remains an attraction title, but Pip must not appear anywhere in the artwork.

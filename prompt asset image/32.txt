@@ -1,0 +1,259 @@
+# 32 — CARNIVAL TICKET & PASSPORT ASSET COLLECTION
+**Filename:** `32_carnival_ticket_passport_assets.png`
+
+Create a comprehensive, carefully organized collection of original vintage carnival ticket and passport design assets for MIDNIGHT CARNIVAL, a whimsical New Year’s Eve 2026–2027 digital carnival experience.
+
+This artwork will be used throughout the website for visitor admission, carnival exploration, digital passport progress, collectible tickets, and special attraction rewards.
+
+The objective is to create a cohesive family of reusable ticket and passport designs that look like authentic memorabilia from the same magical midnight carnival.
+
+## 1. Project Context
+
+MIDNIGHT CARNIVAL is a whimsical vintage storybook carnival with a colorful festive atmosphere, celestial details, and elegant antique-inspired ornamentation.
+
+Visitors receive a personalized admission ticket after entering their name.
+
+They can also collect stamps in a digital Carnival Passport as they explore different attractions.
+
+Special tickets may be awarded when visitors discover secrets, complete activities, or encounter configured surprises.
+
+The website will insert visitor names, ticket numbers, dates, descriptions, and other personalized information through HTML, CSS, and JavaScript.
+
+Therefore, this prompt must generate reusable visual templates rather than finished personalized documents.
+
+## 2. Required Asset Collection
+
+Create the following distinct assets in one organized illustration sheet.
+
+**ASSET A — Main Admission Ticket**
+
+Create one elaborate vintage carnival admission ticket.
+
+Visual characteristics:
+- Horizontal ticket silhouette.
+- Decorative perforated edges.
+- Elegant ornamental border.
+- Small celestial embellishments.
+- A large blank central area for the visitor's name.
+- A smaller blank area for an admission number or date.
+- A clearly defined decorative header region.
+- A distinctive silhouette that feels like a special carnival entrance pass.
+
+This is the main ticket visitors receive after registration.
+
+**ASSET B — Carnival Passport Cover**
+
+Create one vertical passport cover.
+
+Visual characteristics:
+- Refined vintage booklet appearance.
+- Strong decorative frame.
+- Central emblem inspired by the MIDNIGHT CARNIVAL universe.
+- Small celestial and carnival ornamentation.
+- A clear blank area where the website can insert the visitor's name.
+- A distinctive cover that feels collectible.
+
+Do not render an actual open passport booklet or a perspective mockup.
+
+The asset must be a flat, front-facing cover design.
+
+**ASSET C — Carnival Passport Stamp Collection**
+
+Create a collection of exactly seven different individual stamp illustrations.
+
+The seven stamps represent:
+
+1. First Arrival.
+2. Game Explorer.
+3. Fortune Seeker.
+4. Star Gazer.
+5. Wish Maker.
+6. Mystery Hunter.
+7. Midnight Guest.
+
+Each stamp must have its own recognizable symbolic illustration.
+
+Suggested visual symbols:
+- Admission star or entrance gate.
+- Arcade bell or game token.
+- Crescent moon or fortune crystal.
+- Celestial star or telescope.
+- Wishing fountain or shooting star.
+- Mystery key or sealed envelope.
+- Midnight clock or fireworks.
+
+These are symbolic illustrations only.
+
+Do not write the actual stamp names into the artwork.
+
+Each stamp should have a distinct silhouette while sharing the same border language and illustration technique.
+
+**ASSET D — Special Ticket Collection**
+
+Create five distinct special ticket designs:
+
+- Golden Ticket.
+- Silver Ticket.
+- Star Ticket.
+- Midnight Ticket.
+- Unmarked Ticket.
+
+Each ticket must have a different visual identity through color, ornamental accents, and small central symbols.
+
+The five tickets must still look like members of the same carnival ticket collection.
+
+Do not write ticket names, numbers, or descriptions.
+
+## 3. Layout and Asset Organization
+
+Arrange the collection in a clean, extraction-friendly asset sheet.
+
+Recommended arrangement:
+
+- One large admission ticket in the upper section.
+- One passport cover in a separate clearly defined area.
+- Seven passport stamps arranged in an evenly spaced grid.
+- Five special tickets arranged in a separate section.
+
+Every asset must be completely visible.
+
+Requirements:
+- Clear separation between all individual designs.
+- Consistent visual scale within each asset category.
+- No overlapping objects.
+- No connecting decorations between neighboring assets.
+- Sufficient empty margin around each design.
+- No important detail touching the canvas edge.
+
+Each asset must be independently crop-friendly.
+
+Do not arrange the assets as a realistic photograph of stationery lying on a desk.
+
+The output must be a flat illustration asset sheet.
+
+## 4. Visual Style
+
+Follow the established MIDNIGHT CARNIVAL art direction:
+
+- Whimsical vintage storybook illustration.
+- Antique carnival ticket design.
+- Refined Victorian-inspired ornamentation.
+- Hand-painted 2D illustration.
+- Decorative engraved-style details.
+- Elegant printed-paper appearance.
+- Playful festive elements.
+- Carefully balanced ornamental composition.
+
+The designs should feel like treasured memorabilia collected during an enchanting New Year carnival.
+
+Avoid overly formal corporate ticket designs or generic modern event passes.
+
+## 5. Official Color Palette
+
+Use the MIDNIGHT CARNIVAL palette:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+Use the colors consistently.
+
+Special tickets may emphasize different palette colors:
+- Golden Ticket: champagne and butter.
+- Silver Ticket: ivory, cool violet, and muted metallic-inspired grey.
+- Star Ticket: midnight blue and champagne.
+- Midnight Ticket: burgundy and midnight blue.
+- Unmarked Ticket: ivory, muted turquoise, and understated ornamentation.
+
+Do not introduce unrelated neon colors.
+
+## 6. Material and Surface Details
+
+Use subtle visual textures inspired by:
+- Antique printed paper.
+- Vintage admission stubs.
+- Embossed decorative stationery.
+- Fine engraved borders.
+- Old-fashioned ink stamps.
+- Delicate paper grain.
+
+Keep the textures controlled and subtle.
+
+The assets must remain crisp when reduced to mobile interface sizes.
+
+## 7. Functional Design Requirements
+
+The website must be able to place dynamic text on top of these assets.
+
+For admission tickets:
+- Keep the central name area clean.
+- Reserve space for an admission number and date.
+- Avoid complicated artwork behind text.
+
+For the passport cover:
+- Keep the visitor-name region unobstructed.
+
+For stamps:
+- Make each silhouette recognizable without relying on text.
+- Keep the outer stamp border clearly defined.
+
+For special tickets:
+- Keep their center areas simple enough for a small dynamic label or number.
+
+## 8. Text Restrictions
+
+Do not generate:
+- Fake ticket numbers.
+- Random dates.
+- Placeholder names.
+- Fake handwriting.
+- Gibberish typography.
+- Random letters.
+- Incorrect spelling.
+- Watermarks.
+- Logos.
+
+All visitor-specific information will be inserted by the website.
+
+## 9. Strict Exclusions
+
+Do not create:
+- A complete carnival scene.
+- A person holding a ticket.
+- A hand holding a passport.
+- A desk or stationery mockup.
+- A real physical passport.
+- A mascot.
+- A character illustration.
+- Photorealistic ticket photography.
+- 3D rendering.
+- CGI.
+- Modern minimalist corporate ticket designs.
+
+## 10. Technical Quality Requirements
+
+- One organized asset sheet.
+- Exactly one admission ticket.
+- Exactly one passport cover.
+- Exactly seven individual passport stamps.
+- Exactly five special tickets.
+- All assets fully visible.
+- Clean separation for cropping.
+- Consistent art direction.
+- Plain solid ivory background.
+- High-resolution output.
+
+## 11. Final Objective
+
+Create a complete visual collection of MIDNIGHT CARNIVAL visitor admission and passport memorabilia.
+
+Every design should feel collectible, special, and unmistakably part of the same carnival universe.
+
+The final assets must be practical for website implementation, reusable, and easy to extract individually.
+
+Remember: visitor names, dates, ticket numbers, passport progress, and stamp descriptions are dynamic website data, not text that should be generated inside the artwork.

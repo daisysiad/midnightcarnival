@@ -1,0 +1,192 @@
+# ORACLE CORNER — INTERIOR ENVIRONMENT ILLUSTRATION
+# MIDNIGHT CARNIVAL
+
+Create a detailed standalone interior illustration of ORACLE CORNER, one of the three experiences inside FORTUNE SQUARE.
+
+This room is dedicated to short oracle readings, mysterious messages, personal reflections, and unexpected discoveries.
+
+Its atmosphere should feel slightly different from the Tarot Parlour while remaining part of the same MIDNIGHT CARNIVAL world.
+
+## 01. MANDATORY REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed MIDNIGHT CARNIVAL map.
+- `09_fortune_square_building.png`, once generated.
+
+Maintain the established Fortune Square architecture and material language.
+
+## 02. ORACLE CORNER IDENTITY
+
+The Oracle Corner should feel:
+
+- Quietly magical.
+- Curious.
+- Whimsical.
+- Warm.
+- Mysterious.
+- Inviting.
+- Slightly more playful than the Tarot Parlour.
+
+It should not look like a second tarot room.
+
+Its visual concept centers on mysterious messages and enchanted objects rather than traditional card reading.
+
+## 02A. EXPERIENCE AND CHARACTER DISTINCTION
+
+ORACLE CORNER is an independent interactive experience within FORTUNE SQUARE.
+
+It is not another tarot reading room and does not require a dedicated human reader character.
+
+Its experience is centered on visitors discovering personalized oracle messages through interactive digital card selection and enchanted message objects.
+
+Maintain a clear visual distinction between:
+
+- THE TAROT PARLOUR: hosted by REEVEINA YEMIMAVÉ, featuring personalized tarot readings.
+- ORACLE CORNER: an independent oracle message experience, featuring symbolic messages and digital oracle cards.
+- FORTUNE MACHINES: a collection of individual interactive fortune-telling machines.
+
+Do not depict REEVEINA YEMIMAVÉ or another character inside this environment.
+
+## 03. CENTRAL ORACLE DISPLAY
+
+Create a central decorative oracle display counter.
+
+Include:
+
+- A curved vintage wooden counter.
+- Champagne-gold edging.
+- Burgundy and warm ivory painted panels.
+- A decorative celestial emblem.
+- A small illuminated display area.
+- Decorative drawers and compartments.
+
+The counter should be the main focal point.
+
+Leave a clean, unobstructed surface where digital oracle cards and message panels can be displayed by the website.
+
+## 04. ORACLE CARD DISPLAY AREA
+
+Include a decorative card display stand or a small empty presentation shelf.
+
+The display must remain empty.
+
+Do not generate individual oracle card faces or random text.
+
+The website will insert the oracle card designs separately.
+
+Include enough negative space for a single card to be displayed prominently.
+
+## 05. BACKGROUND DETAILS
+
+Include:
+
+- A vintage wooden cabinet.
+- Small decorative message drawers.
+- A shelf containing old books.
+- Ornamental glass bottles.
+- Small celestial keepsakes.
+- A decorative hanging star.
+- A small crescent-moon ornament.
+- A vintage clock.
+- A few decorative paper envelopes.
+
+Keep the objects visually organized.
+
+## 06. ARCHITECTURAL STYLE
+
+Use:
+
+- Painted wooden panels.
+- Warm ivory walls.
+- Burgundy decorative trim.
+- Soft violet accents.
+- Turquoise ornamental details.
+- Champagne-gold edging.
+- Curved vintage architectural details.
+- Decorative arched wall niches.
+
+The room should feel like a small, carefully designed fortune pavilion.
+
+## 07. CEILING AND LIGHTING
+
+Include:
+
+- Small decorative hanging lanterns.
+- Warm glass lamps.
+- Delicate fabric ceiling panels.
+- Small celestial ornaments.
+- Subtle decorative garlands.
+- Soft golden ambient illumination.
+
+The lighting should feel warm and intimate.
+
+## 08. VISUAL DIFFERENTIATION FROM TAROT PARLOUR
+
+The Oracle Corner must have its own identity.
+
+Use a brighter, more open presentation.
+
+Emphasize:
+
+- Message drawers.
+- Small display shelves.
+- Enchanted stationery.
+- Decorative envelopes.
+- A single-card display station.
+- Vintage curiosity cabinet details.
+
+Do not reproduce the Tarot Parlour's central reading table or its exact furniture arrangement.
+
+## 09. CAMERA AND COMPOSITION
+
+Use a slightly elevated three-quarter interior view.
+
+Clearly show:
+
+- Main oracle counter.
+- Empty card display area.
+- Message cabinet.
+- Decorative shelves.
+- Entrance.
+- Ceiling and lighting details.
+
+The composition should be open and readable.
+
+Do not crop the central counter.
+
+## 10. DIGITAL INTERFACE COMPATIBILITY
+
+The interior will host a digital oracle experience.
+
+Preserve clear areas for:
+
+- A selectable oracle reading category.
+- A card selection interaction.
+- A revealed oracle message.
+- A reading result panel.
+
+These elements will be implemented in HTML and CSS, not painted into the artwork.
+
+Do not draw interface buttons or computer screens.
+
+## 11. OUTPUT REQUIREMENTS
+
+- One complete interior illustration.
+- Landscape orientation.
+- High resolution.
+- Hand-painted 2D rendering.
+- Consistent MIDNIGHT CARNIVAL visual identity.
+- No collage.
+- No alternate interiors.
+
+## 12. STRICT RESTRICTIONS
+
+No people, characters, mascots, tarot card faces, random text, fake typography, horror elements, photorealism, 3D rendering, or modern digital interface devices.
+
+FINAL OBJECTIVE:
+
+Create the official interior environment of ORACLE CORNER, a distinct message-oriented fortune experience within FORTUNE SQUARE, with a central interactive display counter and clear areas reserved for digital oracle content.

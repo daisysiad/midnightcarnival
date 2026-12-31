@@ -1,0 +1,7 @@
+# Internal development, validation, and preview files excluded from Vercel deployment
+scripts/
+tests/
+visual-test.html
+IMPLEMENTATION_PLAN.md
+public/assets/previews/
+public/assets/scenes/*.png

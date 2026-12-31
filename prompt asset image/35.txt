@@ -1,0 +1,278 @@
+# 35 — FORTUNE & STAR KEEPSAKE DECORATIVE ASSET COLLECTION
+**Filename:** `35_fortune_star_keepsake_assets.png`
+
+Create a cohesive collection of original decorative illustrations and ornamental elements for the fortune-telling and celestial keepsake experiences of MIDNIGHT CARNIVAL.
+
+These assets will be used to decorate personalized tarot keepsakes, oracle message cards, and THE 365TH STAR discovery certificates.
+
+The goal is to create a unified decorative collection that connects the Fortune Booth and Celestial Hill through a shared visual language.
+
+## 1. Project Context
+
+MIDNIGHT CARNIVAL contains three fortune experiences:
+
+- The Tarot Parlour.
+- The Oracle Corner.
+- The Fortune Machines.
+
+It also contains THE 365TH STAR, a celestial discovery collection with 365 fictional star entries.
+
+Visitors may generate and save several kinds of personalized keepsakes.
+
+These include:
+- My Tarot of the Year.
+- Personal tarot reading keepsake.
+- Oracle message keepsake.
+- My 365th Star discovery certificate.
+- Star discovery memorabilia.
+- Celestial message cards.
+
+The actual tarot cards already have their own complete image collection of 78 cards.
+
+**Do not generate tarot card illustrations or replacements.**
+
+The website will use the existing tarot card images and insert them into the keepsake layouts.
+
+This prompt creates only supporting decorative assets.
+
+## 2. Required Asset Collection
+
+Create the following three decorative asset groups.
+
+### ASSET GROUP A — Tarot Keepsake Decorations
+
+Create exactly eight individual decorative illustrations.
+
+Suggested elements:
+
+1. An ornate crescent moon with tiny stars.
+2. A delicate celestial hand mirror.
+3. A vintage decorative key.
+4. A small ornamental candle holder.
+5. A celestial eye-inspired ornamental motif, presented as a decorative symbol rather than a realistic human eye.
+6. A delicate floral and star arrangement.
+7. A small vintage fortune-telling crystal.
+8. An elegant celestial border ornament.
+
+These decorations will be used around existing tarot card images and reading text.
+
+They must not resemble additional tarot cards.
+
+Keep the visual language refined, mysterious, and gentle.
+
+### ASSET GROUP B — Oracle Message Decorations
+
+Create exactly eight individual decorative illustrations.
+
+Suggested elements:
+
+1. A tiny sealed envelope.
+2. A decorative ribbon tied around a message.
+3. A small radiant star.
+4. A delicate flower.
+5. A crescent moon with tiny sparkles.
+6. A vintage ornamental frame corner.
+7. A tiny lantern.
+8. A small celestial wax-seal-inspired emblem.
+
+These assets should feel warm, whimsical, and personal.
+
+They will decorate short oracle messages and digital message keepsakes.
+
+Keep the silhouettes clean and simple enough for small-scale use.
+
+### ASSET GROUP C — 365th Star Certificate Decorations
+
+Create exactly eight individual decorative illustrations.
+
+Suggested elements:
+
+1. A decorative shooting star.
+2. A small celestial compass.
+3. A cluster of connected constellation stars.
+4. A delicate orbiting moon.
+5. An ornamental starburst.
+6. A vintage telescope detail.
+7. A flowing celestial ribbon.
+8. A decorative corner arrangement of stars and sparkles.
+
+These decorations will appear around star discovery certificates and celestial keepsakes.
+
+They should feel like illustrations from an enchanted vintage astronomical atlas.
+
+## 3. Layout and Asset Organization
+
+Create one organized sheet containing all three groups.
+
+Recommended arrangement:
+
+- Tarot decorations: 4 columns by 2 rows.
+- Oracle decorations: 4 columns by 2 rows.
+- Star certificate decorations: 4 columns by 2 rows.
+
+This produces exactly 24 individual decorative illustrations.
+
+Every asset must:
+- Be fully visible.
+- Have its own isolated space.
+- Be centered within its individual cell.
+- Maintain consistent visual scale within its group.
+- Have enough empty margin for cropping.
+- Avoid overlapping neighboring illustrations.
+
+Separate the three groups clearly through spacing.
+
+Do not draw connecting lines between different assets.
+
+## 4. Visual Style
+
+Follow the official MIDNIGHT CARNIVAL master visual identity:
+
+- Whimsical vintage storybook illustration.
+- Hand-painted 2D artwork.
+- Refined antique-inspired ornamentation.
+- Delicate engraved details.
+- Soft painterly shading.
+- Fine ink outlines.
+- Subtle vintage printed textures.
+- Celestial and carnival-inspired decorative vocabulary.
+
+All 24 illustrations must look as though they belong to the same illustrated universe.
+
+However, each group should have its own subtle visual personality:
+
+**Tarot decorations:** refined, mystical, antique, and elegant.
+
+**Oracle decorations:** gentle, intimate, warm, and whimsical.
+
+**Star certificate decorations:** celestial, wondrous, exploratory, and luminous.
+
+## 5. Official Color Palette
+
+Use the MIDNIGHT CARNIVAL palette:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+Use color variations carefully.
+
+Tarot decorations may emphasize burgundy, midnight blue, violet, and champagne.
+
+Oracle decorations may emphasize ivory, butter, coral, and turquoise.
+
+Star certificate decorations may emphasize midnight blue, champagne, violet, and butter.
+
+Despite these variations, all assets must share the same overall color harmony.
+
+## 6. Illustration and Detail Requirements
+
+Use:
+- Clearly defined silhouettes.
+- Controlled decorative linework.
+- Soft painterly shading.
+- Subtle highlights.
+- Small ornamental accents.
+- Fine vintage textures.
+
+Do not overload small illustrations with excessive details.
+
+Every object must remain recognizable when displayed as a small decorative element on a mobile screen.
+
+## 7. Functional Design Requirements
+
+These assets will be placed around real dynamic content.
+
+For tarot decorations:
+- Leave enough visual breathing room around the illustration area.
+- Do not create a replacement tarot card.
+- Do not include symbols that could be mistaken for specific card meanings.
+
+For oracle decorations:
+- Keep the message area free of illustrations.
+- Do not include text or fake writing.
+- Avoid large decorative elements that compete with the message.
+
+For star certificates:
+- Keep star-number and star-name areas unobstructed.
+- Keep corner ornaments compact.
+- Make the star-themed assets suitable for use around certificate borders.
+
+The decorations must support the content rather than dominate it.
+
+## 8. Background and Asset Separation
+
+Use a plain solid ivory background for the entire sheet.
+
+Every illustration must be isolated and independently crop-friendly.
+
+Do not place assets inside complete cards or certificate mockups.
+
+Do not create a fortune-telling room or observatory environment.
+
+Do not show people holding any of the objects.
+
+## 9. Text Restrictions
+
+Do not include:
+- Tarot card titles.
+- Oracle messages.
+- Star names.
+- Star numbers.
+- Certificate text.
+- Random letters.
+- Fake handwriting.
+- Placeholder text.
+- Watermarks.
+- Logos.
+
+All names and messages will be generated from website data.
+
+## 10. Strict Exclusions
+
+Do not create:
+- New tarot card illustrations.
+- A replacement 78-card tarot deck.
+- A complete oracle deck.
+- A collection of 365 star illustrations.
+- Finished personalized keepsake cards.
+- Complete certificate layouts.
+- Human characters.
+- A mascot.
+- Full environments.
+- Photorealistic objects.
+- 3D rendering.
+- CGI.
+- Horror or sinister occult imagery.
+
+## 11. Technical Quality Requirements
+
+- Exactly eight tarot decorations.
+- Exactly eight oracle decorations.
+- Exactly eight star certificate decorations.
+- Exactly 24 individual illustrations.
+- Three clearly separated asset groups.
+- Four-column by two-row arrangement within each group.
+- Consistent art direction.
+- Clean cropping boundaries.
+- No overlaps.
+- Plain ivory background.
+- High-resolution output.
+
+## 12. Final Objective
+
+Create a versatile decorative library that connects MIDNIGHT CARNIVAL's fortune-telling and celestial experiences.
+
+The decorations should make each keepsake feel carefully designed and special without requiring new illustrations for every reading or every star discovery.
+
+Remember:
+- The 78 tarot card illustrations already exist.
+- Tarot readings and card information are website data.
+- Oracle messages are website data.
+- The 365 star names and messages are website data.
+- This prompt generates only 24 reusable decorative illustrations.

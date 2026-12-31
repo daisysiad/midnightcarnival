@@ -1,0 +1,535 @@
+# REUSABLE CARNIVAL DECORATIVE ASSET COLLECTION
+# MIDNIGHT CARNIVAL
+
+Create an extensive, professionally organized collection of reusable decorative 2D illustrations for MIDNIGHT CARNIVAL.
+
+This artwork is the THIRD foundational visual asset reference in the MIDNIGHT CARNIVAL production system.
+
+Its purpose is to establish a versatile library of individual decorative illustrations that can be reused throughout the entire interactive website.
+
+This is NOT a poster, a complete illustration scene, a moodboard, or a collection of unrelated decorative clipart.
+
+It must function as a practical visual asset library containing individual objects, small decorative combinations, and reusable atmospheric elements.
+
+The collection must be sufficiently extensive to support multiple website sections without requiring a completely new decorative illustration for every page.
+
+# 01. MANDATORY VISUAL REFERENCES
+
+Use the following previously established images as mandatory references:
+
+1. `01_master_visual_identity.png`
+2. `02_color_material_ornament_sheet.png`
+
+The MASTER VISUAL IDENTITY establishes the illustration technique, visual atmosphere, color relationships, linework, and overall artistic direction.
+
+The COLOR, MATERIAL & ORNAMENT DESIGN SYSTEM establishes the official palette, decorative vocabulary, surface treatments, ornamental proportions, and material appearance.
+
+Both references must be followed.
+
+Do not redesign the MIDNIGHT CARNIVAL identity.
+
+Every new decorative object must look as though it was illustrated by the same artist, using the same materials and techniques as the previous references.
+
+# 02. MASTER ART STYLE
+
+Maintain the following visual characteristics:
+
+- Whimsical vintage storybook illustration.
+- Hand-painted 2D artwork.
+- Delicate expressive outlines.
+- Soft painterly shading.
+- Carefully controlled color gradients.
+- Subtle vintage paper-inspired surface texture.
+- Refined ornamental details.
+- Slightly imperfect hand-painted edges.
+- Rich but controlled decorative complexity.
+
+The artwork should feel magical, warm, playful, festive, and elegant.
+
+Maintain a consistent visual balance between vintage carnival ornamentation and celestial midnight fantasy.
+
+Avoid generic vector clipart, flat corporate icons, overly childish cartoon graphics, and unrelated fantasy aesthetics.
+
+# 03. OFFICIAL COLOR PALETTE
+
+Use the established MIDNIGHT CARNIVAL palette:
+
+- Burgundy — #641F38
+- Champagne Gold — #D9A64E
+- Butter Cream — #F1DCA8
+- Coral Pink — #E77C83
+- Turquoise — #55A9A4
+- Soft Violet — #8975B8
+- Midnight Blue — #202A50
+- Warm Ivory — #F5EAD7
+
+Use subtle tonal variations where necessary.
+
+Champagne Gold should be the principal ornamental highlight.
+
+Burgundy and Midnight Blue should provide visual depth.
+
+Coral Pink, Turquoise, and Soft Violet should introduce festive variety.
+
+Do not introduce unrelated dominant colors.
+
+# 04. CELESTIAL DECORATIVE COLLECTION
+
+Create an extensive collection of individually illustrated celestial ornaments.
+
+### STARS
+
+Include:
+
+- Tiny four-point stars.
+- Tiny five-point stars.
+- Small golden stars.
+- Large ornamental stars.
+- Soft glowing stars.
+- Layered decorative stars.
+- Symmetrical celestial stars.
+- Slightly irregular hand-painted stars.
+- Twinkling star clusters.
+- Hanging star ornaments.
+- Small outlined stars.
+- Decorative star medallions.
+
+Create multiple silhouettes, sizes, and orientations.
+
+### MOONS
+
+Include:
+
+- Crescent moons facing left.
+- Crescent moons facing right.
+- Small decorative crescent moons.
+- Larger ornamental crescent moons.
+- Full moons.
+- Decorative moon medallions.
+- Small moon-and-star combinations.
+
+### SHOOTING STARS
+
+Include:
+
+- Small shooting stars.
+- Long-tailed shooting stars.
+- Short-tailed shooting stars.
+- Curved shooting stars.
+- Decorative shooting-star clusters.
+
+### OTHER CELESTIAL OBJECTS
+
+Include:
+
+- Small planetary ornaments.
+- Tiny orbit symbols.
+- Celestial rings.
+- Constellation-inspired decorative symbols.
+- Small celestial medallions.
+- Decorative cosmic sparkles.
+
+Keep these illustrations decorative rather than scientifically realistic.
+
+# 05. CARNIVAL LIGHTING COLLECTION
+
+Create a collection of reusable vintage carnival lighting illustrations.
+
+### INDIVIDUAL LIGHTS
+
+Include:
+
+- Individual round carnival bulbs.
+- Small marquee bulbs.
+- Decorative star-shaped lights.
+- Tiny warm glowing bulbs.
+- Colored glass bulbs.
+- Vintage hanging lanterns.
+
+### LIGHTING ARRANGEMENTS
+
+Include:
+
+- Short festoon light strings.
+- Curved decorative light strings.
+- Small bulb clusters.
+- Hanging bulb combinations.
+- Short marquee light arrangements.
+- Small illuminated star clusters.
+
+### VINTAGE LAMPS
+
+Include:
+
+- Small decorative wall lamps.
+- Vintage hanging lamps.
+- Ornamental lanterns.
+- Small decorative glass lamps.
+
+All light sources should have a warm, controlled glow.
+
+The glow must remain visually separated from the object itself so the illustrations can be cropped and reused independently.
+
+Avoid large environmental lighting effects.
+
+# 06. FESTIVE CARNIVAL DECORATIONS
+
+Create a rich collection of individual festive ornaments.
+
+### FLAGS AND BUNTING
+
+Include:
+
+- Individual triangular flags.
+- Rounded vintage pennants.
+- Small decorative flag pairs.
+- Short bunting segments.
+- Curved bunting arrangements.
+- Alternating patterned flags.
+
+### RIBBONS AND STREAMERS
+
+Include:
+
+- Small decorative bows.
+- Long ribbon strips.
+- Curled ribbon ornaments.
+- Short streamers.
+- Curved streamers.
+- Double ribbon decorations.
+- Decorative ribbon tails.
+
+### CELEBRATION ORNAMENTS
+
+Include:
+
+- Decorative rosettes.
+- Small paper stars.
+- Confetti pieces.
+- Vintage celebration medallions.
+- Decorative hanging garlands.
+- Small festive badges.
+- Layered paper ornaments.
+
+Include individual pieces and several small assembled combinations.
+
+# 07. FLORAL AND NATURAL DECORATIVE COLLECTION
+
+Create whimsical, vintage-inspired natural ornaments.
+
+### FLOWERS
+
+Include:
+
+- Small five-petal flowers.
+- Tiny decorative blossoms.
+- Layered storybook flowers.
+- Small floral clusters.
+- Symmetrical ornamental flowers.
+- Decorative flower medallions.
+
+### LEAVES AND BOTANICAL DETAILS
+
+Include:
+
+- Individual decorative leaves.
+- Small leaf pairs.
+- Curved botanical branches.
+- Delicate vines.
+- Small ornamental foliage.
+- Decorative botanical curls.
+
+### WHIMSICAL NATURAL DETAILS
+
+Include:
+
+- Tiny mushrooms.
+- Small mushroom pairs.
+- Delicate grass clusters.
+- Small decorative berries.
+- Tiny floating petals.
+- Small botanical accents.
+
+These should feel like decorative storybook illustrations.
+
+Avoid realistic botanical scientific studies or excessive naturalistic detail.
+
+# 08. CLOUDS AND ATMOSPHERIC ELEMENTS
+
+Create reusable illustrated atmospheric decorations.
+
+### CLOUDS
+
+Include:
+
+- Small rounded storybook clouds.
+- Long soft clouds.
+- Tiny floating clouds.
+- Layered cloud clusters.
+- Decorative cloud silhouettes.
+- Small crescent-moon-and-cloud combinations.
+
+### MAGICAL ATMOSPHERE
+
+Include:
+
+- Soft illustrated mist.
+- Small floating sparkles.
+- Tiny glowing particles.
+- Delicate light dust.
+- Small magical twinkles.
+- Subtle drifting celestial particles.
+
+### DECORATIVE WIND ELEMENTS
+
+Include:
+
+- Curved wind swirls.
+- Small ornamental breeze lines.
+- Delicate floating motion curves.
+- Decorative cloud movement accents.
+
+Keep atmospheric elements lightweight and visually unobtrusive.
+
+They should be suitable for foreground decoration, background decoration, and subtle website animation.
+
+# 09. VINTAGE CARNIVAL DETAILS
+
+Create small reusable objects that reinforce the identity of an antique travelling carnival.
+
+Include:
+
+- Blank decorative ticket stubs.
+- Small blank admission labels.
+- Ornamental sign plaques.
+- Vintage directional arrows.
+- Tiny decorative pennants.
+- Gold corner ornaments.
+- Small vintage badges.
+- Decorative circular seals.
+- Miniature carnival emblems.
+- Small ornamental dividers.
+- Decorative hanging tags.
+- Small ornamental label plates.
+- Tiny decorative rosettes.
+- Vintage decorative medallions.
+
+### TEXT REQUIREMENTS
+
+All ticket stubs, plaques, labels, seals, and tags must remain blank.
+
+Do not generate random writing, illegible letters, fake typography, numbers, or logos.
+
+Their surfaces must remain clean so actual text can be added later using HTML and CSS.
+
+# 10. REUSABLE INTERFACE DECORATIONS
+
+Create a separate collection of compact ornaments suitable for website interface placement.
+
+Include:
+
+- Tiny gold separators.
+- Decorative corner flourishes.
+- Small star dividers.
+- Miniature ornamental frames.
+- Small decorative arrows.
+- Tiny sparkle clusters.
+- Short ornamental separators.
+- Small circular markers.
+- Vintage ornamental indicators.
+- Small celestial bullets.
+- Decorative section separators.
+- Small ornamental end caps.
+
+These should be designed with smaller screen sizes in mind.
+
+Keep their silhouettes recognizable at reduced display sizes.
+
+Do not turn them into modern UI icons.
+
+They must retain the illustrated MIDNIGHT CARNIVAL aesthetic.
+
+# 11. TRANSITION AND ANIMATION DECORATIONS
+
+Create additional decorative elements that can support visual transitions and lightweight animation in the website.
+
+Include:
+
+- Small drifting star trails.
+- Curved sparkle trails.
+- Short ribbon movement shapes.
+- Tiny falling confetti pieces.
+- Floating decorative petals.
+- Small glowing particle clusters.
+- Curved celestial motion accents.
+- Tiny decorative burst shapes.
+- Small scattered star arrangements.
+
+Create several variations with different orientations.
+
+These elements will be used as separate visual layers in CSS and JavaScript animations.
+
+Do not create complete animation sequences or GIFs.
+
+Each object should be a standalone illustration that can be independently positioned and animated.
+
+# 12. SMALL DECORATIVE COMBINATIONS
+
+In addition to individual assets, create a limited collection of small preassembled decorative combinations.
+
+Examples:
+
+- Crescent moon surrounded by tiny stars.
+- Small flower with decorative leaves.
+- Two ribbons with a central ornament.
+- Small cluster of carnival bulbs.
+- Three-star decorative arrangement.
+- Small celestial cloud arrangement.
+- Vintage floral corner composition.
+- Small festive bunting segment.
+- Decorative star-and-ribbon combination.
+- Small gold ornamental flourish.
+
+These combinations must remain compact.
+
+They should be useful as ready-made decorative accents without replacing the individual assets.
+
+# 13. ASSET ARRANGEMENT AND ORGANIZATION
+
+Arrange the collection into clearly separated categories.
+
+Use a structured asset-sheet layout with enough space for each illustration.
+
+Each individual object must have:
+
+- A recognizable silhouette.
+- Clear boundaries.
+- Sufficient surrounding space.
+- Consistent rendering.
+- No unintended overlap.
+- No unnecessary cropping.
+
+Provide multiple meaningful variations in shape, orientation, scale, and decorative treatment.
+
+Avoid producing many nearly identical copies merely to fill the sheet.
+
+Organize the illustrations into logical visual groups.
+
+Maintain consistent relative proportions within each category.
+
+# 14. EXTRACTION AND DIGITAL PRODUCTION REQUIREMENTS
+
+This collection will be used as a visual source for future web development.
+
+Therefore, prioritize asset usability.
+
+### Individual object isolation
+
+- Keep objects visually separated.
+- Avoid overlapping silhouettes.
+- Do not merge adjacent illustrations.
+- Preserve complete outlines.
+- Avoid unnecessary background decorations.
+- Keep small details sufficiently clear.
+
+### Background
+
+Use a plain, warm ivory background for the reference sheet.
+
+Where possible, show objects as individually isolated illustrations.
+
+Do not place assets inside complicated scenes or environments.
+
+### Transparency awareness
+
+Treat each object as an independently extractable illustration.
+
+Avoid painting a shared shadow, glow, or texture across multiple objects.
+
+Keep surrounding negative space clean.
+
+If transparent output is available, prefer transparent backgrounds for individual asset exports.
+
+If transparency is unavailable, maintain a clean, uniform background that can be separated from the illustrations.
+
+### Scalability
+
+Ensure that the most important silhouettes remain recognizable when reduced in size.
+
+Avoid relying on extremely tiny details to define an object's identity.
+
+### Reusability
+
+Every asset should be suitable for use in more than one website section.
+
+Do not design decorative elements that only make sense in one specific composition.
+
+# 15. GLOBAL VISUAL CONSISTENCY
+
+Every object must preserve the same:
+
+- Illustration technique.
+- Linework quality.
+- Painterly shading.
+- Color relationships.
+- Gold treatment.
+- Decorative proportions.
+- Surface texture.
+- Overall level of detail.
+
+Do not mix unrelated visual styles.
+
+The celestial ornaments, carnival decorations, floral elements, lighting, and interface decorations must all feel like parts of one coherent illustration library.
+
+# 16. STRICT RESTRICTIONS
+
+Do not include:
+
+- Characters.
+- Human figures.
+- Mascots.
+- Buildings.
+- Complete carnival environments.
+- Complete landscape scenes.
+- Tarot card illustrations.
+- Tarot-specific card designs.
+- Game-specific props.
+- Large interface mockups.
+- Random text.
+- Fake logos.
+- Watermarks.
+- Photorealistic objects.
+- 3D rendering.
+- Modern corporate iconography.
+- Unrelated color palettes.
+
+Do not introduce a new mascot or recurring character.
+
+Do not reinterpret the established MIDNIGHT CARNIVAL art direction.
+
+# FINAL OBJECTIVE
+
+Create an extensive, cohesive, reusable decorative illustration library for MIDNIGHT CARNIVAL.
+
+The final artwork must provide a broad visual asset collection that can support:
+
+- Carnival entrance decoration.
+- Illustrated carnival map decoration.
+- District page ornamentation.
+- Game interface decoration.
+- Fortune Booth decoration.
+- Tarot Parlour atmosphere.
+- Oracle Corner atmosphere.
+- Fortune Machine decoration.
+- The 365th Star and Star Archive.
+- Prize Corner decoration.
+- Digital souvenirs.
+- Carnival tickets and passport decoration.
+- Wishing Fountain atmosphere.
+- Hidden attraction decoration.
+- Grand Countdown celebration.
+- General website transitions and animations.
+
+The final result must feel like an official reusable asset library belonging to the exact same illustrated world established by the previous MIDNIGHT CARNIVAL references.
+
+Prioritize artistic consistency, asset variety, clean separation, and practical digital reusability.

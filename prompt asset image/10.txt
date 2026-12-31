@@ -1,0 +1,204 @@
+# TAROT PARLOUR — INTERIOR ENVIRONMENT ILLUSTRATION
+# MIDNIGHT CARNIVAL
+
+Create a richly detailed, elegant, and welcoming interior illustration of THE TAROT PARLOUR inside FORTUNE SQUARE.
+
+This is the dedicated reading room where visitors receive personalized tarot readings during their visit to MIDNIGHT CARNIVAL.
+
+The environment must feel intimate, atmospheric, mysterious, and beautifully decorated, while remaining warm and inviting.
+
+IMPORTANT CHARACTER IDENTITY:
+
+The Tarot Reader is **REEVEINA YEMIMAVÉ**.
+
+Her visual appearance must be based on the separate Karina (Yoo Ji-min) character reference that will be supplied later.
+
+Karina is the visual face reference only. Her name must never replace the character's official name, REEVEINA YEMIMAVÉ.
+
+Do not invent or substitute a different reader.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed MIDNIGHT CARNIVAL map.
+- `09_fortune_square_building.png`, once generated.
+
+Use the official Fortune Square architecture and visual language.
+
+## 02. INTERIOR IDENTITY
+
+The Tarot Parlour should feel like a refined vintage fortune-telling room inside an antique travelling carnival.
+
+Combine:
+
+- Burgundy velvet.
+- Soft violet decorative fabrics.
+- Champagne-gold ornaments.
+- Warm ivory furniture.
+- Midnight-blue celestial details.
+- Antique wooden furniture.
+- Soft illuminated glass.
+- Delicate floral and star motifs.
+
+The result should be magical, sophisticated, and storybook-like.
+
+Avoid horror, gothic darkness, occult horror imagery, or excessive supernatural effects.
+
+## 03. CENTRAL TAROT READING TABLE
+
+The main focal point must be a beautifully decorated tarot reading table.
+
+Include:
+
+- A rounded or oval wooden table.
+- Burgundy velvet table covering.
+- Champagne-gold decorative edging.
+- An ornamental central table motif.
+- A neatly arranged empty reading surface.
+- A small decorative candle holder.
+- A vintage glass lantern.
+- A small celestial ornament.
+
+Leave the central table surface sufficiently clear.
+
+It must accommodate digital tarot cards that will be rendered separately by the website.
+
+Do not generate a spread of random tarot cards on the table.
+
+## 04. TAROT READER SEATING AREA
+
+Create a welcoming reader's seat behind the table.
+
+Include:
+
+- An elegant vintage chair.
+- Soft upholstered fabric.
+- Decorative carved wooden details.
+- Small gold embellishments.
+
+Reserve a clearly visible, unobstructed area for the future character illustration of REEVEINA YEMIMAVÉ.
+
+The chair and surrounding space must allow her character illustration to be positioned naturally within the scene.
+
+Do not place another person in the scene.
+
+## 05. BACKGROUND FURNITURE
+
+Include:
+
+- A vintage wooden cabinet.
+- A small shelf for decorative curiosities.
+- Ornamental framed celestial artwork.
+- Decorative glass bottles.
+- Small antique storage drawers.
+- A modest display of vintage books.
+- A small decorative clock.
+- A warm floor lamp.
+
+The furniture should feel curated and intentional.
+
+Avoid filling every available space with objects.
+
+## 06. CEILING AND FABRIC DETAILS
+
+Use an intimate tent-like interior with a rich fabric ceiling.
+
+Include:
+
+- Burgundy velvet drapery.
+- Soft violet fabric panels.
+- Champagne-gold trim.
+- Decorative hanging tassels.
+- Small ornamental star patterns.
+- Curved fabric supports.
+- Delicate scalloped edges.
+
+The ceiling should reinforce the feeling of a private reading chamber.
+
+## 07. WALLS AND ORNAMENTS
+
+Include:
+
+- Painted wooden wall panels.
+- Warm ivory surfaces.
+- Burgundy fabric sections.
+- Celestial ornamental borders.
+- Small framed star charts.
+- Decorative crescent moons.
+- Vintage floral flourishes.
+- Champagne-gold wall accents.
+
+Avoid cluttered walls.
+
+## 08. LIGHTING
+
+Use several soft, warm light sources.
+
+Include:
+
+- A central decorative chandelier or lantern.
+- Small table lamps.
+- Warm candle-like illumination.
+- Subtle golden light around the reading table.
+- Soft ambient light through decorative glass.
+
+Maintain enough illumination to clearly inspect the furniture and room.
+
+## 09. COMPOSITION AND CAMERA
+
+Show the room from a slightly elevated three-quarter interior perspective.
+
+The image must clearly show:
+
+- Main tarot table.
+- Reader's chair.
+- Reserved character placement area.
+- Background cabinets.
+- Decorative ceiling.
+- Main entrance or draped opening.
+- Overall room arrangement.
+
+The central reading table should be the main visual focus.
+
+Keep the reader's seating area visually unobstructed.
+
+Do not crop major furniture or structural elements.
+
+## 10. DIGITAL IMPLEMENTATION CONSIDERATIONS
+
+The room will be used as an interactive website environment.
+
+Therefore:
+
+- Keep the central table visually clear.
+- Preserve a clear area where digital tarot cards can be displayed.
+- Keep the reader's chair separate from the reading surface.
+- Leave sufficient visual space for REEVEINA YEMIMAVÉ's character illustration.
+- Avoid placing important decorative objects over the central interaction area.
+- Ensure the room remains visually readable on smaller screens.
+
+## 11. OUTPUT REQUIREMENTS
+
+- One complete interior environment illustration.
+- Landscape orientation.
+- High resolution.
+- Hand-painted 2D rendering.
+- Consistent MIDNIGHT CARNIVAL art direction.
+- No collage.
+- No tarot card sheet.
+
+## 12. STRICT RESTRICTIONS
+
+No additional people, no invented fortune teller, no mascots, no horror elements, no photorealism, no 3D rendering, no futuristic interface, and no excessive magical effects.
+
+Do not generate actual tarot card faces.
+
+Do not add random writing or fake typography.
+
+FINAL OBJECTIVE:
+
+Create the official interior of THE TAROT PARLOUR, designed as a warm, elegant, intimate reading chamber with a clear central tarot table and a dedicated character placement area for REEVEINA YEMIMAVÉ, whose visual appearance will be based on the supplied Karina character reference.

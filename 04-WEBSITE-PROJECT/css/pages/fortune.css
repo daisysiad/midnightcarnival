@@ -1,0 +1,786 @@
+/* ==========================================================================
+   MIDNIGHT CARNIVAL — Fortune Square Styles
+   Covers: Fortune Square Hub, Tarot Parlour (78 Text Cards + Reeveina),
+           Oracle Corner (28/29 Card Flip), and 14 Distinct Fortune Machines
+   ========================================================================== */
+
+.fortune-page {
+  padding-block: var(--space-4) var(--space-7);
+}
+
+/* Interactive Fortune Square Scene Map (same coordinate model as Grand Carnival Map) */
+.fortune-map-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2638 / 1450;
+  border: 2px solid var(--border-gold-strong);
+  border-radius: var(--scene-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  background: #10162F;
+}
+
+.fortune-hotspot {
+  border-radius: 6px;
+}
+
+.fortune-hotspot:hover,
+.fortune-hotspot:focus-visible {
+  background: rgba(241, 220, 168, 0.14);
+  box-shadow: 0 0 14px rgba(241, 220, 168, 0.45), inset 0 0 0 1.5px rgba(241, 220, 168, 0.8);
+}
+
+/* --- Fortune Square Hub: 3 Architectural Pavilions --- */
+.fortune-trio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: var(--space-5);
+}
+
+.fortune-pavilion {
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid rgba(217, 166, 78, 0.55);
+  border-radius: 5px;
+  overflow: hidden;
+  background: #181F3E;
+  box-shadow: var(--shadow-card);
+}
+
+.fortune-pavilion .mc-scene-frame {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.fortune-pavilion__body {
+  padding: var(--space-4) var(--space-5) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.fortune-pavilion__foot {
+  margin-top: auto;
+  padding-top: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+/* --- THE TAROT PARLOUR --- */
+.tarot-parlour-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+  gap: var(--space-5);
+  align-items: center;
+}
+
+.tarot-reader-dialogue {
+  padding: var(--space-5);
+  border-left: 3px solid var(--color-champagne);
+  background: rgba(68, 18, 36, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.tarot-reader-portrait-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.tarot-reader-pose {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.tarot-reader-quote {
+  font-family: var(--font-body);
+  font-style: normal;
+  font-weight: 400;
+  font-size: var(--text-base);
+  color: rgba(245, 234, 215, 0.88);
+  line-height: 1.72;
+}
+
+.tarot-spread-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: var(--space-3);
+}
+
+.tarot-spread-btn {
+  text-align: left;
+  padding: var(--space-4);
+  border: 1.5px solid rgba(217, 166, 78, 0.4);
+  border-radius: 5px;
+  background: rgba(22, 28, 58, 0.85);
+  color: var(--color-ivory);
+  transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
+}
+
+.tarot-spread-btn:hover {
+  border-color: var(--color-butter);
+  transform: translateY(-2px);
+}
+
+.tarot-spread-btn.is-selected {
+  border-color: var(--color-champagne);
+  background: rgba(100, 31, 56, 0.85);
+  box-shadow: inset 0 0 0 3px rgba(241, 220, 168, 0.14);
+}
+
+.tarot-spread-btn__count {
+  font-size: 0.7rem;
+  color: var(--color-champagne-bright);
+  letter-spacing: 0.14em;
+}
+
+.tarot-spread-btn__title {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  color: var(--color-butter);
+  margin-top: 0.2rem;
+}
+
+.tarot-spread-btn__sub {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-xs);
+  color: var(--color-ivory);
+  margin-top: 0.15rem;
+}
+
+.tarot-spread-btn__desc {
+  font-size: var(--text-xs);
+  color: var(--color-ink-light-muted);
+  margin-top: 0.45rem;
+  line-height: 1.5;
+}
+
+.tarot-question-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  border: 1px solid rgba(217, 166, 78, 0.4);
+  background: rgba(16, 21, 44, 0.72);
+}
+
+.tarot-table-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.tarot-cards-table {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--space-5);
+  justify-items: center;
+}
+
+.tarot-cards-table--n1 {
+  max-width: 340px;
+  margin-inline: auto;
+}
+
+.tarot-slot {
+  width: 100%;
+  max-width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.tarot-slot__pos {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  color: var(--color-champagne-bright);
+  text-align: center;
+}
+
+.tarot-card-shell {
+  width: 224px;
+  height: 384px;
+}
+
+.tarot-flip-btn {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+}
+
+.tarot-face-back,
+.tarot-face-front {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  border: 2px solid var(--color-champagne);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.tarot-face-back {
+  position: relative;
+  background: #1B2446;
+}
+
+.tarot-rws-back {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tarot-face-back__overlay {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 14px;
+  padding: 0.35rem 0.55rem;
+  background: rgba(16, 21, 44, 0.86);
+  border: 1px solid rgba(217, 166, 78, 0.65);
+  font-family: var(--font-serif);
+  font-size: 0.76rem;
+  color: var(--color-butter);
+  letter-spacing: 0.04em;
+}
+
+/* Illustrated Rider-Waite-Smith Front Card */
+.tarot-face-front {
+  padding: 5px;
+  background: #F6EED9;
+}
+
+.tarot-face-front.is-reversed {
+  border-color: var(--color-coral);
+}
+
+.tarot-rws-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+.tarot-rws-img.is-inverted {
+  transform: rotate(180deg);
+}
+
+.tarot-slot__meaning {
+  width: 100%;
+  padding: 0.85rem 0.95rem;
+  border-top: 1px solid rgba(217, 166, 78, 0.45);
+  background: rgba(18, 23, 46, 0.78);
+  font-size: var(--text-xs);
+  color: var(--color-ivory);
+  line-height: 1.6;
+}
+
+.tarot-slot__card-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.tarot-slot__card-name {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  color: var(--color-butter);
+}
+
+.tarot-slot__orient {
+  font-size: 0.68rem;
+  font-family: var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-champagne-bright);
+  flex-shrink: 0;
+}
+
+.tarot-slot__orient.is-reversed {
+  color: var(--color-coral);
+}
+
+.tarot-slot__keywords {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--color-turquoise);
+  margin-bottom: 0.4rem;
+}
+
+.tarot-slot__hint {
+  font-size: var(--text-xs);
+  color: var(--color-ink-light-muted);
+  text-align: center;
+}
+
+.tarot-summary-ledger {
+  padding: var(--space-5);
+  border-top: 2px solid var(--color-champagne);
+  border-bottom: 2px solid var(--color-champagne);
+  background: rgba(68, 18, 36, 0.42);
+}
+
+.tarot-summary-ledger__text {
+  margin-top: 0.65rem;
+  max-width: 62ch;
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--text-base);
+  color: rgba(245, 234, 215, 0.86);
+  line-height: 1.72;
+}
+
+/* --- THE ORACLE CORNER --- */
+.oracle-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 400px);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.oracle-info-col {
+  gap: var(--space-4);
+}
+
+.oracle-cat-rail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.55rem;
+  padding-top: var(--space-2);
+}
+
+.oracle-cat-tab {
+  padding: 0.48rem 0.9rem;
+  background: transparent;
+  border: 1px solid rgba(217, 166, 78, 0.28);
+  border-radius: 4px;
+  color: var(--color-ink-light-muted);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 150ms ease, border-color 150ms ease, background 150ms ease;
+}
+
+.oracle-cat-tab:hover {
+  color: var(--color-ivory);
+  border-color: rgba(241, 220, 168, 0.6);
+  background: rgba(217, 166, 78, 0.08);
+}
+
+.oracle-cat-tab.is-active {
+  color: var(--color-butter);
+  border-color: var(--color-champagne);
+  background: rgba(100, 31, 56, 0.72);
+}
+
+.oracle-card-stage {
+  width: 100%;
+  max-width: 400px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.oracle-card-wrap {
+  width: min(100%, 356px);
+  aspect-ratio: 1259 / 2013;
+  position: relative;
+}
+
+.oracle-actions {
+  width: 100%;
+  max-width: 356px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.oracle-actions .mc-btn {
+  flex: 1 1 150px;
+  padding-inline: 1rem;
+}
+
+.oracle-flip-btn {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.oracle-face {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.oracle-face--front {
+  container-type: inline-size;
+}
+
+.oracle-face__art {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Band 1: Top cream banner plaque (y = 6.91%..11.72%, x = 24.86%..75.93%) */
+.oracle-face__cat {
+  position: absolute;
+  top: 7.0%;
+  left: 25.5%;
+  width: 49.0%;
+  height: 4.65%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 2.95cqw;
+  letter-spacing: 0.08em;
+  line-height: 1.08;
+  text-transform: uppercase;
+  color: #4A1427;
+  padding-inline: 1.5cqw;
+}
+
+/* Band 2: Upper starburst oval medallion (y = 19.62%..48.24%, cy = 33.93%) */
+.oracle-face__orn-box {
+  position: absolute;
+  top: 22.8%;
+  left: 31.5%;
+  width: 37.0%;
+  height: 22.2%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.oracle-face__orn {
+  max-width: 90%;
+  max-height: 90%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Band 3: Main parchment panel strictly inside painted gold dotted border (y = 56.0%..79.6%, x = 17.0%..83.0%) */
+.oracle-face__msgbox {
+  position: absolute;
+  top: 56.0%;
+  left: 17.0%;
+  width: 66.0%;
+  height: 23.6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1.6cqw;
+  padding: 1.2cqw 1.6cqw;
+  overflow: hidden;
+}
+
+.oracle-face__title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 4.85cqw;
+  color: #641F38;
+  line-height: 1.18;
+  text-wrap: balance;
+}
+
+.oracle-face__text {
+  font-family: var(--font-serif);
+  font-size: 3.9cqw;
+  font-weight: 500;
+  color: #251B24;
+  line-height: 1.46;
+  text-wrap: balance;
+}
+
+/* Dynamic scaling tiers for variable-length Oracle messages */
+.oracle-face__msgbox--airy .oracle-face__text {
+  font-size: 4.3cqw;
+  line-height: 1.48;
+}
+
+.oracle-face__msgbox--compact {
+  gap: 1.2cqw;
+}
+.oracle-face__msgbox--compact .oracle-face__text {
+  font-size: 3.4cqw;
+  line-height: 1.4;
+}
+
+/* Band 4: Lower ornate bracket plaque (y = 84.25%..90.76%, x = 24.23%..75.62%) */
+.oracle-face__visitor {
+  position: absolute;
+  top: 84.6%;
+  left: 27.0%;
+  width: 46.0%;
+  height: 5.8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 700;
+  font-size: 3.25cqw;
+  line-height: 1.1;
+  color: #4A1427;
+  padding-inline: 1.5cqw;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.oracle-face__visitor.is-long {
+  font-size: 2.6cqw;
+}
+
+/* Band 5: Bottom small blue-flanked crest plaque (y = 93.24%..98.16%, x = 35.90%..63.94%) */
+.oracle-face__edition {
+  position: absolute;
+  top: 93.6%;
+  left: 37.5%;
+  width: 25.0%;
+  height: 4.1%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.75cqw;
+  letter-spacing: 0.1em;
+  color: #641F38;
+  white-space: nowrap;
+}
+
+.oracle-reflection {
+  width: 100%;
+  max-width: 356px;
+  padding: var(--space-4);
+  border-left: 3px solid var(--color-champagne);
+  background: rgba(20, 26, 54, 0.8);
+}
+
+.oracle-reflection__body {
+  margin: 0.4rem 0 0;
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--text-sm);
+  color: rgba(245, 234, 215, 0.88);
+  line-height: 1.65;
+}
+
+/* --- THE FORTUNE MACHINES (14 Distinct Widgets) --- */
+.machine-theater {
+  border: 2px solid var(--machine-accent, var(--color-champagne));
+  border-radius: 6px;
+  overflow: hidden;
+  background: #171D3C;
+  box-shadow: var(--shadow-card);
+}
+
+.machine-theater__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  background: linear-gradient(180deg, #561A31 0%, #3A1020 100%);
+  border-bottom: 2px solid var(--color-champagne);
+}
+
+.machine-theater__icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.machine-theater__stage {
+  padding: var(--space-6) var(--space-4);
+  min-height: 250px;
+  display: grid;
+  place-items: center;
+}
+
+.machine-theater__result {
+  padding: 0 var(--space-4) var(--space-5);
+}
+
+.machine-ticket-out {
+  max-width: 600px;
+  margin-inline: auto;
+  text-align: center;
+  padding: var(--space-5);
+  border: 1.5px solid var(--color-champagne);
+  background: rgba(15, 20, 42, 0.88);
+}
+
+.machine-theater__foot {
+  padding: var(--space-3) var(--space-5);
+  border-top: 1px solid rgba(217, 166, 78, 0.35);
+  background: #121730;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.fm-widget {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  text-align: center;
+  width: 100%;
+}
+
+.fm-energy-meter {
+  width: min(100%, 360px);
+  height: 18px;
+  border: 1.5px solid var(--color-champagne);
+  background: #0F142B;
+  overflow: hidden;
+}
+
+.fm-energy-fill {
+  width: 12%;
+  height: 100%;
+  background: linear-gradient(90deg, #E77C83, #D9A64E, #F1DCA8);
+  transition: width 680ms var(--ease-storybook);
+}
+
+.fm-lever-btn,
+.fm-wax-btn,
+.fm-crystal-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.fm-tape-slot {
+  width: min(100%, 420px);
+  padding: 0.85rem 1rem;
+  border: 1.5px solid var(--color-champagne);
+  background: #FAF2E3;
+  color: var(--color-ink-dark);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+}
+
+.fm-reels-row {
+  display: grid;
+  grid-template-columns: minmax(52px, 70px) minmax(130px, 210px) minmax(52px, 70px);
+  gap: 0.65rem;
+  max-width: 100%;
+}
+
+.fm-reel {
+  height: 76px;
+  display: grid;
+  place-items: center;
+  padding-inline: 0.35rem;
+  border: 2px solid var(--color-champagne);
+  background: #FAF2E3;
+  color: var(--color-burgundy-deep);
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 3.6vw, 1.35rem);
+}
+
+.fm-dial-disc {
+  transition: transform 800ms var(--ease-storybook);
+}
+
+.fm-gacha-box {
+  position: relative;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.fm-capsule {
+  margin-top: 0.5rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 35% 35%, #FFD6DA, #E77C83 70%, #641F38);
+  color: #FFF;
+  font-size: 1.2rem;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 250ms ease, transform 360ms var(--ease-storybook);
+}
+
+.fm-capsule.is-dropped {
+  opacity: 1;
+  transform: translateY(4px);
+}
+
+.fm-curtain-box {
+  position: relative;
+  width: min(100%, 360px);
+  height: 130px;
+  border: 2px solid var(--color-champagne);
+  background: #141A36;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.fm-curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 52%;
+  background: repeating-linear-gradient(90deg, #641F38 0 18px, #4A1428 18px 28px);
+  transition: transform 600ms var(--ease-storybook);
+}
+
+.fm-curtain--left { left: 0; border-right: 2px solid var(--color-champagne); }
+.fm-curtain--right { right: 0; border-left: 2px solid var(--color-champagne); }
+
+.fm-curtain-box.is-open .fm-curtain--left { transform: translateX(-86%); }
+.fm-curtain-box.is-open .fm-curtain--right { transform: translateX(86%); }
+
+@media (max-width: 860px) {
+  .tarot-parlour-header,
+  .oracle-layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,185 @@
+/* ==========================================================================
+   MIDNIGHT CARNIVAL — Responsive Refinements (Mobile-First Safeguards)
+   Viewports: 360px, 390px, 768px, 1024px, 1366px, 1920px
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  .mc-header {
+    min-height: auto;
+  }
+
+  .mc-header__inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.2rem;
+    padding-block: 0.45rem 0.35rem;
+  }
+
+  .mc-header-top {
+    width: 100%;
+  }
+
+  .mc-audio-control.mc-audio-control--mobile {
+    display: inline-flex;
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .mc-audio-control.mc-audio-control--desktop {
+    display: none;
+  }
+
+  .mc-header-tools {
+    width: 100%;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 0.55rem;
+    padding-top: 0.28rem;
+    border-top: 1px solid rgba(217, 166, 78, 0.22);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .mc-header-tools::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mc-header-tools:empty {
+    display: none;
+  }
+
+  .mc-header .mc-nav-link {
+    min-height: 32px;
+    font-size: 0.84rem;
+  }
+
+  .mc-nav-link--visitor {
+    max-width: 118px;
+  }
+
+  .mc-section {
+    padding-block: var(--space-5);
+  }
+
+  .mc-panel {
+    padding: var(--space-4);
+  }
+
+  .mc-signboard {
+    padding: var(--space-3) var(--space-4);
+    width: 100%;
+  }
+
+  .mc-ticket {
+    grid-template-columns: 1fr;
+  }
+
+  .mc-ticket__main {
+    border-right: 0;
+    border-bottom: 2px dashed rgba(100, 31, 56, 0.35);
+    padding: var(--space-4);
+  }
+
+  .mc-ticket__stub {
+    padding: var(--space-3) var(--space-4);
+    min-width: 0;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .mc-ticket__notch-top,
+  .mc-ticket__notch-bottom {
+    display: none;
+  }
+
+  .mc-modal {
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .wf-category-row {
+    flex-wrap: wrap;
+  }
+
+  .hs-reveal-sheet {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .mc-btn:not(.mc-modal__close) {
+    font-size: 0.74rem;
+    letter-spacing: 0.04em;
+    padding: 0.56rem 0.9rem;
+    white-space: nowrap;
+  }
+
+  .ks-preset-btn,
+  .alley-filter-tab,
+  .oracle-cat-tab,
+  .wf-cat-btn {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 420px) {
+  .mc-container,
+  .mc-container--narrow,
+  .mc-header__inner {
+    width: calc(100% - 1.25rem);
+  }
+
+  .mc-btn:not(.mc-modal__close) {
+    width: 100%;
+    padding-inline: 0.75rem;
+  }
+
+  .mc-cluster .mc-btn:not(.mc-modal__close) {
+    width: auto;
+    flex: 1 1 auto;
+  }
+}
+
+/* Global Keyboard Focus & Skip Link Accessibility Polish */
+.mc-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.5rem;
+  z-index: 9999;
+  padding: 0.6rem 1.1rem;
+  background: var(--color-butter);
+  color: #161C38;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  border: 2px solid #4A1427;
+}
+
+.mc-skip-link:focus {
+  left: 0.75rem;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-butter);
+  outline-offset: 2px;
+}
+
+/* Mobile 360px safeguard for compact header & touch targets */
+@media (max-width: 390px) {
+  .mc-header-brand {
+    font-size: 0.92rem;
+  }
+
+  .mc-header-tools {
+    gap: 0.45rem;
+  }
+
+  .mc-nav-link {
+    font-size: 0.78rem;
+  }
+}

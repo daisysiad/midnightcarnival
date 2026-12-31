@@ -1,0 +1,284 @@
+# ILLUSTRATED CARNIVAL PARK MAP — MIDNIGHT CARNIVAL
+
+Create a comprehensive, beautifully illustrated 2D amusement park map for **MIDNIGHT CARNIVAL**, a magical vintage carnival celebrating New Year's Eve 2026–2027.
+
+This map will become the main navigation environment of an interactive website.
+
+Visitors will explore the carnival by selecting individual buildings, districts, attractions, and special locations.
+
+The map must therefore function as both:
+
+1. A beautiful illustrated storybook park map.
+2. A clear, logically organized spatial reference for website navigation and future building illustrations.
+
+Use the established MIDNIGHT CARNIVAL MASTER VISUAL IDENTITY, COLOR AND MATERIAL SYSTEM, and CARNIVAL DECORATIVE ASSET SHEET as mandatory references.
+
+## 1. OVERALL ART DIRECTION
+
+Create a whimsical vintage storybook carnival map with:
+
+- Hand-painted 2D illustration.
+- Classic travelling carnival architecture.
+- Celestial midnight atmosphere.
+- Colorful vintage tents and buildings.
+- Decorative pathways and landscaped areas.
+- Antique-inspired map ornamentation.
+- Rich but controlled visual details.
+
+The map must feel like an illustrated destination that visitors genuinely want to explore.
+
+It must be colorful, magical, inviting, and easy to understand.
+
+Avoid making it look like a technical architectural blueprint, a modern theme park brochure, or a realistic satellite map.
+
+## 2. MAP ORIENTATION AND LAYOUT
+
+Create a large landscape-oriented map in a wide 3:2 composition.
+
+Use a slightly elevated isometric or bird's-eye storybook perspective.
+
+The entire carnival grounds must be visible within the frame.
+
+Arrange the park as a coherent destination with clearly separated districts connected by attractive winding pathways.
+
+Provide enough spacing between buildings so they remain individually recognizable and can later become clickable navigation areas on a website.
+
+Do not allow major buildings to overlap.
+
+The map should have one visually clear main entrance and an intuitive pathway system.
+
+## 3. REQUIRED DISTRICTS
+
+Include all of the following districts and preserve their names exactly.
+
+### A. GRAND ENTRANCE
+
+This is the main arrival point.
+
+Include:
+
+- A prominent ornate entrance gate.
+- Admission ticket booth.
+- Decorative arrival plaza.
+- Main pathway leading into the park.
+
+Position it near the lower central edge of the map so visitors can visually understand where their journey begins.
+
+### B. MAIN MIDWAY — GAME ALLEY
+
+A lively arcade and carnival game district.
+
+Include:
+
+- Several colorful game booths.
+- Vintage striped tents.
+- Small arcade buildings.
+- Carnival lighting.
+- Decorative game stands.
+- A playful amusement atmosphere.
+
+This district must have a recognizable identity distinct from the other areas.
+
+### C. FORTUNE SQUARE — FORTUNE BOOTH
+
+A mysterious but welcoming fortune-telling district.
+
+Include three clearly distinguishable structures or connected booth areas:
+
+1. The Tarot Parlour.
+2. The Oracle Corner.
+3. The Fortune Machines.
+
+Use burgundy, antique gold, midnight blue, and warm lighting.
+
+The area should feel magical, intimate, and elegant without becoming dark or frightening.
+
+### D. WONDER ARCADE — PRIZE CORNER
+
+A colorful prize and collectible district.
+
+Include:
+
+- A charming prize shop.
+- Display windows.
+- Decorative shelves visible from the outside.
+- Colorful prize decorations.
+- A small collection counter or exchange booth.
+
+The area should feel cheerful, rewarding, and visually inviting.
+
+### E. CELESTIAL HILL — THE 365TH STAR
+
+A celestial astronomy district.
+
+Include:
+
+- A distinctive observatory building.
+- A telescope platform.
+- Celestial decorations.
+- Decorative star charts.
+- A beautiful elevated hill or landscaped area.
+
+Make this district visually different from the arcade and fortune-telling areas.
+
+It should feel peaceful, wondrous, and connected to the night sky.
+
+### F. WISHING FOUNTAIN
+
+A separate special attraction.
+
+Include:
+
+- A beautiful ornamental fountain.
+- A small surrounding plaza.
+- Decorative stars and water details.
+- A welcoming place to make a wish.
+
+It must be visible and accessible from a main pathway.
+
+### G. GRAND COUNTDOWN PLAZA
+
+A large celebration area for the New Year's Eve countdown.
+
+Include:
+
+- A prominent central clock or countdown structure.
+- Celebration stage.
+- Festive decorations.
+- Space for a fireworks viewing area.
+- A recognizable central gathering plaza.
+
+This should be one of the main visual landmarks of the park.
+
+### H. SECRET ATTRACTION AREAS
+
+Include several visually subtle locations that can support hidden discoveries.
+
+Examples:
+
+- A small secluded room or side building.
+- An unusual little carousel.
+- A mysterious observatory corner.
+- A decorative forgotten ticket booth.
+
+These should be discoverable without visually dominating the main map.
+
+## 4. SPATIAL ORGANIZATION
+
+Organize the carnival so the districts feel naturally connected.
+
+Suggested arrangement:
+
+- Grand Entrance near the bottom center.
+- Main Midway on one side of the central pathway.
+- Fortune Square on the opposite side.
+- Wonder Arcade within easy walking distance of the entrance.
+- Celestial Hill toward the upper section of the map.
+- Wishing Fountain near a central landscaped area.
+- Grand Countdown Plaza in a prominent central or upper-central location.
+- Secret attractions distributed in less obvious corners.
+
+These are layout guidelines, not rigid coordinates.
+
+Ensure each district has a unique silhouette, visual identity, and clear boundaries.
+
+Create pathways between all major attractions.
+
+## 5. LANDSCAPE AND DECORATIVE DETAILS
+
+Add:
+
+- Storybook trees.
+- Decorative flower beds.
+- Small bushes.
+- Vintage lamp posts.
+- Carnival bunting.
+- Festoon lighting.
+- Small bridges where appropriate.
+- Ornamental fences.
+- Decorative signs.
+- Celestial ornaments.
+- Small resting areas.
+- Beautiful pathway details.
+
+Use these elements to make the map feel complete without obscuring buildings.
+
+## 6. COLOR SYSTEM
+
+Follow the established palette:
+
+- Burgundy #641F38
+- Champagne Gold #D9A64E
+- Butter Cream #F1DCA8
+- Coral Pink #E77C83
+- Turquoise #55A9A4
+- Soft Violet #8975B8
+- Midnight Blue #202A50
+- Warm Ivory #F5EAD7
+
+Use different dominant colors to distinguish the districts while keeping the whole map visually unified.
+
+## 7. LABELS AND TYPOGRAPHY
+
+Include clearly readable labels for the main districts:
+
+- GRAND ENTRANCE
+- MAIN MIDWAY
+- FORTUNE SQUARE
+- WONDER ARCADE
+- CELESTIAL HILL
+- WISHING FOUNTAIN
+- GRAND COUNTDOWN PLAZA
+
+Use tasteful vintage map lettering.
+
+Ensure every required label is spelled correctly.
+
+Avoid adding unnecessary small text or invented attraction names.
+
+If the image model cannot reliably render all text, prioritize clear architectural identification and leave enough space for labels to be added later in website development.
+
+## 8. NAVIGATION AND WEBSITE USABILITY
+
+This map will be used as an interactive website navigation screen.
+
+Therefore:
+
+- Major buildings must have clear silhouettes.
+- Districts must not overlap.
+- Each main attraction must be visually distinguishable.
+- Keep enough open space around buildings.
+- Avoid tiny, unreadable architecture.
+- Avoid excessive decorative details that obscure locations.
+- Maintain clear pathways connecting the destinations.
+
+Do not draw buttons, UI overlays, cursor icons, browser interfaces, or clickable hotspots into the illustration.
+
+The interactive areas will be implemented separately in HTML, CSS, and JavaScript.
+
+## 9. FINAL OUTPUT
+
+Produce one complete, high-resolution landscape 2D carnival map.
+
+The result must look like a carefully illustrated vintage storybook amusement park map, not a collection of disconnected buildings.
+
+Every required district must be present and recognizable.
+
+This image will become the PRIMARY GEOGRAPHICAL AND COMPOSITIONAL REFERENCE for all future MIDNIGHT CARNIVAL building illustrations.
+
+Maintain the same overall park layout and district identities in all subsequent architectural artwork.
+
+## STRICT RESTRICTIONS
+
+- No people.
+- No characters.
+- No mascots.
+- No 3D rendering.
+- No photorealism.
+- No modern city buildings.
+- No futuristic architecture.
+- No random text.
+- No watermarks.
+- No unrelated attractions.
+
+The final map must be cohesive, navigable, detailed, magical, and consistent with the established MIDNIGHT CARNIVAL visual identity.

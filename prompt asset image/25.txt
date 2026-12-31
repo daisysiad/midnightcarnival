@@ -1,0 +1,362 @@
+# PUZZLE & MEMORY — REUSABLE GAME ASSET COLLECTION
+# MIDNIGHT CARNIVAL
+# BATCH 05 — PROMPT 25
+
+Create a comprehensive REUSABLE GAME ASSET SHEET for the PUZZLE & MEMORY category of MIDNIGHT CARNIVAL.
+
+This collection will provide reusable illustrated objects for several visual recognition, matching, memory, sorting, and puzzle games, including:
+
+- Memory Match.
+- The Missing Piece.
+- Odd One Out.
+- Star Sequence.
+- Hidden Objects.
+- Guess the Mystery Box.
+- Visual Matching Challenges.
+- Other observation and puzzle-based carnival games.
+
+IMPORTANT: This is a reusable asset collection, NOT a complete puzzle board or finished game interface.
+
+The goal is to create a broad library of individual illustrated objects and puzzle components that can be recombined into many different games.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- `07_main_midway_building.png`
+- `08_game_alley_interior.png`
+
+Follow the established MIDNIGHT CARNIVAL art direction.
+
+## 02. ART DIRECTION
+
+The objects should resemble collectible illustrated curiosities from a vintage storybook carnival.
+
+Use:
+
+- Hand-painted 2D storybook illustration.
+- Refined clean outlines.
+- Soft painterly shading.
+- Warm vintage material details.
+- Whimsical but recognizable silhouettes.
+- Rich controlled colors.
+- Consistent lighting and proportions.
+
+Use the official palette:
+
+- Burgundy.
+- Champagne Gold.
+- Butter Yellow.
+- Coral Pink.
+- Turquoise.
+- Soft Violet.
+- Midnight Blue.
+- Warm Ivory.
+
+Avoid generic flat mobile-game icons.
+
+## 03. MEMORY SYMBOL COLLECTION
+
+Create a large collection of original, distinct memory symbols.
+
+Include individual illustrations of:
+
+- Crescent moon.
+- Golden star.
+- Shooting star.
+- Small lantern.
+- Vintage key.
+- Decorative bell.
+- Tiny crown.
+- Ribbon bow.
+- Glass bottle.
+- Flower.
+- Mushroom.
+- Teacup.
+- Pocket watch.
+- Small telescope.
+- Carousel horse ornament.
+- Miniature carousel.
+- Ferris wheel symbol.
+- Carnival ticket.
+- Ornamental mask.
+- Butterfly.
+- Cloud.
+- Comet.
+- Crystal-like decorative object.
+- Small gift box.
+- Vintage book.
+- Small umbrella.
+- Music box.
+- Decorative mirror.
+- Little castle.
+- Small heart ornament.
+
+These must be original MIDNIGHT CARNIVAL-themed objects.
+
+Each object must be a separate illustration.
+
+## 04. MATCHING PAIR VARIATIONS
+
+Create matching sets for memory games.
+
+Include multiple object pairs with:
+
+- Identical silhouettes.
+- Different color variants.
+- Mirrored orientations.
+- Different decorative patterns.
+- Similar but distinguishable designs.
+
+Create enough variety to support several different memory card arrangements.
+
+Ensure matching pairs are genuinely recognizable as the same object.
+
+Do not make every pair visually identical in color if the game needs visual recognition.
+
+## 05. PUZZLE TILE COLLECTION
+
+Create reusable puzzle components.
+
+Include:
+
+- Square puzzle tiles.
+- Rounded square tiles.
+- Rectangular tiles.
+- Circular puzzle pieces.
+- Star-shaped puzzle pieces.
+- Interlocking jigsaw pieces.
+- Corner puzzle pieces.
+- Edge puzzle pieces.
+- Center puzzle pieces.
+- Decorative blank tiles.
+- Patterned tiles.
+
+Create variations with different official palette colors.
+
+Each tile must be a separate standalone object.
+
+Keep the edges clear and consistent.
+
+## 06. MISSING PIECE COLLECTION
+
+Create several complete decorative objects with corresponding missing-piece variants.
+
+Include examples such as:
+
+- A crescent moon with a missing section.
+- A star with one missing point.
+- A flower with one missing petal.
+- A carousel ornament with a missing section.
+- A decorative key with a missing detail.
+- A patterned tile with one missing piece.
+- A small decorative clock with a missing component.
+
+Show each complete object and its corresponding incomplete version separately.
+
+The missing areas must be visually obvious and cleanly defined.
+
+Do not merge the complete and incomplete variants.
+
+## 07. ODD ONE OUT COLLECTION
+
+Create groups of related objects with one deliberately different variant.
+
+Include visual families such as:
+
+- Similar stars with one different star.
+- Similar flowers with one different flower.
+- Similar keys with one different key.
+- Similar moons with one different moon.
+- Similar decorative bottles with one different bottle.
+- Similar tickets with one different ticket.
+- Similar patterned tiles with one different tile.
+
+Provide the individual objects separately.
+
+Do not arrange the objects into a complete puzzle question.
+
+The actual puzzle groups will be assembled programmatically.
+
+## 08. SEQUENCE AND PATTERN COLLECTION
+
+Create reusable visual sequence symbols.
+
+Include:
+
+- Numbered decorative tiles from 1 to 9.
+- Color sequence circles.
+- Star sequence markers.
+- Moon phase symbols.
+- Alternating shape patterns.
+- Small ornamental arrows.
+- Repeating pattern tiles.
+- Directional markers.
+- Simple geometric shapes.
+- Decorative sequence indicators.
+
+Ensure that symbols remain visually distinct at small sizes.
+
+## 09. HIDDEN OBJECT COLLECTION
+
+Create small decorative objects suitable for hiding inside larger illustrated game scenes.
+
+Include:
+
+- Tiny star ornament.
+- Small golden key.
+- Miniature bell.
+- Tiny crescent moon.
+- Small ribbon.
+- Little flower.
+- Tiny ticket.
+- Small lantern.
+- Miniature crown.
+- Small decorative bottle.
+- Tiny butterfly.
+- Small pocket watch.
+- Miniature gift.
+- Little shooting star.
+
+Create both normal-size and small-scale variants where useful.
+
+All objects must remain recognizable when scaled down.
+
+## 10. MYSTERY AND DISCOVERY OBJECTS
+
+Include:
+
+- Closed miniature boxes.
+- Small decorative envelopes.
+- Folded paper clues.
+- Tiny locked chests.
+- Decorative seals.
+- Small keys.
+- Mystery symbols.
+- Ornamental magnifying glass.
+- Small clue markers.
+- Vintage paper fragments.
+
+These should feel like charming carnival discoveries.
+
+Do not include readable clues or written messages.
+
+## 11. GEOMETRIC AND SHAPE COLLECTION
+
+Create reusable simple shapes for visual logic games.
+
+Include:
+
+- Circles.
+- Squares.
+- Triangles.
+- Diamonds.
+- Stars.
+- Crescents.
+- Hexagons.
+- Rounded rectangles.
+- Arches.
+- Decorative polygons.
+
+Provide several sizes and official palette color variations.
+
+Keep each shape separate.
+
+## 12. OBJECT STATE VARIATIONS
+
+Where applicable, include:
+
+- Normal object.
+- Highlighted object.
+- Selected object.
+- Hidden object.
+- Revealed object.
+- Missing-piece version.
+- Completed version.
+- Incorrect-match indicator.
+- Correct-match decorative indicator.
+
+Keep each variation as a separate static illustration.
+
+The actual feedback, transitions, and animation will be implemented through JavaScript.
+
+## 13. ASSET SHEET COMPOSITION
+
+Organize the collection into clearly separated groups:
+
+1. Memory symbols.
+2. Matching pairs.
+3. Puzzle tiles.
+4. Missing-piece objects.
+5. Odd-one-out object families.
+6. Sequence and pattern symbols.
+7. Hidden objects.
+8. Mystery clues.
+9. Geometric shapes.
+10. Object state variations.
+
+Use a simple warm ivory background.
+
+Every object must be fully visible, clearly separated, and easy to crop.
+
+Do not create a complete game board.
+
+## 14. DIGITAL ASSET PRODUCTION STANDARDS
+
+The assets must be suitable for extraction and reuse.
+
+Ensure:
+
+- Clear individual silhouettes.
+- Consistent outline thickness.
+- Readable details at small sizes.
+- Consistent visual scale.
+- No overlapping objects.
+- No unnecessary background shadows.
+- No objects touching.
+- Clear distinction between matching and non-matching objects.
+
+Avoid tiny details that disappear on mobile screens.
+
+## 15. OUTPUT REQUIREMENTS
+
+- One comprehensive asset sheet.
+- Landscape orientation.
+- High resolution.
+- Large variety of reusable individual objects.
+- Clearly separated asset groups.
+- Consistent hand-painted 2D storybook illustration.
+- Crop-friendly composition.
+
+## 16. STRICT RESTRICTIONS
+
+No people.
+
+No characters.
+
+No mascots.
+
+No complete game boards.
+
+No complete game scenes.
+
+No unrelated fantasy objects.
+
+No photorealism.
+
+No 3D rendering.
+
+No random text.
+
+No fake labels.
+
+No watermarks.
+
+No overlapping assets.
+
+FINAL OBJECTIVE:
+
+Create the official PUZZLE & MEMORY reusable game asset collection for MIDNIGHT CARNIVAL, containing a broad library of original symbols, matching objects, puzzle pieces, missing-piece variants, visual patterns, hidden objects, and discovery props that can support many distinct observation and puzzle-based arcade games.

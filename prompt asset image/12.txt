@@ -1,0 +1,222 @@
+# FORTUNE MACHINES — INTERIOR ENVIRONMENT ILLUSTRATION
+# MIDNIGHT CARNIVAL
+
+Create a richly detailed standalone interior illustration of the FORTUNE MACHINES area inside FORTUNE SQUARE.
+
+This environment contains multiple antique carnival fortune machines, each offering a different interactive fortune experience.
+
+The interior should feel like a whimsical collection of mechanical curiosities inside a vintage travelling carnival.
+
+## 01. MANDATORY REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed MIDNIGHT CARNIVAL map.
+- `09_fortune_square_building.png`, once generated.
+
+Maintain the established visual language of Fortune Square.
+
+## 02. ENVIRONMENT IDENTITY
+
+The Fortune Machines room should feel:
+
+- Curious.
+- Whimsical.
+- Mechanical.
+- Vintage.
+- Colorful.
+- Slightly mysterious.
+- Festive.
+- Welcoming.
+
+It should resemble a small antique amusement arcade dedicated to fortune machines.
+
+Do not make it resemble a modern casino.
+
+## 03. MACHINE ARRANGEMENT
+
+Create a collection of distinct vintage fortune machines arranged throughout the interior.
+
+Include several machine types:
+
+### VINTAGE FORTUNE CABINET
+
+A tall wooden cabinet with:
+
+- Arched glass front.
+- Decorative gold trim.
+- Small illuminated display.
+- Ornamental wooden panels.
+- A visible mechanical interior.
+
+### CELESTIAL FORTUNE MACHINE
+
+A decorative machine featuring:
+
+- Midnight-blue panels.
+- Champagne-gold stars.
+- Crescent-moon ornamentation.
+- Soft illuminated glass.
+- Vintage mechanical details.
+
+### MECHANICAL MESSAGE MACHINE
+
+A wooden machine with:
+
+- A small display window.
+- Decorative paper output slot.
+- Ornamental controls.
+- Antique brass details.
+- Warm internal lighting.
+
+### LUCKY SYMBOL MACHINE
+
+A smaller colorful cabinet with:
+
+- Decorative rotating symbol windows.
+- Painted panels.
+- Vintage buttons.
+- Gold trim.
+- A distinctive silhouette.
+
+All machines should be visually different.
+
+Do not create identical copies with only different colors.
+
+## 03A. MACHINE VARIETY AND VISUAL EXPANSION
+
+The four machine types listed above are minimum visual categories, not a limit on the number of machines.
+
+Create a visually rich collection of approximately 8–10 distinct fortune machines throughout the room.
+
+Additional machine concepts may include:
+
+- A rotating celestial prediction machine.
+- A vintage letter dispensing machine.
+- A lucky color selector.
+- A mysterious illuminated prediction cabinet.
+- A mechanical wish generator.
+- A whimsical fortune wheel cabinet.
+
+Each machine must have a recognizable silhouette, distinct mechanical structure, and individual decorative identity.
+
+The machines must not look like simple recolors of one another.
+
+Leave sufficient physical and visual separation between machines so each can become an independent interactive hotspot on the website.
+
+Do not add real gambling mechanics, betting interfaces, casino imagery, or money-based rewards.
+
+## 04. INTERIOR ARCHITECTURE
+
+Include:
+
+- Painted wooden walls.
+- Burgundy and ivory structural panels.
+- Soft violet decorative sections.
+- Champagne-gold edging.
+- Curved wooden ceiling supports.
+- Decorative wall niches.
+- Small vintage signs.
+- Ornamental machine display platforms.
+
+Keep the room spacious enough for multiple machines.
+
+## 05. MACHINE PRESENTATION
+
+Arrange the machines so that each one has its own visual space.
+
+Use a mixture of:
+
+- Wall-mounted display cabinets.
+- Freestanding machines.
+- Small counter machines.
+- Tall ornamental cabinets.
+
+Do not allow machines to overlap.
+
+Keep the central walkway open.
+
+## 06. LIGHTING
+
+Use:
+
+- Warm marquee bulbs.
+- Small golden lanterns.
+- Gentle machine illumination.
+- Subtle colored glass lights.
+- Warm interior ambient lighting.
+
+The glow should be controlled and must not obscure machine details.
+
+Avoid intense neon and modern casino lighting.
+
+## 07. DECORATIVE DETAILS
+
+Include:
+
+- Small crescent moons.
+- Golden stars.
+- Vintage mechanical ornaments.
+- Decorative brass details.
+- Painted wooden plaques.
+- Small ribbons.
+- Ornamental borders.
+- Decorative glass elements.
+
+Keep signage blank or limited to clearly readable short labels.
+
+Do not generate random machine text.
+
+## 08. CAMERA AND COMPOSITION
+
+Use a slightly elevated three-quarter interior perspective.
+
+Show the entire room, including:
+
+- Multiple distinct machines.
+- Main walkway.
+- Wall decorations.
+- Ceiling details.
+- Decorative lighting.
+- Machine display arrangements.
+
+The machines should be the dominant visual subject.
+
+## 09. DIGITAL IMPLEMENTATION REQUIREMENTS
+
+The machines will be interactive website elements.
+
+Preserve clear visual space around each machine so individual clickable areas can be placed over them.
+
+Do not paint:
+
+- HTML-style buttons.
+- Interface panels.
+- Game result text.
+- Random numbers.
+- Fake screens containing unreadable text.
+
+The machine artwork should provide the visual shell.
+
+Actual interactions, animations, and fortune results will be implemented separately in JavaScript.
+
+## 10. OUTPUT REQUIREMENTS
+
+- One complete interior illustration.
+- Landscape orientation.
+- High resolution.
+- Consistent hand-painted 2D rendering.
+- Clearly separated machine silhouettes.
+- No collage.
+- No multiple alternative designs.
+
+## 11. STRICT RESTRICTIONS
+
+No people, characters, mascots, modern casino machines, gambling imagery, photorealism, 3D rendering, futuristic machinery, excessive neon, or unrelated architectural styles.
+
+FINAL OBJECTIVE:
+
+Create the official FORTUNE MACHINES interior, featuring a collection of visually distinct antique fortune machines arranged in a cohesive, magical carnival environment.

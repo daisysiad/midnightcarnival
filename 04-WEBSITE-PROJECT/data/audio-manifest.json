@@ -1,0 +1,374 @@
+{
+  "version": "1.0.0",
+  "license_summary": "100% CC0 1.0 Universal (Public Domain)",
+  "bgm": {
+    "carnival-ambience": {
+      "file": "public/assets/audio/background-music/carnival-ambience.mp3",
+      "gain": 1.15,
+      "creator": "controllerhead",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/magic-town",
+      "loop": true
+    },
+    "countdown-celebration": {
+      "file": "public/assets/audio/background-music/countdown-celebration.mp3",
+      "gain": 1.1,
+      "creator": "Emma_MA",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/triumphant",
+      "loop": true
+    }
+  },
+  "sfx": {
+    "ui-click": {
+      "file": "public/assets/audio/sound-effects/buttons/button-click.ogg",
+      "gain": 0.9,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "ui-hover": {
+      "file": "public/assets/audio/sound-effects/buttons/button-soft-tick.ogg",
+      "gain": 0.55,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "ui-toggle": {
+      "file": "public/assets/audio/sound-effects/buttons/button-toggle.ogg",
+      "gain": 0.85,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "ui-open": {
+      "file": "public/assets/audio/sound-effects/interface/menu-open.ogg",
+      "gain": 0.82,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "ui-close": {
+      "file": "public/assets/audio/sound-effects/interface/menu-close.ogg",
+      "gain": 0.8,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "ui-modal-open": {
+      "file": "public/assets/audio/sound-effects/interface/modal-open.ogg",
+      "gain": 0.82,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "ui-modal-close": {
+      "file": "public/assets/audio/sound-effects/interface/modal-close.ogg",
+      "gain": 0.8,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "ui-transition": {
+      "file": "public/assets/audio/sound-effects/interface/page-transition.ogg",
+      "gain": 0.78,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "ui-notify": {
+      "file": "public/assets/audio/sound-effects/interface/notification.ogg",
+      "gain": 0.88,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "ui-success": {
+      "file": "public/assets/audio/sound-effects/interface/success.mp3",
+      "gain": 0.92,
+      "creator": "HaelDB",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/completion-sound"
+    },
+    "ui-error": {
+      "file": "public/assets/audio/sound-effects/interface/error.ogg",
+      "gain": 0.82,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "ui-entrance": {
+      "file": "public/assets/audio/sound-effects/interface/attraction-entrance.ogg",
+      "gain": 0.85,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/85-short-music-jingles"
+    },
+    "ticket-print": {
+      "file": "public/assets/audio/sound-effects/collectibles/ticket-print.ogg",
+      "gain": 0.95,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips"
+    },
+    "ticket-tear": {
+      "file": "public/assets/audio/sound-effects/collectibles/ticket-tear.ogg",
+      "gain": 0.95,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/50-rpg-sound-effects"
+    },
+    "collect-stamp": {
+      "file": "public/assets/audio/sound-effects/collectibles/passport-stamp.ogg",
+      "gain": 1.0,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/50-rpg-sound-effects"
+    },
+    "collect-prize": {
+      "file": "public/assets/audio/sound-effects/collectibles/prize-unlock.ogg",
+      "gain": 0.9,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/85-short-music-jingles"
+    },
+    "collect-token": {
+      "file": "public/assets/audio/sound-effects/collectibles/token-collect.ogg",
+      "gain": 0.9,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips"
+    },
+    "game-pop": {
+      "file": "public/assets/audio/sound-effects/arcade-games/balloon-pop.ogg",
+      "gain": 0.95,
+      "creator": "wubitog",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/3-pop-sounds"
+    },
+    "game-pop-alt": {
+      "file": "public/assets/audio/sound-effects/arcade-games/balloon-pop-alt.ogg",
+      "gain": 0.95,
+      "creator": "wubitog",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/3-pop-sounds"
+    },
+    "game-coin": {
+      "file": "public/assets/audio/sound-effects/arcade-games/star-coin.ogg",
+      "gain": 0.85,
+      "creator": "Aeva",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/gold-coin-6"
+    },
+    "game-toss": {
+      "file": "public/assets/audio/sound-effects/arcade-games/ring-toss.ogg",
+      "gain": 0.92,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "game-hit": {
+      "file": "public/assets/audio/sound-effects/arcade-games/whack-hit.ogg",
+      "gain": 0.95,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/50-rpg-sound-effects"
+    },
+    "game-crash": {
+      "file": "public/assets/audio/sound-effects/arcade-games/bottle-knockdown.ogg",
+      "gain": 0.92,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/50-rpg-sound-effects"
+    },
+    "game-bell": {
+      "file": "public/assets/audio/sound-effects/arcade-games/carnival-bell.wav",
+      "gain": 0.85,
+      "creator": "PWL",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/bell-dingschimes"
+    },
+    "game-card-flip": {
+      "file": "public/assets/audio/sound-effects/arcade-games/card-flip.ogg",
+      "gain": 0.95,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips"
+    },
+    "game-dice": {
+      "file": "public/assets/audio/sound-effects/arcade-games/dice-roll.ogg",
+      "gain": 0.95,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips"
+    },
+    "game-wheel-tick": {
+      "file": "public/assets/audio/sound-effects/arcade-games/wheel-tick.ogg",
+      "gain": 0.88,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips"
+    },
+    "game-door": {
+      "file": "public/assets/audio/sound-effects/arcade-games/door-open.ogg",
+      "gain": 0.92,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/50-rpg-sound-effects"
+    },
+    "game-clock-tick": {
+      "file": "public/assets/audio/sound-effects/arcade-games/clock-tick.wav",
+      "gain": 0.82,
+      "creator": "bart",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/ticking-clock"
+    },
+    "game-match": {
+      "file": "public/assets/audio/sound-effects/arcade-games/match-success.ogg",
+      "gain": 0.9,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "game-win": {
+      "file": "public/assets/audio/sound-effects/arcade-games/game-win.ogg",
+      "gain": 0.88,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/85-short-music-jingles"
+    },
+    "game-fail": {
+      "file": "public/assets/audio/sound-effects/arcade-games/game-fail.ogg",
+      "gain": 0.84,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "tarot-shuffle": {
+      "file": "public/assets/audio/sound-effects/tarot-oracle/card-shuffle.ogg",
+      "gain": 0.95,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips"
+    },
+    "tarot-draw": {
+      "file": "public/assets/audio/sound-effects/tarot-oracle/card-draw.ogg",
+      "gain": 0.92,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips"
+    },
+    "tarot-reveal": {
+      "file": "public/assets/audio/sound-effects/tarot-oracle/mystical-reveal.mp3",
+      "gain": 0.9,
+      "creator": "Spring Spring",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/magic-words-healing-sound-effect"
+    },
+    "oracle-reveal": {
+      "file": "public/assets/audio/sound-effects/tarot-oracle/oracle-chime.mp3",
+      "gain": 0.9,
+      "creator": "Spring Spring",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/magic-words-healing-sound-effect"
+    },
+    "machine-lever": {
+      "file": "public/assets/audio/sound-effects/fortune-machines/lever-pull.wav",
+      "gain": 0.92,
+      "creator": "BMacZero",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/clock-wind-sounds"
+    },
+    "machine-spin": {
+      "file": "public/assets/audio/sound-effects/fortune-machines/gears-spin.wav",
+      "gain": 0.88,
+      "creator": "BMacZero",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/clock-wind-sounds"
+    },
+    "machine-bell": {
+      "file": "public/assets/audio/sound-effects/fortune-machines/fortune-bell.wav",
+      "gain": 0.85,
+      "creator": "PWL",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/bell-dingschimes"
+    },
+    "celestial-star": {
+      "file": "public/assets/audio/sound-effects/celestial/star-discover.ogg",
+      "gain": 0.88,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "celestial-constellation": {
+      "file": "public/assets/audio/sound-effects/celestial/constellation-chord.ogg",
+      "gain": 0.85,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/85-short-music-jingles"
+    },
+    "celestial-shooting-star": {
+      "file": "public/assets/audio/sound-effects/celestial/shooting-star.ogg",
+      "gain": 0.82,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "fountain-wish": {
+      "file": "public/assets/audio/sound-effects/special-attractions/fountain-splash.ogg",
+      "gain": 0.85,
+      "creator": "rubberduck",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx"
+    },
+    "fountain-bubble": {
+      "file": "public/assets/audio/sound-effects/special-attractions/fountain-sparkle.ogg",
+      "gain": 0.85,
+      "creator": "rubberduck",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx"
+    },
+    "secret-unlock": {
+      "file": "public/assets/audio/sound-effects/special-attractions/secret-unlock.ogg",
+      "gain": 0.95,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/50-rpg-sound-effects"
+    },
+    "mystery-ticket": {
+      "file": "public/assets/audio/sound-effects/special-attractions/mystery-ticket-open.ogg",
+      "gain": 0.95,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips"
+    },
+    "countdown-tick": {
+      "file": "public/assets/audio/sound-effects/countdown/countdown-tick.ogg",
+      "gain": 0.92,
+      "creator": "Kenney (kenney.nl)",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/interface-sounds"
+    },
+    "countdown-firework-1": {
+      "file": "public/assets/audio/sound-effects/countdown/firework-burst-1.ogg",
+      "gain": 0.85,
+      "creator": "rubberduck",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/25-cc0-bang-firework-sfx"
+    },
+    "countdown-firework-2": {
+      "file": "public/assets/audio/sound-effects/countdown/firework-burst-2.ogg",
+      "gain": 0.85,
+      "creator": "rubberduck",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/25-cc0-bang-firework-sfx"
+    },
+    "countdown-celebrate": {
+      "file": "public/assets/audio/sound-effects/countdown/midnight-fireworks-cheer.mp3",
+      "gain": 0.82,
+      "creator": "Almitory",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/fireworks-with-applause-happy-people"
+    }
+  }
+}

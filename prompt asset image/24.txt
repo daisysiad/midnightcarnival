@@ -1,0 +1,377 @@
+# CARDS, DICE & CHANCE — REUSABLE GAME ASSET COLLECTION
+# MIDNIGHT CARNIVAL
+# BATCH 05 — PROMPT 24
+
+Create a comprehensive REUSABLE GAME ASSET SHEET for the CARDS, DICE & CHANCE category of MIDNIGHT CARNIVAL.
+
+This collection will provide reusable illustrated objects for multiple chance-based, selection-based, memory, and mystery carnival games, including:
+
+- Memory Match.
+- Guess the Mystery Box.
+- Lucky Number.
+- Wheel of Fortune.
+- Mystery Card Draw.
+- The Dice House.
+- Pick a Door.
+- Shell Game.
+- The Missing Piece.
+- Other selection and chance-based challenges.
+
+IMPORTANT: This is an asset collection, NOT a complete game scene or a collection of finished game interfaces.
+
+Every object must be individually illustrated and separated for later extraction.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- `07_main_midway_building.png`
+- `08_game_alley_interior.png`
+
+Follow the official MIDNIGHT CARNIVAL visual identity.
+
+## 02. ART DIRECTION
+
+Create charming vintage carnival objects with a magical sense of curiosity.
+
+The collection should combine:
+
+- Antique tabletop game accessories.
+- Vintage carnival game props.
+- Decorative playing-card aesthetics.
+- Painted wooden objects.
+- Small mechanical curiosities.
+- Celestial ornamental details.
+
+Use hand-painted 2D storybook illustration.
+
+Apply the official palette:
+
+- Burgundy.
+- Champagne Gold.
+- Butter Yellow.
+- Coral Pink.
+- Turquoise.
+- Soft Violet.
+- Midnight Blue.
+- Warm Ivory.
+
+Maintain consistent outlines, shading, material rendering, and object proportions.
+
+## 03. PLAYING CARD COLLECTION
+
+Create a reusable collection of individual generic game cards.
+
+Include:
+
+- Standard rectangular card.
+- Rounded-corner card.
+- Decorative vintage card.
+- Celestial-pattern card.
+- Burgundy card back.
+- Violet card back.
+- Midnight-blue card back.
+- Ivory card back.
+- Gold ornamental card back.
+- Blank card face.
+- Decorative symbol card face.
+- Number card face.
+- Matching pair card designs.
+- Special bonus card.
+- Mystery card.
+
+Create several distinct card-back patterns.
+
+Card faces should use simple original decorative symbols such as:
+
+- Stars.
+- Moons.
+- Keys.
+- Flowers.
+- Bells.
+- Crowns.
+- Ribbons.
+- Lanterns.
+- Clouds.
+- Comets.
+- Hearts.
+- Celestial ornaments.
+
+Do not reproduce any copyrighted playing-card artwork or existing tarot deck designs.
+
+The card faces must remain generic game assets, not tarot cards.
+
+## 04. DICE COLLECTION
+
+Create multiple individual dice designs.
+
+Include:
+
+- Traditional six-sided dice.
+- Decorative ivory dice.
+- Burgundy dice.
+- Turquoise dice.
+- Violet dice.
+- Gold-accented dice.
+- Small wooden dice.
+- Oversized carnival dice.
+- Special star-pattern dice.
+
+Show several different visible face combinations.
+
+Ensure the pips are clear, correctly arranged, and visually readable.
+
+Create a few useful viewing angles:
+
+- Front three-quarter view.
+- Slightly elevated view.
+- Individual face close-up.
+
+Each die must be a separate object.
+
+## 05. SHELL GAME COLLECTION
+
+Create a collection of vintage carnival game shells.
+
+Include:
+
+- Three-cup shell set.
+- Individual rounded cups.
+- Decorative painted cups.
+- Small wooden shells.
+- Burgundy shell.
+- Turquoise shell.
+- Violet shell.
+- Champagne-gold accent shell.
+- Small hidden ball.
+- Decorative wooden game surface.
+
+The cups must have clearly distinguishable shapes.
+
+Include separate illustrations of:
+
+- Cup upright.
+- Cup tilted.
+- Cup inverted.
+- Cup lifted.
+- Empty game surface.
+- Small ball.
+
+Do not merge the cups into one inseparable composition.
+
+## 06. MYSTERY BOX COLLECTION
+
+Create several distinct mystery boxes.
+
+Include:
+
+- Small wooden mystery box.
+- Decorative burgundy box.
+- Ivory gift-like box.
+- Celestial mystery chest.
+- Small mechanical box.
+- Rounded ornamental box.
+- Locked miniature box.
+- Star-pattern box.
+- Gold-edged surprise box.
+
+Provide separate visual states:
+
+- Closed.
+- Slightly open.
+- Fully open.
+- Empty.
+- Containing a glowing decorative star.
+
+Keep all box states individually separated.
+
+Do not generate writing or labels on the boxes.
+
+## 07. MINIATURE DOOR COLLECTION
+
+Create a collection of individual decorative miniature doors for Pick a Door and mystery selection games.
+
+Include:
+
+- Rounded wooden door.
+- Burgundy arched door.
+- Midnight-blue door.
+- Turquoise door.
+- Ivory door with gold trim.
+- Ornamental star door.
+- Small keyhole door.
+- Decorative double door.
+
+Create useful variations:
+
+- Closed door.
+- Slightly open door.
+- Open door.
+- Door with a visible warm glow behind it.
+
+Each door must be a separate standalone object.
+
+Do not generate an entire hallway or building.
+
+## 08. WHEEL OF FORTUNE COLLECTION
+
+Create reusable visual components for a vintage carnival fortune wheel.
+
+Include:
+
+- Complete decorative wheel.
+- Separate outer wheel rim.
+- Individual wheel segments.
+- Central decorative hub.
+- Pointer.
+- Small ornamental arrow.
+- Decorative support stand.
+- Small rotation handle.
+- Gold-edged segment dividers.
+- Decorative star and moon segment symbols.
+
+The wheel should feel like a vintage mechanical carnival attraction.
+
+Make the segments visually distinguishable.
+
+Do not generate random numbers or text.
+
+The actual wheel configuration and rotation will be implemented through website code.
+
+## 09. TOKENS AND NUMBER OBJECTS
+
+Create:
+
+- Small wooden tokens.
+- Champagne-gold tokens.
+- Star-shaped tokens.
+- Round lucky tokens.
+- Number tiles from 0 to 9.
+- Blank number tiles.
+- Small symbolic markers.
+- Bonus markers.
+- Mystery selection markers.
+
+Ensure the number tiles have clear, readable numerals.
+
+Use consistent typography and avoid decorative lettering that makes numbers difficult to recognize.
+
+## 10. ADDITIONAL CHANCE GAME PROPS
+
+Include:
+
+- Small decorative coin-like tokens without currency symbols.
+- Miniature game trays.
+- Wooden selection boards.
+- Small numbered markers.
+- Decorative card holders.
+- Tiny spinning indicators.
+- Ornamental selection arrows.
+- Small prize markers.
+- Simple game pedestals.
+
+Do not introduce real currency or gambling-related imagery.
+
+## 11. OBJECT STATE VARIATIONS
+
+Where applicable, include separate versions for:
+
+- Face down.
+- Face up.
+- Closed.
+- Open.
+- Hidden.
+- Revealed.
+- Selected.
+- Unselected.
+- Normal.
+- Highlighted.
+
+These must be separate static visual assets, not a combined animation.
+
+## 12. ASSET SHEET COMPOSITION
+
+Organize the objects into clearly separated groups:
+
+1. Playing cards.
+2. Dice.
+3. Shell game props.
+4. Mystery boxes.
+5. Miniature doors.
+6. Fortune wheel components.
+7. Tokens and number tiles.
+8. Additional chance-game props.
+
+Use a simple warm ivory background.
+
+Every object must be fully visible and separated.
+
+Maintain consistent scale within related asset groups.
+
+Avoid overlapping objects, decorative frames around each object, and unnecessary scenery.
+
+## 13. DIGITAL ASSET PRODUCTION STANDARDS
+
+The assets will be individually extracted and used in interactive website games.
+
+Therefore:
+
+- Keep object silhouettes clear.
+- Ensure card corners and edges are clean.
+- Make symbols readable.
+- Avoid excessive surface detail.
+- Keep objects visually distinct at small sizes.
+- Provide separate visual states.
+- Keep perspective consistent within related groups.
+- Leave enough empty space for cropping.
+
+Do not combine separate components into one inseparable illustration.
+
+## 14. OUTPUT REQUIREMENTS
+
+- One comprehensive asset sheet.
+- Landscape orientation.
+- High resolution.
+- Multiple individual reusable objects.
+- Clear group organization.
+- Consistent hand-painted 2D storybook style.
+- Extraction-friendly layout.
+
+## 15. STRICT RESTRICTIONS
+
+No people.
+
+No characters.
+
+No mascots.
+
+No tarot card faces.
+
+No existing copyrighted card artwork.
+
+No casino imagery.
+
+No betting interfaces.
+
+No currency symbols.
+
+No modern gambling machines.
+
+No complete game scenes.
+
+No photorealism.
+
+No 3D rendering.
+
+No random text.
+
+No fake labels.
+
+No watermarks.
+
+FINAL OBJECTIVE:
+
+Create the official CARDS, DICE & CHANCE reusable game asset collection for MIDNIGHT CARNIVAL, providing a broad range of cards, dice, shells, mystery boxes, miniature doors, fortune wheel components, tokens, and selection props for multiple distinct interactive games.

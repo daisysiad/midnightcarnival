@@ -1,0 +1,206 @@
+# 31 — ORIGINAL CONSTELLATION ILLUSTRATION SHEET
+**Filename:** `31_constellation_illustration_sheet.png`
+
+Create a carefully organized illustration asset sheet containing a collection of original fictional constellation illustrations for THE 365TH STAR attraction inside MIDNIGHT CARNIVAL.
+
+This is a reusable visual asset collection for a digital website.
+
+The constellations must share one coherent artistic identity while remaining visually distinct from one another.
+
+## 1. Project Context
+
+THE 365TH STAR contains 365 fictional star discoveries.
+
+Each star belongs to a constellation group stored as website data.
+
+The website will use constellation illustrations in:
+- Constellation Room.
+- Star Archive.
+- Star Finder.
+- Hidden Constellation.
+- Individual star discovery pages.
+- Cosmic Message.
+- Digital star certificates and keepsakes.
+
+The illustrations will serve as visual representations of constellation groups.
+
+They are not intended to depict scientifically accurate astronomical constellations.
+
+Create original fictional celestial patterns inspired by the whimsical world of MIDNIGHT CARNIVAL.
+
+## 2. Required Collection
+
+Create a sheet containing exactly EIGHT distinct original constellation illustrations.
+
+Each constellation must have:
+- A unique overall silhouette.
+- A recognizable arrangement of connected stars.
+- A distinct decorative identity.
+- A consistent illustration technique.
+- A similar visual level of detail.
+
+Suggested themes:
+
+1. **The Crescent Garden** — a delicate crescent surrounded by a small arrangement of stars and floral-inspired celestial details.
+
+2. **The Clockwork Crown** — a crown-like arrangement of stars with subtle circular and geometric details.
+
+3. **The Sleeping Swan** — an elegant abstract swan silhouette formed by connected stars and delicate constellation lines.
+
+4. **The Lantern Path** — a small lantern-inspired arrangement surrounded by a trail of stars.
+
+5. **The Celestial Key** — a vintage key silhouette formed by luminous stars and connecting lines.
+
+6. **The Midnight Carousel** — a circular arrangement of stars inspired by the shape and movement of a carnival carousel.
+
+7. **The Wishing Ribbon** — a flowing ribbon-like constellation made of connected stars and delicate curved lines.
+
+8. **The Hidden Observatory** — a telescope-inspired constellation silhouette surrounded by small celestial accents.
+
+These are visual themes, not instructions to insert realistic objects into the night sky.
+
+Keep the results elegant, imaginative, and consistent.
+
+## 3. Sheet Composition
+
+Arrange all eight illustrations in one clean, organized asset sheet.
+
+Requirements:
+- Exactly eight individual constellation illustrations.
+- Each illustration must be fully visible.
+- Use a consistent cell size for all eight illustrations.
+- Arrange them in a clean 4-column by 2-row grid.
+- Maintain equal spacing between cells.
+- Keep each illustration centered inside its own cell.
+- Do not allow any illustration to overlap another.
+- Do not allow connecting lines or decorative particles to cross into neighboring cells.
+- Leave sufficient margin around every illustration.
+
+Each illustration must be independently crop-friendly.
+
+## 4. Constellation Construction
+
+Each constellation should visibly communicate its own shape through:
+- Small luminous star points.
+- Fine connecting lines.
+- Carefully arranged celestial nodes.
+- A limited number of supporting sparkles.
+- Subtle decorative accents.
+
+The connected-star silhouette must remain readable at small screen sizes.
+
+Use a consistent visual language for:
+- Star point shapes.
+- Line thickness.
+- Glow intensity.
+- Decorative particles.
+- Color transitions.
+
+Avoid overly complicated patterns that become unreadable when scaled down.
+
+## 5. Visual Style
+
+Follow the official MIDNIGHT CARNIVAL art direction:
+
+- Whimsical vintage storybook illustration.
+- Hand-painted 2D artwork.
+- Elegant celestial ornamentation.
+- Delicate engraved-style details.
+- Soft painterly shading.
+- Fine ink outlines.
+- Subtle vintage print texture.
+
+The collection should feel as if all eight constellations belong to the same illustrated celestial atlas.
+
+Do not use a generic scientific astronomy chart style.
+
+Do not use a flat modern infographic style.
+
+## 6. Color System
+
+Use the established MIDNIGHT CARNIVAL palette:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+Use a consistent balance of champagne, butter, ivory, violet, turquoise, and midnight blue.
+
+Individual constellations may have slightly different dominant accent colors, but the collection must still look unified.
+
+Do not assign wildly unrelated color schemes to each illustration.
+
+## 7. Background and Asset Separation
+
+Use a plain solid ivory background for the entire sheet.
+
+Do not create a night sky background.
+
+Do not create a landscape, observatory interior, planetarium, or carnival environment.
+
+Keep each illustration visually isolated within its own grid cell.
+
+Do not use large shadows that merge neighboring assets.
+
+Avoid excessive glow extending outside individual cell boundaries.
+
+## 8. Text and Label Restrictions
+
+Do not add:
+- Constellation names.
+- Numbers.
+- Captions.
+- Descriptions.
+- Labels.
+- Fake handwriting.
+- Decorative pseudo-language.
+- Watermarks.
+- Logos.
+
+The website will supply all constellation names and information through data.
+
+## 9. Strict Exclusions
+
+Do not create:
+- Real astronomical constellation diagrams.
+- Zodiac signs or horoscope symbols.
+- Astrological charts.
+- Tarot symbols or tarot cards.
+- Multiple versions of the same constellation.
+- Human characters.
+- Animals rendered as mascots.
+- A recurring mascot.
+- A complete celestial landscape.
+- A star map with hundreds of random dots.
+- Photorealistic astronomy.
+- 3D rendering.
+- CGI.
+
+## 10. Technical Quality Requirements
+
+- Exactly eight distinct constellation illustrations.
+- Four columns and two rows.
+- Equal-sized cells.
+- Consistent illustration scale.
+- Clear individual silhouettes.
+- Clean spacing for cropping.
+- No overlapping elements.
+- High-resolution output.
+- Plain ivory background.
+
+Each constellation must be usable as an independent visual asset after cropping.
+
+## 11. Final Objective
+
+Produce a cohesive collection of eight original fictional constellations that can become the visual foundation of THE 365TH STAR celestial archive.
+
+Every illustration should feel like a different discovery from the same magical universe.
+
+The collection must be visually consistent, independently crop-friendly, and suitable for reuse throughout the website.
+
+**Remember: the 365 star names, numbers, messages, and constellation assignments are website data. This prompt generates only eight reusable constellation illustrations.**

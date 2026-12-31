@@ -1,0 +1,221 @@
+# REEVEINA YEMIMAVÉ — CHARACTER POSE REFERENCE SHEET
+# MIDNIGHT CARNIVAL
+# BATCH 04 — PROMPT 20
+
+Create a comprehensive CHARACTER POSE REFERENCE SHEET featuring REEVEINA YEMIMAVÉ, the official Tarot Reader of THE TAROT PARLOUR inside MIDNIGHT CARNIVAL.
+
+This sheet will provide reusable character poses for the interactive Tarot Parlour website.
+
+IMPORTANT: Use `18_reeveina_character_reference.png` as the PRIMARY AND MANDATORY reference for Reeveina's face, hairstyle, costume, body proportions, and overall appearance.
+
+Do not redesign the character.
+
+## 01. MANDATORY REFERENCES
+
+Use:
+
+- `18_reeveina_character_reference.png`
+- `19_reeveina_expression_sheet.png`
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+
+Use the expression sheet as an additional reference for facial consistency.
+
+## 02. CHARACTER CONSISTENCY
+
+Every pose must depict the same REEVEINA YEMIMAVÉ.
+
+Preserve:
+
+- Recognizable facial appearance based on the supplied Karina reference.
+- Established facial proportions.
+- Hairstyle and hair color.
+- Costume and accessories.
+- Body proportions.
+- Illustration technique.
+- Official character color palette.
+
+Do not create alternate character designs.
+
+Do not change her outfit between poses.
+
+## 03. REQUIRED CHARACTER POSES
+
+Create the following eight distinct poses.
+
+### 01. SEATED TAROT READER
+
+Reeveina seated naturally behind a tarot reading table.
+
+- Elegant seated posture.
+- Hands resting gently near the reading surface.
+- Relaxed shoulders.
+- Calm and welcoming expression.
+- Suitable for the main Tarot Parlour scene.
+
+### 02. HOLDING A TAROT CARD
+
+Reeveina holding one single tarot card.
+
+- Card held naturally between her fingers.
+- Card facing outward toward the visitor.
+- The card face should be blank or feature a simple neutral decorative placeholder.
+- Do not generate an identifiable existing tarot card illustration.
+
+### 03. SHUFFLING TAROT CARDS
+
+Reeveina performing a natural card-shuffling gesture.
+
+- Both hands positioned naturally.
+- A small deck of generic blank-backed cards.
+- Elegant, believable hand placement.
+- No complicated or distorted fingers.
+
+### 04. PRESENTING A CARD
+
+Reeveina gently presenting one card toward the viewer.
+
+- One hand extended slightly forward.
+- Card clearly visible.
+- Welcoming and composed expression.
+- Suitable for the card-reveal interaction.
+
+### 05. WELCOMING VISITOR
+
+Reeveina greeting a visitor.
+
+- One hand raised in a gentle welcoming gesture.
+- Warm smile.
+- Open and friendly posture.
+- Suitable for the opening of the Tarot Parlour experience.
+
+### 06. THOUGHTFUL INTERPRETATION
+
+Reeveina studying a tarot card.
+
+- One hand holding a card.
+- Other hand resting naturally near her chin or the table.
+- Thoughtful expression.
+- Suitable for an interpretation or reading transition.
+
+### 07. POINTING TO THE READING TABLE
+
+Reeveina gesturing toward the reading surface.
+
+- One arm extended naturally.
+- Open hand indicating the empty table area.
+- Friendly and explanatory expression.
+- Suitable for guiding the visitor to begin a reading.
+
+### 08. GENTLE FAREWELL
+
+Reeveina giving a gentle farewell gesture.
+
+- One hand raised in a small wave.
+- Soft smile.
+- Relaxed posture.
+- Suitable for the closing of a tarot reading.
+
+## 04. HAND AND PROP ACCURACY
+
+Pay special attention to the hands.
+
+Ensure:
+
+- Natural finger anatomy.
+- Correct number of fingers.
+- Believable wrist positions.
+- Cards are held securely and naturally.
+- Props do not merge with hands.
+- No duplicated or malformed limbs.
+
+Keep tarot cards visually generic because the actual 78-card deck images will be provided separately and displayed by the website.
+
+## 05. POSE VARIETY
+
+Each pose must have a clearly different silhouette.
+
+Avoid repeating the same standing posture with only small hand changes.
+
+Use a mixture of:
+
+- Seated poses.
+- Standing poses.
+- Upper-body gestures.
+- Hand-focused actions.
+
+The complete sheet must communicate eight distinct actions.
+
+## 06. CHARACTER FRAMING
+
+Show each pose separately.
+
+Use full-body framing for poses where the body position is important.
+
+Use medium framing for hand-focused reading actions.
+
+Keep the character fully visible within each individual pose panel.
+
+Do not crop important limbs, hands, cards, or the top of her head.
+
+## 07. BACKGROUND AND LAYOUT
+
+Arrange the eight poses in a clean, professional character pose sheet.
+
+Use a simple warm ivory background with subtle MIDNIGHT CARNIVAL decorative details.
+
+Maintain enough space between poses for later cropping.
+
+Do not include a complete room background.
+
+Do not let decorative elements overlap the character.
+
+## 08. ILLUSTRATION STYLE
+
+Maintain:
+
+- Hand-painted 2D storybook illustration.
+- Refined clean outlines.
+- Soft painterly shading.
+- Natural anatomy.
+- Elegant fabric details.
+- Consistent facial rendering.
+- Official MIDNIGHT CARNIVAL color palette.
+
+The result must visually match Prompt 18 and Prompt 19.
+
+## 09. OUTPUT REQUIREMENTS
+
+- One complete character pose sheet.
+- Landscape orientation.
+- High resolution.
+- Eight distinct poses.
+- Consistent character design.
+- Consistent outfit.
+- Clear hand and prop details.
+- Crop-friendly layout.
+
+## 10. STRICT RESTRICTIONS
+
+No additional characters.
+
+No alternate faces.
+
+No costume changes.
+
+No extra fingers or malformed hands.
+
+No duplicated limbs.
+
+No photorealism.
+
+No 3D rendering.
+
+No random text or fake labels.
+
+No complex tarot card illustrations.
+
+FINAL OBJECTIVE:
+
+Create a reusable eight-pose reference sheet for REEVEINA YEMIMAVÉ, providing consistent and clearly differentiated actions for the interactive Tarot Parlour experience of MIDNIGHT CARNIVAL.

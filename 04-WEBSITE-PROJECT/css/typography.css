@@ -1,0 +1,123 @@
+/* ==========================================================================
+   MIDNIGHT CARNIVAL — Storybook Typography System
+   ========================================================================== */
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.65;
+  color: var(--color-ink-light);
+  background-color: var(--bg-sky);
+  font-variant-numeric: lining-nums;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-variant-numeric: lining-nums;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+  font-variant-numeric: lining-nums;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.mc-title-hero {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: 0.04em;
+  color: var(--color-ivory);
+  text-shadow:
+    0 2px 0 var(--color-burgundy-deep),
+    0 6px 22px rgba(10, 12, 28, 0.72),
+    0 0 28px rgba(217, 166, 78, 0.35);
+}
+
+.mc-title-section {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  color: var(--color-butter);
+  text-shadow: 0 2px 10px rgba(12, 14, 30, 0.55);
+}
+
+.mc-title-card {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.015em;
+}
+
+.mc-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  font-family: var(--font-serif);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-champagne-bright);
+}
+
+.mc-tagline {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-lg);
+  color: var(--color-butter);
+  line-height: 1.45;
+}
+
+.mc-prose {
+  max-width: 65ch;
+  color: var(--color-ink-light-muted);
+}
+
+.mc-prose--parchment {
+  color: var(--color-ink-dark);
+}
+
+.mc-prose--parchment .mc-muted {
+  color: var(--color-ink-muted);
+}
+
+.mc-ticket-serial {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.18em;
+  font-variant-numeric: tabular-nums;
+  text-transform: uppercase;
+}
+
+.text-gold {
+  color: var(--color-champagne-bright);
+}
+
+.text-butter {
+  color: var(--color-butter);
+}
+
+.text-coral {
+  color: var(--color-coral);
+}
+
+.text-turquoise {
+  color: var(--color-turquoise);
+}
+
+.text-violet {
+  color: var(--color-violet);
+}
+
+.text-burgundy {
+  color: var(--color-burgundy);
+}

@@ -1,0 +1,173 @@
+# PRIZE CORNER — EXTERIOR ARCHITECTURE ILLUSTRATION
+# MIDNIGHT CARNIVAL
+
+Create a highly detailed standalone exterior architectural illustration of PRIZE CORNER, the digital souvenir and collectible pavilion inside MIDNIGHT CARNIVAL.
+
+This building represents the place where visitors discover carnival keepsakes, collectible badges, special tickets, decorative souvenirs, and memorable digital prizes.
+
+The exterior must feel like a charming vintage carnival gift pavilion, not a modern retail shop.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed MIDNIGHT CARNIVAL map.
+
+Preserve the pavilion's visual character and approximate architectural position shown in the map.
+
+## 02. BUILDING IDENTITY
+
+Prize Corner should feel:
+
+- Cheerful.
+- Welcoming.
+- Colorful.
+- Whimsical.
+- Collectible-oriented.
+- Warmly illuminated.
+- Slightly nostalgic.
+
+It should resemble a small, beautifully maintained vintage carnival gift pavilion.
+
+## 03. ARCHITECTURAL FORM
+
+Create an open-front pavilion with a prominent central counter and distinctive roof.
+
+The architecture should include:
+
+- A wide central entrance.
+- An open display facade.
+- A prominent turquoise roof.
+- Warm ivory structural walls.
+- Burgundy and champagne-gold decorative trim.
+- Striped fabric awnings.
+- Decorative roof edging.
+- Small ornamental roof details.
+- A welcoming front counter.
+
+Preserve the recognizable turquoise-roofed pavilion character from the supplied carnival map.
+
+## 04. ROOF DESIGN
+
+The roof is a major identifying feature.
+
+Use:
+
+- Turquoise painted roof surfaces.
+- Warm ivory roof trim.
+- Champagne-gold ornamental edging.
+- Small decorative finials.
+- Scalloped awning edges.
+- Subtle vintage stripe patterns.
+- A central star-and-moon emblem.
+
+The roof should have a charming, slightly curved vintage pavilion silhouette.
+
+Avoid overly complex roof architecture.
+
+## 05. FACADE AND STRUCTURAL DETAILS
+
+Include:
+
+- Painted wooden columns.
+- Open display windows.
+- Decorative counter fronts.
+- Small display shelves.
+- Painted ornamental panels.
+- Vintage brackets.
+- Gold edging.
+- Decorative scalloped trim.
+
+The structure should feel open and accessible.
+
+## 06. COLLECTIBLE DISPLAY AREAS
+
+Show a few visible display arrangements behind the open facade.
+
+Include visual examples of:
+
+- Small decorative badges.
+- Ribbon ornaments.
+- Collectible medals.
+- Vintage ticket displays.
+- Small souvenir boxes.
+- Decorative keepsake frames.
+
+These objects should appear as small decorative merchandise displays.
+
+Do not turn the exterior into a detailed product catalogue.
+
+Do not include prices, readable product descriptions, or random writing.
+
+## 07. MAIN SIGNAGE
+
+The main pavilion sign must read exactly:
+
+PRIZE CORNER
+
+Use a decorative vintage signboard integrated into the facade.
+
+The sign should be clearly visible and consistent with the established carnival signage system.
+
+Do not generate additional fake words.
+
+## 08. LIGHTING
+
+Include:
+
+- Warm hanging lanterns.
+- Small marquee bulbs.
+- Soft interior display illumination.
+- Decorative golden roof lights.
+- Warm light spilling from the open pavilion.
+
+Keep the lighting bright, festive, and welcoming.
+
+## 09. SURROUNDING ENVIRONMENT
+
+Include:
+
+- A small cobblestone forecourt.
+- A few decorative flower beds.
+- Small ornamental planters.
+- A vintage lamp post.
+- Subtle bunting.
+- A small decorative signpost.
+
+Keep the environment restrained.
+
+Do not recreate the entire carnival park.
+
+## 10. COMPOSITION AND CAMERA
+
+Show the complete pavilion in a slightly elevated three-quarter storybook perspective.
+
+The facade, turquoise roof, entrance, and display counter must all be clearly visible.
+
+Do not crop any major architectural feature.
+
+Maintain a clear silhouette against the surrounding environment.
+
+## 11. OUTPUT REQUIREMENTS
+
+- One standalone exterior illustration.
+- Landscape orientation.
+- High resolution.
+- Complete architectural silhouette.
+- Consistent hand-painted 2D rendering.
+- Clearly readable main sign.
+- No collage.
+- No multiple alternative buildings.
+
+## 12. STRICT RESTRICTIONS
+
+No people, characters, mascots, modern retail architecture, shopping mall elements, photorealism, 3D rendering, futuristic design, random typography, or excessive scenery.
+
+Do not make this pavilion look like a generic gift shop.
+
+FINAL OBJECTIVE:
+
+Create the official exterior architecture of PRIZE CORNER, preserving the turquoise-roofed pavilion identity from the MIDNIGHT CARNIVAL map and establishing it as the recognizable home of the carnival's digital souvenirs and collectible experiences.

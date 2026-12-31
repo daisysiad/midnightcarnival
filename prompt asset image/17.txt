@@ -1,0 +1,281 @@
+# GRAND COUNTDOWN PLAZA — EXTERIOR ARCHITECTURE & CELEBRATION ENVIRONMENT
+# MIDNIGHT CARNIVAL
+
+Create an exceptionally detailed standalone exterior illustration of GRAND COUNTDOWN PLAZA, the main celebration landmark and central gathering place of MIDNIGHT CARNIVAL.
+
+This is the most important event location in the carnival.
+
+It serves as the central stage for the New Year countdown, midnight celebration, fireworks, music, festive lighting, and the transition from 2026 into 2027.
+
+The illustration must communicate the excitement and anticipation of a magical New Year's Eve celebration while preserving the established vintage storybook carnival identity.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- The completed MIDNIGHT CARNIVAL map.
+
+The map is the primary reference for the existing Grand Countdown Plaza architecture.
+
+Preserve its recognizable central stage, clock tower, semicircular colonnade, burgundy curtains, and open cobblestone plaza.
+
+Do not redesign the entire carnival.
+
+## 02. LOCATION IDENTITY
+
+Grand Countdown Plaza should feel:
+
+- Grand.
+- Festive.
+- Magical.
+- Welcoming.
+- Dramatic.
+- Joyful.
+- Anticipatory.
+
+It should be the visual heart of MIDNIGHT CARNIVAL.
+
+The location must feel like a traditional outdoor carnival celebration plaza, not a modern concert venue.
+
+## 03. MAIN CLOCK TOWER
+
+The clock tower is the most important architectural landmark.
+
+Create a tall, elegant vintage clock tower rising above the central stage.
+
+Include:
+
+- Warm ivory stone or painted masonry.
+- Burgundy structural accents.
+- Champagne-gold ornamental trim.
+- A large circular clock face.
+- Decorative clock hands.
+- Small arched openings.
+- Vintage cornices.
+- Small celestial motifs.
+- A decorative golden star finial at the top.
+
+The clock face must be clearly visible.
+
+Use a refined antique clock design.
+
+Avoid modern digital displays.
+
+The clock tower must remain the highest and most prominent architectural element.
+
+## 04. SEMICIRCULAR STAGE
+
+Create a large semicircular stage beneath the clock tower.
+
+Include:
+
+- A raised central performance platform.
+- Burgundy velvet curtains.
+- Warm ivory columns.
+- Champagne-gold decorative edging.
+- Ornamental arches.
+- Decorative side pillars.
+- Small illuminated stage details.
+- A central star emblem.
+
+The stage should feel elegant and festive.
+
+It must have enough clear open space for the website to display a digital countdown, celebration animation, or event announcement.
+
+Do not paint a digital countdown interface into the artwork.
+
+## 05. COLONNADE ARCHITECTURE
+
+Preserve the recognizable semicircular colonnade from the map.
+
+Include:
+
+- Repeating vintage columns.
+- Curved architectural arches.
+- Ornamental capitals.
+- Champagne-gold edging.
+- Warm ivory surfaces.
+- Burgundy accent panels.
+- Decorative wall lamps.
+
+The colonnade should frame the stage and create a sense of architectural grandeur.
+
+## 06. PLAZA AND FOREGROUND
+
+Create a spacious open cobblestone plaza in front of the stage.
+
+Include:
+
+- Warm stone paving.
+- Subtle decorative floor patterns.
+- Champagne-gold ornamental inlays.
+- Small decorative boundary markers.
+- A few vintage lamp posts.
+- Small flower beds near the plaza edges.
+- Subtle bunting and garlands.
+
+Keep the central plaza open.
+
+Do not fill the foreground with furniture or large decorative objects.
+
+This open area will be used for countdown animations and celebration overlays.
+
+## 07. FESTIVE CARNIVAL DECORATIONS
+
+Decorate the plaza with:
+
+- Warm festoon lights.
+- Decorative hanging bunting.
+- Champagne-gold stars.
+- Burgundy ribbons.
+- Small illuminated ornaments.
+- Vintage lanterns.
+- Hanging decorative garlands.
+- Small celestial embellishments.
+
+Use the established decorative asset library.
+
+Maintain a balanced composition.
+
+## 08. NEW YEAR CELEBRATION ATMOSPHERE
+
+Create a magical New Year's Eve atmosphere.
+
+The sky should be deep midnight blue with:
+
+- Small golden stars.
+- A few delicate constellation details.
+- Soft atmospheric clouds.
+- Subtle warm light near the horizon.
+- A festive illuminated atmosphere.
+
+Fireworks may appear in the distant sky as decorative celebration elements, but they must not obscure the clock tower or central stage.
+
+Keep the fireworks visually balanced and integrated into the composition.
+
+## 09. LIGHTING
+
+The plaza should be illuminated by:
+
+- Warm golden stage lights.
+- Decorative marquee bulbs.
+- Vintage lanterns.
+- Soft illumination from the clock tower.
+- Warm light along the colonnade.
+- Gentle highlights on the cobblestone floor.
+
+The lighting should feel festive and magical.
+
+Avoid excessive brightness that obscures the architecture.
+
+## 10. ARCHITECTURAL MATERIALS
+
+Use the official MIDNIGHT CARNIVAL material system:
+
+- Warm ivory painted masonry.
+- Burgundy velvet curtains.
+- Champagne-gold metal details.
+- Painted wooden architectural panels.
+- Antique decorative metalwork.
+- Warm stone paving.
+- Subtle enamel ornamentation.
+
+All materials must be illustrated using the established hand-painted 2D technique.
+
+## 11. MAIN SIGNAGE
+
+Include the main location sign:
+
+GRAND COUNTDOWN PLAZA
+
+Integrate the text into a decorative vintage signboard near the stage.
+
+Keep it clear and readable.
+
+Do not generate additional random text.
+
+## 12. COMPOSITION AND CAMERA
+
+Show the complete Grand Countdown Plaza as a standalone architectural environment.
+
+Use a slightly elevated three-quarter storybook perspective consistent with the MIDNIGHT CARNIVAL map.
+
+The composition must include:
+
+- Clock tower.
+- Central stage.
+- Semicircular colonnade.
+- Open cobblestone plaza.
+- Festive lighting.
+- Decorative surroundings.
+- Night sky.
+
+The clock tower must remain the dominant focal point.
+
+The central stage and foreground plaza must remain unobstructed.
+
+Do not crop major architectural elements.
+
+## 13. DIGITAL IMPLEMENTATION REQUIREMENTS
+
+This illustration will be used as the environment for the interactive New Year countdown.
+
+Preserve clear areas where website elements can be layered over the artwork.
+
+The implementation may include:
+
+- A live countdown display.
+- Midnight celebration animation.
+- Fireworks overlays.
+- Confetti effects.
+- Festive lighting transitions.
+- Happy New Year announcement.
+- Personalized celebration message.
+- Replay celebration interaction.
+
+These elements will be implemented through HTML, CSS, SVG, and JavaScript.
+
+Do not paint these interface elements into the environment.
+
+The illustration should function as the permanent visual background for the celebration experience.
+
+## 14. OUTPUT REQUIREMENTS
+
+- One complete exterior celebration environment.
+- Landscape orientation.
+- High resolution.
+- Consistent hand-painted 2D storybook rendering.
+- Full architectural composition.
+- Clear clock tower and stage.
+- Open foreground plaza.
+- No collage.
+- No multiple alternative designs.
+
+## 15. STRICT RESTRICTIONS
+
+Do not include:
+
+- People.
+- Human silhouettes.
+- Characters.
+- Mascots.
+- Modern concert stages.
+- LED screens.
+- Digital countdown displays.
+- Futuristic architecture.
+- Photorealism.
+- 3D rendering.
+- Unrelated architectural styles.
+- Excessive fireworks that hide the building.
+- Random typography.
+
+Do not redesign the clock tower or remove the semicircular colonnade.
+
+FINAL OBJECTIVE:
+
+Create the official GRAND COUNTDOWN PLAZA illustration, the central architectural and emotional landmark of MIDNIGHT CARNIVAL.
+
+It must feel like a grand vintage carnival celebration plaza prepared for the arrival of 2027, while remaining a reusable, visually complete environment suitable for interactive countdown and midnight celebration experiences.

@@ -1,0 +1,207 @@
+/* ==========================================================================
+   MIDNIGHT CARNIVAL — Main Midway: Game Alley Directory Styling
+   Vintage carnival playbill & booth roster — NOT a generic SaaS card grid.
+   ========================================================================== */
+
+.alley-page {
+  padding-block: var(--space-4) var(--space-7);
+}
+
+.midway-map-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2638 / 1449;
+  line-height: 0;
+  border: 2px solid var(--border-gold-strong);
+  border-radius: var(--scene-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  background: #10162F;
+}
+
+.midway-hotspot {
+  border-radius: 8px;
+}
+
+.midway-hotspot--arch {
+  border-radius: 42% 42% 4px 4px;
+}
+
+.midway-hotspot:hover,
+.midway-hotspot:focus-visible {
+  background: rgba(241, 220, 168, 0.14);
+  box-shadow: 0 0 16px rgba(241, 220, 168, 0.45), inset 0 0 0 1.5px rgba(241, 220, 168, 0.8);
+}
+
+@media (max-width: 720px) {
+  .midway-map-stage {
+    width: 760px;
+    max-width: none;
+  }
+}
+
+.alley-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.hero-emblem-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.hero-emblem-icon {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 18px rgba(217, 166, 78, 0.45));
+}
+
+.hero-emblem-sub {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--color-champagne-bright);
+  font-size: var(--text-sm);
+  margin: 0.2rem 0 0;
+}
+
+.alley-progress-line {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-champagne-bright);
+  letter-spacing: 0.08em;
+  margin: 0.15rem 0 0;
+}
+
+/* Vintage Wayfinding Filter Rail */
+.alley-filter-rail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding-block: var(--space-2);
+}
+
+.alley-filter-tab {
+  min-height: 38px;
+  padding: 0.4rem 0.95rem;
+  border-radius: 3px;
+  font-family: var(--font-serif);
+  font-size: var(--text-sm);
+  color: var(--color-ivory);
+  border: 1px solid transparent;
+  transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.alley-filter-tab:hover {
+  color: var(--color-butter);
+  border-color: rgba(217, 166, 78, 0.45);
+}
+
+.alley-filter-tab.is-active {
+  background: var(--color-burgundy);
+  border-color: var(--color-champagne);
+  color: var(--color-butter);
+}
+
+/* Alley Section Grouping */
+.alley-wing {
+  padding-top: var(--space-3);
+}
+
+.alley-wing__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1.5px solid var(--wing-accent, var(--color-champagne));
+  margin-bottom: var(--space-3);
+}
+
+.alley-wing__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  color: var(--color-butter);
+}
+
+.alley-wing__sub {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-sm);
+  color: var(--color-ink-light-muted);
+}
+
+/* Tactile Booth Roster Rows (Editorial Playbill Columns) */
+.alley-booth-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 0.75rem var(--space-4);
+}
+
+.alley-booth-row {
+  display: grid;
+  grid-template-columns: 54px 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0.72rem 0.95rem;
+  border-left: 3px solid var(--wing-accent, var(--color-champagne));
+  border-top: 1px solid rgba(217, 166, 78, 0.22);
+  border-right: 1px solid rgba(217, 166, 78, 0.22);
+  border-bottom: 1px solid rgba(217, 166, 78, 0.22);
+  background: rgba(22, 28, 58, 0.86);
+  text-align: left;
+  transition: background 180ms ease, transform 180ms var(--ease-storybook), border-color 180ms ease;
+}
+
+.alley-booth-row:hover,
+.alley-booth-row:focus-visible {
+  background: rgba(100, 31, 56, 0.72);
+  border-color: var(--color-champagne);
+  transform: translateX(3px);
+}
+
+.alley-booth-row__icon {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.alley-booth-row__num {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--color-champagne-bright);
+  letter-spacing: 0.1em;
+}
+
+.alley-booth-row__name {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: var(--text-base);
+  color: var(--color-ivory);
+  line-height: 1.25;
+}
+
+.alley-booth-row__hook {
+  font-size: var(--text-xs);
+  color: var(--color-ink-light-muted);
+  margin-top: 0.12rem;
+}
+
+.alley-booth-row__status {
+  text-align: right;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--color-butter);
+  white-space: nowrap;
+}
+
+@media (max-width: 860px) {
+  .alley-hero-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,192 @@
+# REEVEINA YEMIMAVÉ — CHARACTER EXPRESSION SHEET
+# MIDNIGHT CARNIVAL
+# BATCH 04 — PROMPT 19
+
+Create a detailed CHARACTER EXPRESSION SHEET featuring REEVEINA YEMIMAVÉ, the Tarot Reader of THE TAROT PARLOUR inside MIDNIGHT CARNIVAL.
+
+This illustration must use the previously generated `18_reeveina_character_reference.png` as its PRIMARY AND MANDATORY character reference.
+
+The purpose of this sheet is to establish a collection of reusable facial expressions for the same character.
+
+IMPORTANT: Reeveina's face is based on the supplied Karina (Yoo Ji-min) photograph used in Prompt 18. Preserve the established character identity. Do not redesign her face.
+
+## 01. MANDATORY REFERENCES
+
+Use:
+
+- `18_reeveina_character_reference.png`
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+
+The character reference sheet must take priority over any new interpretation of her appearance.
+
+## 02. CHARACTER CONSISTENCY
+
+Every expression must depict exactly the same Reeveina.
+
+Preserve:
+
+- Facial structure.
+- Eye shape and placement.
+- Eyebrows.
+- Nose and lips.
+- Hair color.
+- Hairstyle and hairline.
+- Skin tone.
+- Costume details.
+- Illustration technique.
+
+Do not change her apparent age, facial proportions, hairstyle, or outfit.
+
+## 03. REQUIRED EXPRESSIONS
+
+Create the following seven distinct facial expressions:
+
+### 01. WELCOMING
+
+A warm, friendly expression.
+
+- Gentle smile.
+- Relaxed eyes.
+- Approachable appearance.
+- Suitable for greeting visitors entering the Tarot Parlour.
+
+### 02. CURIOUS
+
+An attentive and inquisitive expression.
+
+- Slightly raised eyebrows.
+- Bright, focused eyes.
+- Subtle head tilt.
+- Suitable for responding to a visitor's question.
+
+### 03. THOUGHTFUL
+
+A contemplative expression.
+
+- Softly focused eyes.
+- Slightly lowered gaze.
+- Relaxed lips.
+- Suitable for considering a tarot interpretation.
+
+### 04. MYSTERIOUS
+
+A gentle, intriguing expression.
+
+- Subtle knowing smile.
+- Calm eyes.
+- Composed facial features.
+- A quiet sense of mystery without looking threatening.
+
+### 05. SURPRISED
+
+A naturally surprised expression.
+
+- Slightly widened eyes.
+- Raised eyebrows.
+- Gently parted lips.
+- Suitable for an unexpected reading result.
+
+### 06. GENTLE SMILE
+
+A relaxed, sincere smile.
+
+- Soft eyes.
+- Natural smile.
+- Warm expression.
+- Suitable for positive or reassuring messages.
+
+### 07. SERIOUS READING EXPRESSION
+
+A focused and attentive expression.
+
+- Calm, concentrated eyes.
+- Slightly composed lips.
+- Thoughtful facial posture.
+- Suitable for interpreting a meaningful card.
+
+## 04. EXPRESSION DIFFERENTIATION
+
+Each expression must be visibly different.
+
+Avoid generating seven nearly identical smiling faces.
+
+Use natural facial muscle changes and subtle variations in eye direction and eyebrow position.
+
+Keep all expressions believable and consistent with the established character.
+
+## 05. CHARACTER FRAMING
+
+Show each expression as a separate head-and-shoulders portrait.
+
+The face must remain large enough to inspect clearly.
+
+Maintain consistent camera distance, head scale, and portrait angle wherever possible.
+
+Use a predominantly front-facing or slightly three-quarter view.
+
+Do not crop the chin, forehead, or important facial features.
+
+## 06. COSTUME AND HAIR
+
+Use exactly the costume and hairstyle established in `18_reeveina_character_reference.png`.
+
+Do not introduce new accessories or costume variations.
+
+The outfit must remain recognizable even when only the upper body is visible.
+
+## 07. SHEET COMPOSITION
+
+Arrange all seven expressions in a clean, organized character expression sheet.
+
+Use a consistent grid.
+
+Each portrait must have sufficient separation from the others.
+
+Use a warm ivory background with minimal MIDNIGHT CARNIVAL decorative accents.
+
+Keep the sheet suitable for cropping into individual expression assets later.
+
+## 08. ILLUSTRATION STYLE
+
+Maintain:
+
+- Hand-painted 2D storybook illustration.
+- Refined outlines.
+- Soft painterly shading.
+- Consistent facial rendering.
+- Natural expression changes.
+- Official MIDNIGHT CARNIVAL palette.
+
+Do not switch to anime, photorealism, 3D, or another rendering style.
+
+## 09. OUTPUT REQUIREMENTS
+
+- One complete expression sheet.
+- Landscape orientation.
+- High resolution.
+- Seven clearly separated expressions.
+- Consistent character identity.
+- Consistent costume and hairstyle.
+- Clean, crop-friendly composition.
+
+## 10. STRICT RESTRICTIONS
+
+No additional characters.
+
+No different faces.
+
+No hairstyle changes.
+
+No alternate costumes.
+
+No exaggerated cartoon expressions.
+
+No distorted facial anatomy.
+
+No random text, fake labels, or decorative objects covering the portraits.
+
+FINAL OBJECTIVE:
+
+Create a reusable seven-expression reference sheet for REEVEINA YEMIMAVÉ, preserving the exact established character design from Prompt 18 while providing distinct, natural expressions suitable for interactive dialogue and tarot reading scenes.

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIDNIGHT CARNIVAL — Stage 01 Design Foundation &amp; Asset Showcase</title>
+
+  <!-- Storybook Display & Readable Body Fonts (graceful serif/sans fallback offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/typography.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/animations.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+
+  <style>
+    .vt-swatch {
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1.5px solid var(--border-gold);
+      background: rgba(19, 25, 51, 0.85);
+    }
+    .vt-swatch__color {
+      height: 74px;
+    }
+    .vt-swatch__meta {
+      padding: 0.65rem 0.75rem;
+      font-size: var(--text-xs);
+    }
+    .vt-sprite-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+      gap: var(--space-3);
+    }
+    .vt-sprite-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.75rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-gold);
+      background:
+        repeating-conic-gradient(#1c2547 0% 25%, #242f59 0% 50%) 50% / 16px 16px;
+      text-align: center;
+    }
+    .vt-sprite-card img {
+      width: 96px;
+      height: 96px;
+      object-fit: contain;
+    }
+    .vt-sprite-card__label {
+      font-size: 0.7rem;
+      color: var(--color-ivory);
+      word-break: break-word;
+      line-height: 1.25;
+    }
+    .vt-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: var(--space-4);
+    }
+    .vt-filter-btn {
+      padding: 0.4rem 0.85rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-gold);
+      background: rgba(32, 42, 80, 0.7);
+      color: var(--color-ivory);
+      font-size: var(--text-xs);
+      font-weight: 600;
+    }
+    .vt-filter-btn.is-active {
+      background: var(--color-champagne);
+      color: var(--color-burgundy-deep);
+    }
+    .vt-stat-pill {
+      display: inline-flex;
+      flex-direction: column;
+      padding: 0.65rem 1.1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-gold);
+      background: rgba(19, 25, 51, 0.82);
+    }
+    .vt-stat-pill strong {
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      color: var(--color-butter);
+    }
+    .vt-stat-pill span {
+      font-size: var(--text-xs);
+      color: var(--color-ink-light-muted);
+    }
+    .vt-tarot-back {
+      width: 100%;
+      height: 100%;
+      border-radius: var(--radius-md);
+      background:
+        radial-gradient(circle at center, rgba(217, 166, 78, 0.24) 0%, transparent 56%),
+        linear-gradient(155deg, #641F38 0%, #202A50 100%);
+      border: 2px solid var(--color-champagne);
+      display: grid;
+      place-items: center;
+      padding: var(--space-4);
+      text-align: center;
+    }
+  </style>
+</head>
+<body class="mc-sky-backdrop">
+  <header class="mc-header">
+    <div class="mc-header__inner">
+      <div class="mc-cluster">
+        <span class="mc-badge">STAGE 01</span>
+        <span class="font-display text-butter" style="letter-spacing:0.06em;">MIDNIGHT CARNIVAL</span>
+      </div>
+      <div class="mc-cluster">
+        <a class="mc-btn mc-btn--ghost" href="#components">Komponen</a>
+        <a class="mc-btn mc-btn--ghost" href="#assets-live">Manifest Aset</a>
+        <button class="mc-btn mc-btn--gold" type="button" id="openSoundModalBtn">Pratinjau Overlay Audio</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="mc-page-content">
+    <!-- Decorative String Lights -->
+    <div class="mc-string-lights" aria-hidden="true">
+      <span class="mc-bulb"></span><span class="mc-bulb"></span><span class="mc-bulb"></span>
+      <span class="mc-bulb"></span><span class="mc-bulb"></span><span class="mc-bulb"></span>
+      <span class="mc-bulb"></span><span class="mc-bulb"></span><span class="mc-bulb"></span>
+      <span class="mc-bulb"></span><span class="mc-bulb"></span><span class="mc-bulb"></span>
+    </div>
+
+    <!-- Hero Showcase -->
+    <section class="mc-section">
+      <div class="mc-container mc-stack mc-stack--lg">
+        <div class="mc-district-banner anim-fade-up">
+          <div class="mc-eyebrow">✦ STAGE 01 — DESIGN FOUNDATION &amp; ASSET LIBRARY ✦</div>
+          <h1 class="mc-title-hero" style="margin-top:0.5rem;">MIDNIGHT CARNIVAL</h1>
+          <p class="mc-tagline" style="margin-top:0.45rem;">Where the Night Becomes a Little More Magical.</p>
+          <p class="mc-prose" style="margin:0.85rem auto 0;">
+            Halaman uji visual ini memverifikasi fondasi desain storybook karnaval, palet warna resmi,
+            tipografi, komponen antarmuka, adegan utama, serta hasil ekstraksi aset dari 38 ilustrasi sumber.
+          </p>
+          <div class="mc-cluster" style="justify-content:center; margin-top:1.4rem;" id="manifestStats">
+            <div class="vt-stat-pill"><strong id="statTotal">…</strong><span>Total Entri Manifest</span></div>
+            <div class="vt-stat-pill"><strong id="statScenes">…</strong><span>Adegan Lengkap</span></div>
+            <div class="vt-stat-pill"><strong id="statExtracted">…</strong><span>Sprite Terekstrak</span></div>
+            <div class="vt-stat-pill"><strong id="statReview">…</strong><span>Ditandai Review</span></div>
+          </div>
+        </div>
+
+        <!-- Scene Framing Comparison (Full-Bleed vs Baked Border) -->
+        <div class="mc-grid mc-grid--2">
+          <figure class="mc-stack">
+            <div class="mc-scene-frame mc-scene-frame--fullbleed">
+              <img src="./public/assets/scenes/04_grand_carnival_entrance.webp" alt="Grand Carnival Entrance illustration" loading="eager">
+            </div>
+            <figcaption class="mc-prose">
+              <span class="mc-badge mc-badge--turquoise">FULL-BLEED SCENE</span>
+              Gerbang Utama (`04_grand_carnival_entrance.webp`) dengan bingkai kuningan.
+            </figcaption>
+          </figure>
+          <figure class="mc-stack">
+            <div class="mc-scene-frame mc-scene-frame--baked">
+              <img src="./public/assets/scenes/21_reeveina_tarot_reader_scene.webp" alt="Reeveina Yemimavé in the Tarot Parlour" loading="lazy">
+            </div>
+            <figcaption class="mc-prose">
+              <span class="mc-badge mc-badge--violet">BAKED BORDER SCENE</span>
+              Adegan kanonik Reeveina Yemimavé (`21_reeveina_tarot_reader_scene.webp`) tanpa bingkai ganda.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="mc-divider" aria-hidden="true">✦ ☽ ✦</div>
+
+        <!-- Official 8-Color Palette -->
+        <section class="mc-stack">
+          <div class="mc-signboard" style="align-self:flex-start;">
+            <span class="mc-eyebrow">Palet Resmi</span>
+            <h2 class="mc-title-section">Color Palette &amp; Surfaces</h2>
+          </div>
+          <div class="mc-grid mc-grid--4">
+            <div class="vt-swatch"><div class="vt-swatch__color" style="background:#641F38"></div><div class="vt-swatch__meta"><strong>Burgundy</strong><br><span class="font-mono text-gold">#641F38</span></div></div>
+            <div class="vt-swatch"><div class="vt-swatch__color" style="background:#D9A64E"></div><div class="vt-swatch__meta"><strong>Champagne</strong><br><span class="font-mono text-gold">#D9A64E</span></div></div>
+            <div class="vt-swatch"><div class="vt-swatch__color" style="background:#F1DCA8"></div><div class="vt-swatch__meta"><strong>Butter</strong><br><span class="font-mono text-gold">#F1DCA8</span></div></div>
+            <div class="vt-swatch"><div class="vt-swatch__color" style="background:#E77C83"></div><div class="vt-swatch__meta"><strong>Coral</strong><br><span class="font-mono text-gold">#E77C83</span></div></div>
+            <div class="vt-swatch"><div class="vt-swatch__color" style="background:#55A9A4"></div><div class="vt-swatch__meta"><strong>Turquoise</strong><br><span class="font-mono text-gold">#55A9A4</span></div></div>
+            <div class="vt-swatch"><div class="vt-swatch__color" style="background:#8975B8"></div><div class="vt-swatch__meta"><strong>Violet</strong><br><span class="font-mono text-gold">#8975B8</span></div></div>
+            <div class="vt-swatch"><div class="vt-swatch__color" style="background:#202A50"></div><div class="vt-swatch__meta"><strong>Midnight</strong><br><span class="font-mono text-gold">#202A50</span></div></div>
+            <div class="vt-swatch"><div class="vt-swatch__color" style="background:#F5EAD7"></div><div class="vt-swatch__meta"><strong>Ivory</strong><br><span class="font-mono text-gold">#F5EAD7</span></div></div>
+          </div>
+        </section>
+
+        <div class="mc-divider" aria-hidden="true">✦ ★ ✦</div>
+
+        <!-- Core Carnival UI Components -->
+        <section id="components" class="mc-stack mc-stack--lg">
+          <h2 class="mc-title-section">Komponen Antarmuka Karnaval</h2>
+
+          <div class="mc-grid mc-grid--2">
+            <!-- Buttons & Badges -->
+            <div class="mc-panel mc-panel--midnight mc-stack">
+              <span class="mc-eyebrow">Interaksi &amp; Tombol</span>
+              <h3 class="mc-title-card text-butter">Buttons, Badges &amp; Inputs</h3>
+              <div class="mc-cluster">
+                <button class="mc-btn mc-btn--gold" type="button">Enter Carnival</button>
+                <button class="mc-btn mc-btn--velvet" type="button">Tarot Parlour</button>
+                <button class="mc-btn mc-btn--turquoise" type="button">Prize Corner</button>
+                <button class="mc-btn mc-btn--ghost" type="button">Kembali ke Peta</button>
+                <button class="mc-btn mc-btn--gold" type="button" disabled>Terkunci</button>
+              </div>
+              <div class="mc-cluster">
+                <span class="mc-badge">Main Midway</span>
+                <span class="mc-badge mc-badge--coral">26 Arcade Games</span>
+                <span class="mc-badge mc-badge--violet">Fortune Square</span>
+                <span class="mc-badge mc-badge--turquoise">Prize Corner</span>
+              </div>
+              <label class="mc-stack" style="gap:0.35rem;">
+                <span class="mc-eyebrow">Nama Pengunjung (Admission Office)</span>
+                <input class="mc-input" type="text" placeholder="Masukkan nama panggilanmu…" value="Pengunjung Tengah Malam">
+              </label>
+            </div>
+
+            <!-- Vintage Ticket Component -->
+            <div class="mc-panel mc-panel--velvet mc-stack">
+              <span class="mc-eyebrow">Tiket Masuk &amp; Panel Parchment</span>
+              <div class="mc-ticket">
+                <div class="mc-ticket__main mc-stack" style="gap:0.4rem;">
+                  <span class="mc-ticket__notch-top" aria-hidden="true"></span>
+                  <span class="mc-ticket__notch-bottom" aria-hidden="true"></span>
+                  <span class="mc-ticket-serial text-burgundy">ADMIT ONE • NYE 2026–2027</span>
+                  <h3 class="mc-title-card text-burgundy">MIDNIGHT CARNIVAL</h3>
+                  <p class="mc-prose--parchment" style="font-size:var(--text-sm);">
+                    Atas nama: <strong>Pengunjung Tengah Malam</strong><br>
+                    Berlaku untuk seluruh distrik, permainan, ramalan, dan perayaan tengah malam WIB.
+                  </p>
+                </div>
+                <div class="mc-ticket__stub">
+                  <span class="mc-ticket-serial text-burgundy">NO.</span>
+                  <strong class="font-display text-burgundy" style="font-size:1.35rem;">MC-2027</strong>
+                  <span class="mc-ticket-serial text-burgundy">WIB</span>
+                </div>
+              </div>
+              <div class="mc-toast">
+                <span>★</span>
+                <span><strong>Stempel Diperoleh!</strong> First Arrival tercatat di Carnival Passport.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tarot Text-Based Card + Reeveina + Oracle + 365th Star Showcase -->
+          <div class="mc-grid mc-grid--3">
+            <!-- Text-Based Tarot Card Demo (Click to flip) -->
+            <div class="mc-panel mc-panel--midnight mc-stack" style="align-items:center; text-align:center;">
+              <span class="mc-eyebrow">Tarot Parlour (Text-Based)</span>
+              <div class="mc-flip-scene" style="width:236px; height:360px;">
+                <button type="button" class="mc-flip-card" id="demoTarotFlip" aria-label="Balik kartu tarot contoh" style="width:100%; height:100%; text-align:left;">
+                  <div class="mc-flip-face vt-tarot-back">
+                    <div>
+                      <div class="mc-eyebrow" style="justify-content:center;">MAJOR ARCANA</div>
+                      <div style="font-size:2.4rem; color:var(--color-butter); margin:0.6rem 0;">✦ ☽ ✦</div>
+                      <p class="font-serif text-butter">Klik untuk membuka kartu</p>
+                    </div>
+                  </div>
+                  <div class="mc-flip-face mc-flip-face--back">
+                    <div class="mc-tarot-card" style="width:100%; height:100%;">
+                      <div class="mc-tarot-card__inner">
+                        <span class="mc-tarot-card__numeral">XVII</span>
+                        <span class="mc-tarot-card__emblem">✦</span>
+                        <div>
+                          <div class="mc-tarot-card__title">The Star</div>
+                          <div class="mc-tarot-card__keywords">Harapan • Kejernihan • Cahaya Baru</div>
+                        </div>
+                        <span class="mc-badge">Upright</span>
+                      </div>
+                    </div>
+                  </div>
+                </button>
+              </div>
+              <p class="mc-prose" style="font-size:var(--text-xs);">Desain kartu tarot berbasis teks tanpa ilustrasi foto individual.</p>
+            </div>
+
+            <!-- Reeveina Yemimavé Extracted Character Sprites -->
+            <div class="mc-panel mc-panel--midnight mc-stack" style="align-items:center; text-align:center;">
+              <span class="mc-eyebrow">Tarot Reader Identity</span>
+              <h3 class="mc-title-card text-butter">Reeveina Yemimavé</h3>
+              <img class="mc-sprite anim-float" src="./public/assets/characters/reeveina_pose_04_presenting_card.png" alt="Reeveina Yemimavé presenting a tarot card" style="max-height:240px;">
+              <div class="mc-cluster" style="justify-content:center;">
+                <img class="mc-sprite" src="./public/assets/characters/reeveina_expr_01_welcoming.png" alt="Welcoming expression" style="width:68px; height:68px;">
+                <img class="mc-sprite" src="./public/assets/characters/reeveina_expr_04_mysterious.png" alt="Mysterious expression" style="width:68px; height:68px;">
+                <img class="mc-sprite" src="./public/assets/characters/reeveina_expr_06_gentle_smile.png" alt="Gentle smile expression" style="width:68px; height:68px;">
+              </div>
+            </div>
+
+            <!-- Oracle Template & 365th Star -->
+            <div class="mc-panel mc-panel--midnight mc-stack" style="align-items:center; text-align:center;">
+              <span class="mc-eyebrow">Oracle &amp; Celestial Hill</span>
+              <div class="mc-cluster" style="justify-content:center;">
+                <img class="mc-sprite" src="./public/assets/extracted/oracle/oracle_card_back.png" alt="Oracle card back" style="height:175px;">
+                <img class="mc-sprite" src="./public/assets/extracted/oracle/oracle_card_front_template.png" alt="Oracle card front template" style="height:175px;">
+              </div>
+              <img class="mc-sprite anim-twinkle" src="./public/assets/extracted/celestial/star_365th_master.png" alt="The 365th Star Master Illustration" style="height:125px;">
+            </div>
+          </div>
+
+          <!-- Passport Stamps Preview -->
+          <div class="mc-panel mc-panel--parchment mc-stack">
+            <span class="mc-eyebrow text-burgundy">Carnival Passport • 7 Stempel Eksplorasi</span>
+            <div class="mc-grid" style="grid-template-columns:repeat(auto-fit, minmax(125px, 1fr)); gap:var(--space-3);">
+              <div class="mc-stamp-slot mc-stamp-slot--earned"><img class="mc-sprite" src="./public/assets/extracted/tickets_passport/stamp_01_first_arrival.png" alt="First Arrival stamp" style="height:96px;"><strong style="font-size:0.78rem;">First Arrival</strong></div>
+              <div class="mc-stamp-slot mc-stamp-slot--earned"><img class="mc-sprite" src="./public/assets/extracted/tickets_passport/stamp_02_game_explorer.png" alt="Game Explorer stamp" style="height:96px;"><strong style="font-size:0.78rem;">Game Explorer</strong></div>
+              <div class="mc-stamp-slot mc-stamp-slot--earned"><img class="mc-sprite" src="./public/assets/extracted/tickets_passport/stamp_03_fortune_seeker.png" alt="Fortune Seeker stamp" style="height:96px;"><strong style="font-size:0.78rem;">Fortune Seeker</strong></div>
+              <div class="mc-stamp-slot mc-stamp-slot--earned"><img class="mc-sprite" src="./public/assets/extracted/tickets_passport/stamp_04_star_gazer.png" alt="Star Gazer stamp" style="height:96px;"><strong style="font-size:0.78rem;">Star Gazer</strong></div>
+              <div class="mc-stamp-slot mc-stamp-slot--earned"><img class="mc-sprite" src="./public/assets/extracted/tickets_passport/stamp_05_wish_maker.png" alt="Wish Maker stamp" style="height:96px;"><strong style="font-size:0.78rem;">Wish Maker</strong></div>
+              <div class="mc-stamp-slot mc-stamp-slot--earned"><img class="mc-sprite" src="./public/assets/extracted/tickets_passport/stamp_06_mystery_hunter.png" alt="Mystery Hunter stamp" style="height:96px;"><strong style="font-size:0.78rem;">Mystery Hunter</strong></div>
+              <div class="mc-stamp-slot mc-stamp-slot--earned"><img class="mc-sprite" src="./public/assets/extracted/tickets_passport/stamp_07_midnight_guest.png" alt="Midnight Guest stamp" style="height:96px;"><strong style="font-size:0.78rem;">Midnight Guest</strong></div>
+            </div>
+          </div>
+        </section>
+
+        <div class="mc-divider" aria-hidden="true">✦ ☾ ✦</div>
+
+        <!-- Live Asset Manifest Explorer -->
+        <section id="assets-live" class="mc-panel mc-panel--midnight mc-stack">
+          <div>
+            <span class="mc-eyebrow">Asset Manifest Inspector</span>
+            <h2 class="mc-title-section">Galeri Aset Terekstrak (Live dari manifest.json)</h2>
+            <p class="mc-prose">Pilih kategori di bawah untuk memverifikasi transparansi dan kualitas potongan di atas latar Midnight Blue.</p>
+          </div>
+          <div class="vt-filter-bar" id="categoryFilters"></div>
+          <div class="vt-sprite-grid" id="spriteGrid">
+            <div class="mc-empty-state">Memuat data/asset-manifest.json…</div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- First-Visit Sound Overlay Visual Prototype Modal -->
+  <div class="mc-modal-backdrop" id="soundModal" hidden role="dialog" aria-modal="true" aria-labelledby="soundModalTitle">
+    <div class="mc-modal mc-stack" style="text-align:center;">
+      <span class="mc-eyebrow" style="justify-content:center;">✦ MIDNIGHT CARNIVAL • 2026–2027 ✦</span>
+      <h2 class="mc-title-section" id="soundModalTitle">THE CARNIVAL IS ABOUT TO BEGIN</h2>
+      <p class="mc-tagline">Would you like to hear the music and sounds of Midnight Carnival?</p>
+      <p class="mc-prose" style="margin-inline:auto; font-size:var(--text-sm);">
+        Pengalaman karnaval terasa paling hidup bersama alunan musik malam dan efek suara wahana.
+        Kamu tetap bisa mengubah pengaturan suara kapan saja dari bilah atas.
+      </p>
+      <div class="mc-cluster" style="justify-content:center; margin-top:0.5rem;">
+        <button class="mc-btn mc-btn--gold" type="button" data-close-modal>ENTER WITH SOUND</button>
+        <button class="mc-btn mc-btn--ghost" type="button" data-close-modal>ENTER SILENTLY</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    // Interactive demo controls (Stage 01 visual test only)
+    const flipCard = document.getElementById('demoTarotFlip');
+    flipCard?.addEventListener('click', () => flipCard.classList.toggle('is-flipped'));
+
+    const modal = document.getElementById('soundModal');
+    document.getElementById('openSoundModalBtn')?.addEventListener('click', () => {
+      modal.hidden = false;
+    });
+    modal?.querySelectorAll('[data-close-modal]').forEach(btn => {
+      btn.addEventListener('click', () => { modal.hidden = true; });
+    });
+    modal?.addEventListener('click', (e) => {
+      if (e.target === modal) modal.hidden = true;
+    });
+
+    // Load live manifest for inspection
+    async function loadManifest() {
+      const grid = document.getElementById('spriteGrid');
+      const filtersEl = document.getElementById('categoryFilters');
+      try {
+        const res = await fetch('./data/asset-manifest.json');
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const manifest = await res.json();
+
+        document.getElementById('statTotal').textContent = manifest.summary.total_manifest_entries;
+        document.getElementById('statScenes').textContent = manifest.summary.counts_by_category.scenes || 0;
+        const extracted = manifest.assets.filter(a => a.processing_status === 'extracted');
+        document.getElementById('statExtracted').textContent = extracted.length;
+        document.getElementById('statReview').textContent = manifest.summary.total_flagged_for_review;
+
+        const categories = [...new Set(extracted.map(a => a.category))];
+        let activeCat = categories[0] || '';
+
+        const render = () => {
+          filtersEl.innerHTML = '';
+          categories.forEach(cat => {
+            const count = extracted.filter(a => a.category === cat).length;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `vt-filter-btn ${cat === activeCat ? 'is-active' : ''}`;
+            btn.textContent = `${cat} (${count})`;
+            btn.addEventListener('click', () => { activeCat = cat; render(); });
+            filtersEl.appendChild(btn);
+          });
+
+          const list = extracted.filter(a => a.category === activeCat).slice(0, 48);
+          grid.innerHTML = '';
+          list.forEach(item => {
+            const card = document.createElement('div');
+            card.className = 'vt-sprite-card';
+            const img = document.createElement('img');
+            img.src = `./${item.extracted_filename}`;
+            img.alt = item.id;
+            img.loading = 'lazy';
+            const label = document.createElement('div');
+            label.className = 'vt-sprite-card__label';
+            label.textContent = `${item.id} (${item.width}×${item.height})`;
+            card.append(img, label);
+            if (item.review_status === 'needs_review') {
+              const tag = document.createElement('span');
+              tag.className = 'mc-badge mc-badge--coral';
+              tag.style.fontSize = '0.62rem';
+              tag.textContent = 'REVIEW';
+              card.appendChild(tag);
+            }
+            grid.appendChild(card);
+          });
+        };
+        render();
+      } catch (err) {
+        grid.innerHTML = `<div class="mc-empty-state">Buka melalui local web server (<code>npx serve . -l 3000</code>) agar browser dapat memuat <code>data/asset-manifest.json</code>. (${err.message})</div>`;
+      }
+    }
+    loadManifest();
+  </script>
+</body>
+</html>

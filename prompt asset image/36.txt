@@ -1,0 +1,233 @@
+# 36 — WISHING FOUNTAIN MASTER ILLUSTRATION
+**Filename:** `36_wishing_fountain_illustration.png`
+
+Create one elaborate, original, high-quality illustration of the WISHING FOUNTAIN, a special interactive attraction inside MIDNIGHT CARNIVAL.
+
+The illustration must depict a beautiful magical carnival fountain surrounded by charming decorative elements, glowing floating stars, and a dreamy midnight atmosphere.
+
+This artwork will serve as the main visual asset for the Wishing Fountain attraction on the website.
+
+## 1. Project Context
+
+MIDNIGHT CARNIVAL is a whimsical vintage New Year’s Eve 2026–2027 carnival.
+
+The Wishing Fountain is a special interactive attraction where visitors can:
+
+- Write a personal wish.
+- Choose whether the wish is for themselves, someone else, the new year, or the world.
+- Release their wish into the fountain through a visual animation.
+- Watch the written wish transform into a floating luminous star.
+- Receive a personalized digital wish keepsake.
+
+The website will handle all interactions, text input, wish categories, animations, and visitor data.
+
+This prompt creates the illustrated fountain environment and its decorative visual elements.
+
+The artwork must provide a beautiful foundation for those interactive features.
+
+## 2. Main Subject — The Wishing Fountain
+
+Create one magnificent vintage-inspired wishing fountain as the central subject.
+
+The fountain should feel like a treasured centerpiece of an enchanted carnival.
+
+Its design may include:
+
+- An elegant circular stone basin.
+- A decorative central pedestal.
+- A sculptural upper fountain bowl.
+- Flowing streams of water.
+- Delicate ornamental carvings.
+- Vintage architectural detailing.
+- Celestial symbols engraved into the structure.
+- Decorative floral accents.
+- Small champagne-gold details.
+
+The fountain should look elegant and whimsical rather than overly grand, intimidating, or realistic.
+
+Its silhouette must be recognizable at a glance.
+
+## 3. Water and Floating Stars
+
+The water is an important visual feature.
+
+Create a clear, beautiful pool surrounding the fountain.
+
+Include:
+
+- Softly painted turquoise and midnight-blue water.
+- Gentle concentric ripples.
+- Reflections of champagne-colored light.
+- Small glowing stars floating above the water.
+- A few tiny luminous particles.
+- Subtle reflections of the fountain structure.
+
+Some stars may appear to float just above the water surface, suggesting that wishes are being transformed into celestial discoveries.
+
+Keep the floating stars visually distinct from the water reflections.
+
+The stars should be separate decorative objects rather than random glowing dots.
+
+## 4. Surrounding Decorations
+
+Create a carefully composed environment around the fountain.
+
+Include a selection of:
+
+- Vintage decorative lampposts.
+- Small carnival lights.
+- Delicate hanging ribbons.
+- Decorative flower arrangements.
+- Tiny celestial ornaments.
+- Curved stone pathways.
+- Small decorative planters.
+- Subtle bunting or festive details.
+- A few floating sparkles.
+
+The surrounding details should make the fountain feel like a real attraction within the MIDNIGHT CARNIVAL park.
+
+Do not overcrowd the composition.
+
+The fountain must remain the main focal point.
+
+## 5. Interactive Website Compatibility
+
+This is a visual asset that will later be integrated into an interactive website.
+
+Keep these requirements in mind:
+
+- Leave a relatively uncluttered region near the fountain where HTML interface elements can be placed.
+- Keep the main basin clearly visible.
+- Make the water surface visually distinguishable.
+- Keep floating stars separate enough to inspire independent animated overlays.
+- Do not include written wishes or text inside the artwork.
+- Do not create UI buttons or interface panels.
+- Avoid placing important decorative details directly behind the likely text-input region.
+
+The website will separately animate floating stars, wish particles, and visual effects.
+
+Do not attempt to illustrate a complete animation sequence in this image.
+
+## 6. Composition
+
+Create a wide environmental illustration.
+
+Recommended aspect ratio: approximately 16:9.
+
+Composition requirements:
+
+- The fountain is the central focal point.
+- The entire fountain structure is visible.
+- The surrounding pool is clearly visible.
+- Decorative elements are balanced on both sides.
+- The scene has sufficient depth without looking photorealistic.
+- Leave some open visual space around the fountain.
+- Avoid cropping important structural details.
+- Keep the main subject readable on desktop and mobile.
+
+The illustration should work as a background or main visual section inside the Wishing Fountain attraction.
+
+## 7. Visual Style
+
+Follow the official MIDNIGHT CARNIVAL master visual identity:
+
+- Whimsical vintage storybook illustration.
+- Hand-painted 2D artwork.
+- Elegant carnival architecture.
+- Refined antique ornamentation.
+- Soft painterly shading.
+- Delicate ink outlines.
+- Rich but controlled color transitions.
+- Subtle vintage printed texture.
+- Gentle magical lighting.
+
+The scene should feel like an illustration from an elaborate vintage storybook about an enchanted midnight carnival.
+
+Do not use a modern flat-vector illustration style.
+
+## 8. Official Color Palette
+
+Use the established MIDNIGHT CARNIVAL palette:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+Color guidance:
+
+- Fountain structure: ivory, butter, and subtle champagne accents.
+- Water: turquoise, midnight blue, and violet reflections.
+- Floating stars: champagne, butter, and warm ivory.
+- Surrounding flowers: coral, burgundy, and muted turquoise.
+- Night atmosphere: midnight blue with restrained violet accents.
+
+Maintain a harmonious balance between the colors.
+
+## 9. Lighting and Atmosphere
+
+The scene takes place during a magical carnival night.
+
+Use:
+
+- Gentle glowing lanterns.
+- Soft reflections on the water.
+- Warm champagne-colored highlights.
+- Delicate floating particles.
+- Subtle luminous stars.
+- Soft atmospheric depth.
+
+The lighting should feel warm, magical, and welcoming.
+
+Avoid harsh neon effects, excessive bloom, or extremely dark horror-like lighting.
+
+## 10. Background and Asset Requirements
+
+This prompt is intended to create one complete environmental illustration.
+
+Unlike isolated icon sheets, this artwork may include a cohesive background environment.
+
+Requirements:
+
+- One complete Wishing Fountain scene.
+- Wide landscape composition.
+- Entire fountain visible.
+- Water basin clearly visible.
+- Surrounding decorations included.
+- No text.
+- No logos.
+- No watermarks.
+- High-resolution output.
+
+## 11. Strict Exclusions
+
+Do not create:
+
+- A human character.
+- A mascot.
+- Pip.
+- A person throwing coins.
+- A person making a wish.
+- A UI mockup.
+- A website screenshot.
+- A text-input panel.
+- A complete souvenir card.
+- Photorealistic fountain photography.
+- 3D rendering.
+- CGI.
+- Dark horror imagery.
+- An overly realistic architectural rendering.
+
+## 12. Final Objective
+
+Create a beautiful, atmospheric Wishing Fountain illustration that feels like one of the most memorable attractions in MIDNIGHT CARNIVAL.
+
+The fountain should communicate wonder, hope, warmth, and the feeling of making a little wish before the year changes.
+
+It must be visually rich enough to stand as a complete attraction illustration while remaining suitable for interactive website integration.
+
+Remember: the website will handle the wishes, input fields, floating-star animations, and personalized keepsakes. This artwork provides the illustrated fountain environment.

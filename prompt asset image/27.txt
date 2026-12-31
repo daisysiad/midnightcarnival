@@ -1,0 +1,412 @@
+# ARCADE GAME MACHINES — REUSABLE MACHINE ASSET COLLECTION
+# MIDNIGHT CARNIVAL
+# BATCH 05 — PROMPT 27
+
+Create a comprehensive REUSABLE ARCADE GAME MACHINE ASSET SHEET for MIDNIGHT CARNIVAL.
+
+This collection will provide the visual building blocks for the different interactive game booths and arcade machines throughout MAIN MIDWAY and GAME ALLEY.
+
+The collection must support all 26 carnival games without requiring 26 completely separate machine illustrations.
+
+IMPORTANT: This is a machine asset library, NOT a complete arcade interior, carnival map, or single finished game scene.
+
+Create multiple distinct machine designs, separate structural components, and reusable decorative parts.
+
+## 01. MANDATORY VISUAL REFERENCES
+
+Use:
+
+- `01_master_visual_identity.png`
+- `02_color_material_ornament_sheet.png`
+- `03_reusable_carnival_decorative_asset_collection.png`
+- `07_main_midway_building.png`
+- `08_game_alley_interior.png`
+- `22_toss_knockdown_game_assets.png`
+- `23_pop_hit_game_assets.png`
+- `24_cards_dice_chance_assets.png`
+- `25_puzzle_memory_game_assets.png`
+- `26_reflex_timing_game_assets.png`
+
+The machine designs must match the existing game object illustrations.
+
+## 02. ART DIRECTION
+
+Create a cohesive collection of vintage travelling carnival arcade machines.
+
+Visual direction:
+
+- Antique travelling carnival game booths.
+- Vintage wooden arcade cabinets.
+- Hand-painted decorative panels.
+- Champagne-gold ornamental details.
+- Painted wooden frames.
+- Arched display openings.
+- Scalloped fabric awnings.
+- Decorative marquee bulbs.
+- Vintage mechanical controls.
+- Colorful storybook presentation.
+
+Use the official MIDNIGHT CARNIVAL palette:
+
+- Burgundy.
+- Champagne Gold.
+- Butter Yellow.
+- Coral Pink.
+- Turquoise.
+- Soft Violet.
+- Midnight Blue.
+- Warm Ivory.
+
+Use hand-painted 2D storybook illustration.
+
+The machines should feel charming, carefully crafted, and visually distinctive.
+
+Avoid modern gaming cabinets, futuristic screens, and casino aesthetics.
+
+## 03. MACHINE SILHOUETTE COLLECTION
+
+Create a variety of distinct machine body designs.
+
+Include:
+
+### A. CLASSIC WOODEN ARCADE CABINET
+
+- Tall rectangular wooden structure.
+- Decorative upper marquee.
+- Arched or rectangular display opening.
+- Ornamental side panels.
+- Small control area.
+- Vintage wooden base.
+
+### B. MINIATURE TABLETOP MACHINE
+
+- Compact tabletop structure.
+- Small display window.
+- Decorative painted body.
+- Small ornamental controls.
+- Stable wooden base.
+
+### C. CARNIVAL BOOTH COUNTER
+
+- Wide horizontal counter.
+- Decorative front panel.
+- Small game surface.
+- Ornamental side supports.
+- Vintage scalloped awning.
+
+### D. VERTICAL TARGET MACHINE
+
+- Tall narrow frame.
+- Open target display.
+- Decorative side supports.
+- Small lower control area.
+- Ornamental top frame.
+
+### E. CHANCE GAME CABINET
+
+- Rounded vintage cabinet.
+- Decorative circular display.
+- Ornamental mechanical details.
+- Small selection controls.
+- Decorative lower compartment.
+
+### F. PUZZLE GAME CABINET
+
+- Wide display opening.
+- Decorative wooden framing.
+- Multiple small display sections.
+- Simple ornamental controls.
+
+### G. REFLEX GAME CABINET
+
+- Compact vertical or tabletop form.
+- Several small circular light openings.
+- Decorative mechanical buttons.
+- Ornamental side panels.
+
+### H. PRIZE DISPLAY MACHINE
+
+- Glass-front display.
+- Decorative shelves.
+- Wooden base.
+- Ornamental marquee.
+- Small mechanical control section.
+
+Every machine type must have a distinct silhouette and recognizable structure.
+
+Do not create eight identical cabinets with different colors.
+
+## 04. MARQUEE AND TOPPER COLLECTION
+
+Create individual reusable upper machine decorations.
+
+Include:
+
+- Rounded marquee.
+- Arched marquee.
+- Scalloped marquee.
+- Small ornamental crown-shaped topper.
+- Star-shaped topper.
+- Crescent-moon topper.
+- Decorative bulb frame.
+- Curved vintage sign frame.
+- Small ornamental finials.
+
+Keep all marquee surfaces blank.
+
+Do not generate random writing or fake machine names.
+
+These areas will receive website-generated labels later.
+
+## 05. DISPLAY WINDOW COLLECTION
+
+Create several reusable display-window designs.
+
+Include:
+
+- Rectangular display window.
+- Arched glass display.
+- Circular display window.
+- Rounded display panel.
+- Small mechanical indicator window.
+- Decorative glass compartment.
+- Multi-section display opening.
+
+Use illustrated glass with subtle highlights.
+
+Keep the display surfaces empty or filled with simple neutral decorative placeholders.
+
+Do not include fake game interfaces or random numbers.
+
+## 06. CONTROL PANEL COLLECTION
+
+Create individual machine control components.
+
+Include:
+
+- Large round button.
+- Small round button.
+- Decorative mechanical lever.
+- Wooden control knob.
+- Brass switch.
+- Rotating handle.
+- Small crank.
+- Ornamental dial.
+- Mechanical selector.
+- Small pull handle.
+
+Provide separate visual states where useful:
+
+- Neutral.
+- Pressed.
+- Pulled.
+- Highlighted.
+
+Each control must be separately illustrated.
+
+## 07. SCORE AND COUNTER COLLECTION
+
+Create reusable mechanical score components.
+
+Include:
+
+- Small mechanical number counter.
+- Decorative score window.
+- Rotating number display.
+- Small counter dial.
+- Wooden score panel.
+- Blank score plaque.
+- Decorative indicator panel.
+- Small progress marker.
+
+Use clean and readable number shapes where numerals are needed.
+
+Do not generate random scores, game instructions, or fake text.
+
+The actual scores and values will be rendered dynamically through website code.
+
+## 08. MACHINE BASE AND STRUCTURAL COMPONENTS
+
+Create separate reusable machine structures.
+
+Include:
+
+- Wooden cabinet base.
+- Decorative pedestal.
+- Ornamental machine feet.
+- Side panel.
+- Curved wooden support.
+- Small display platform.
+- Lower storage compartment.
+- Decorative side frame.
+- Ornamental corner pieces.
+
+The components should be usable to modify or extend different machine bodies.
+
+## 09. DECORATIVE MACHINE DETAILS
+
+Create reusable decorative additions.
+
+Include:
+
+- Small golden stars.
+- Crescent-moon ornaments.
+- Champagne-gold edging.
+- Decorative brass corners.
+- Painted floral panels.
+- Tiny ornamental bells.
+- Decorative ribbons.
+- Scalloped fabric trims.
+- Vintage bulb strings.
+- Small painted wooden motifs.
+- Decorative glass details.
+
+Each element must be a separate asset.
+
+Avoid excessive ornamentation that hides the machine's structure.
+
+## 10. MACHINE STATE VARIATIONS
+
+Create selected separate machine components for useful interaction states.
+
+Include:
+
+- Normal machine appearance.
+- Active illuminated marquee.
+- Highlighted control panel.
+- Pressed button.
+- Open display compartment.
+- Illuminated display window.
+- Completed or reward state.
+
+Keep the machine structure consistent between states.
+
+These are separate static artwork variants.
+
+Do not generate animation frames.
+
+## 11. MACHINE COLOR VARIATIONS
+
+Provide a few controlled variations of the same structural machine type.
+
+Use different official palette combinations:
+
+- Burgundy and Champagne Gold.
+- Turquoise and Warm Ivory.
+- Soft Violet and Champagne Gold.
+- Midnight Blue and Butter Yellow.
+- Coral Pink and Warm Ivory.
+
+Do not rely on recoloring alone to create different machine designs.
+
+Prioritize silhouette, structural variation, and unique mechanical details.
+
+## 12. GAME BOOTH ACCESSORIES
+
+Include additional reusable accessories for individual booths.
+
+Include:
+
+- Small ticket tray.
+- Decorative prize shelf.
+- Wooden object holder.
+- Small token container.
+- Miniature display pedestal.
+- Decorative bell.
+- Small hanging ribbon.
+- Ornamental platform.
+- Simple prize collection basket.
+- Small game accessory compartment.
+
+These accessories must remain independent from the main machine bodies.
+
+## 13. ASSET SHEET COMPOSITION
+
+Organize the collection into clearly separated visual groups:
+
+1. Complete machine silhouettes.
+2. Marquees and toppers.
+3. Display windows.
+4. Control panels and controls.
+5. Score and counter components.
+6. Bases and structural parts.
+7. Decorative machine details.
+8. Machine state variants.
+9. Game booth accessories.
+
+Show the complete machine concepts separately from the individual components.
+
+Use a clean warm ivory background.
+
+Maintain generous spacing between all assets.
+
+Do not overlap components.
+
+Do not crop important structural details.
+
+## 14. DIGITAL ASSET PRODUCTION STANDARDS
+
+These illustrations will be used as reusable visual shells for interactive game booths.
+
+Therefore:
+
+- Complete machine designs must have clear silhouettes.
+- Individual components must be separately extractable.
+- Keep display surfaces clear.
+- Leave room for dynamic labels and game information.
+- Make controls visually distinguishable.
+- Use consistent viewing angles.
+- Keep machine proportions coherent.
+- Avoid excessive tiny details.
+- Maintain clear visual boundaries between individual components.
+
+The machine artwork must remain usable on desktop and mobile layouts.
+
+The website will implement game rules, clickable areas, hover states, animations, scoring, and results through HTML, CSS, and JavaScript.
+
+## 15. OUTPUT REQUIREMENTS
+
+- One comprehensive arcade machine asset sheet.
+- Landscape orientation.
+- High resolution.
+- Multiple distinct machine designs.
+- Separate reusable structural components.
+- Clearly organized asset groups.
+- Consistent hand-painted 2D storybook illustration.
+- Extraction-friendly composition.
+
+## 16. STRICT RESTRICTIONS
+
+No people.
+
+No characters.
+
+No mascots.
+
+No modern casino machines.
+
+No gambling imagery.
+
+No futuristic gaming cabinets.
+
+No realistic electronic screens.
+
+No complete arcade interior.
+
+No complete game interfaces.
+
+No photorealism.
+
+No 3D rendering.
+
+No random writing.
+
+No fake labels.
+
+No watermarks.
+
+No overlapping assets.
+
+FINAL OBJECTIVE:
+
+Create the official ARCADE GAME MACHINE reusable asset collection for MIDNIGHT CARNIVAL, providing a varied library of vintage carnival arcade cabinets, booth structures, marquees, display windows, controls, counters, decorative components, and accessories that can be combined to build visually distinct interactive environments for all 26 carnival games.

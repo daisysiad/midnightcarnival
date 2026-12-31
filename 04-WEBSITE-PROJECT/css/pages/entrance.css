@@ -1,0 +1,107 @@
+/* ==========================================================================
+   MIDNIGHT CARNIVAL — Grand Entrance & First-Visit Sound Plaque
+   Artwork-first theatrical staging: never bury the painted gate under cards.
+   ========================================================================== */
+
+.entrance-stage {
+  padding-block: var(--space-4) var(--space-7);
+}
+
+.entrance-gate-wrap {
+  position: relative;
+  border: 2px solid var(--color-champagne);
+  border-radius: var(--scene-radius);
+  overflow: hidden;
+  box-shadow: 0 24px 64px rgba(7, 9, 22, 0.72);
+  background: var(--color-midnight-deep);
+}
+
+.entrance-gate-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Clean cobblestone threshold bar below the painted archway */
+.entrance-threshold {
+  margin-top: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-3);
+}
+
+.entrance-threshold__edition {
+  font-family: var(--font-serif);
+  font-size: var(--text-xs);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-champagne-bright);
+}
+
+.entrance-threshold__note {
+  max-width: 48ch;
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  color: var(--color-ivory);
+  line-height: 1.5;
+}
+
+.entrance-returning {
+  font-size: var(--text-sm);
+  color: var(--color-ink-light-muted);
+}
+
+.entrance-returning a {
+  color: var(--color-butter);
+  border-bottom: 1px solid rgba(241, 220, 168, 0.45);
+  padding-bottom: 1px;
+}
+
+/* First-Visit Sound Permission Plaque */
+.sound-gate-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  background: rgba(11, 14, 30, 0.88);
+  backdrop-filter: blur(8px);
+}
+
+.sound-gate-card {
+  position: relative;
+  width: min(100%, 540px);
+  padding: var(--space-6) var(--space-5);
+  border-radius: 6px;
+  text-align: center;
+  background: #1B2346;
+  border: 2px solid var(--color-champagne);
+  box-shadow:
+    inset 0 0 0 6px rgba(217, 166, 78, 0.14),
+    0 28px 72px rgba(0, 0, 0, 0.72);
+}
+
+.sound-gate-crest {
+  width: 68px;
+  height: 68px;
+  margin-inline: auto;
+  margin-bottom: var(--space-3);
+  object-fit: contain;
+}
+
+.sound-gate-note {
+  margin-top: var(--space-3);
+  font-size: var(--text-xs);
+  color: var(--color-ink-light-muted);
+}
+
+.sound-gate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}

@@ -1,0 +1,263 @@
+# 33 — DIGITAL SOUVENIR FRAME & KEEPSAKE ASSET COLLECTION
+**Filename:** `33_digital_souvenir_frame_assets.png`
+
+Create a comprehensive collection of original digital souvenir frames and keepsake border designs for MIDNIGHT CARNIVAL.
+
+These assets will be used to create personalized digital memorabilia that visitors can view, save, and export from the website.
+
+The collection must feel visually cohesive while providing several distinct frame designs for different souvenir formats.
+
+## 1. Project Context
+
+MIDNIGHT CARNIVAL is a whimsical vintage New Year carnival.
+
+Visitors can collect digital souvenirs throughout their visit.
+
+Some souvenirs are generated from actual visitor activity, including:
+- Visitor name.
+- Carnival title.
+- Tarot reading result.
+- Oracle message.
+- Discovered star.
+- Games attempted.
+- Passport stamps.
+- Special discoveries.
+- Personal closing message.
+
+The website will generate personalized souvenir images using HTML Canvas and actual visitor data.
+
+Therefore, the artwork in this prompt must function as reusable decorative frames and backgrounds.
+
+Do not generate finished souvenirs with fabricated visitor information.
+
+## 2. Required Asset Collection
+
+Create the following five distinct frame designs.
+
+**ASSET A — Main Souvenir Frame**
+
+Create one elegant vertical frame for general carnival keepsakes.
+
+Requirements:
+- Vertical composition.
+- Large central blank area.
+- Decorative vintage border.
+- Small celestial and carnival ornaments.
+- A clear header area for a title.
+- A spacious central region for dynamic content.
+- A small footer area for a visitor name or date.
+
+This is the primary reusable frame.
+
+**ASSET B — Personalized Memory Card Frame**
+
+Create one more elaborate vertical frame for the main souvenir titled:
+
+MY CARNIVAL MEMORY CARD
+
+Do not write the title into the artwork.
+
+Instead, reserve a decorative header area where the title will be inserted by code.
+
+The frame should support multiple content sections, such as:
+- Visitor name and carnival title.
+- Selected tarot result.
+- Discovered star.
+- Number of games attempted.
+- Collected passport stamps.
+- Closing message.
+
+Keep the content areas spacious and organized.
+
+The frame should not contain fixed boxes that are too small for variable-length text.
+
+**ASSET C — Certificate Frame**
+
+Create one vertical certificate-style frame.
+
+Visual characteristics:
+- Elegant vintage certificate border.
+- Decorative corner details.
+- Central blank area.
+- Reserved title region.
+- Reserved recipient-name region.
+- Reserved description or achievement region.
+- Small footer area.
+
+The certificate should feel like a special carnival award, not a formal academic diploma.
+
+**ASSET D — Wide Digital Souvenir Frame**
+
+Create one horizontal decorative frame.
+
+It should work for:
+- Wide digital keepsakes.
+- Special attraction souvenirs.
+- Landscape-format visitor messages.
+- Short commemorative compositions.
+
+Keep the center spacious and the border visually balanced.
+
+**ASSET E — Square Collectible Frame**
+
+Create one square decorative frame.
+
+It should be suitable for:
+- Digital collectible cards.
+- Small visitor badges.
+- Square social-sharing keepsakes.
+- Short personal messages.
+
+Keep the center large enough for dynamic text or a small illustration.
+
+## 3. Layout and Composition
+
+Arrange all five frames in one clean asset sheet.
+
+Use a logical layout:
+- Two vertical frames in the upper section.
+- One certificate frame in a separate section.
+- One horizontal frame.
+- One square frame.
+
+Make each frame fully visible.
+
+Ensure:
+- No overlapping frames.
+- No decorative elements crossing between assets.
+- Clear distinction between the individual designs.
+- Consistent spacing.
+- Sufficient margin for cropping.
+- No important details touching the canvas edge.
+
+The five designs must remain independent assets after cropping.
+
+## 4. Visual Direction
+
+Follow the MIDNIGHT CARNIVAL master visual identity:
+
+- Whimsical vintage storybook aesthetic.
+- Elegant carnival stationery.
+- Hand-painted 2D illustration.
+- Refined ornamental framing.
+- Celestial motifs.
+- Delicate vintage print textures.
+- Rich but restrained decorative details.
+
+The frames should feel like beautiful keepsakes from a magical midnight carnival.
+
+They should be decorative without making the personalized content difficult to read.
+
+## 5. Color Palette
+
+Use the official palette:
+
+- Burgundy: #641F38
+- Champagne: #D9A64E
+- Butter: #F1DCA8
+- Coral: #E77C83
+- Turquoise: #55A9A4
+- Violet: #8975B8
+- Midnight: #202A50
+- Ivory: #F5EAD7
+
+Prioritize ivory and butter for the main content surfaces.
+
+Use burgundy, midnight, violet, turquoise, coral, and champagne for decorative framing.
+
+The five designs should have small variations in their color emphasis while retaining a consistent visual identity.
+
+## 6. Functional Text-Safe Areas
+
+This is a critical requirement.
+
+The frames will be combined with real text using website code.
+
+Therefore:
+- Keep all central content areas clean.
+- Avoid busy patterns behind text.
+- Keep decorative borders away from the central content.
+- Leave sufficient space for variable-length messages.
+- Make the text zones easy to identify visually.
+- Ensure the frames remain usable at mobile display sizes.
+
+Do not create decorative boxes that force the website to use fixed text lengths.
+
+## 7. Decoration Vocabulary
+
+Use a controlled selection of:
+- Tiny stars.
+- Crescent moons.
+- Ribbon flourishes.
+- Vintage corner scrollwork.
+- Delicate floral ornaments.
+- Small fireworks.
+- Decorative dotted borders.
+- Fine geometric celestial details.
+- Tiny carnival lights.
+
+Do not put every motif on every frame.
+
+Give each frame its own visual personality while keeping the overall collection consistent.
+
+## 8. Background and Asset Separation
+
+Use a plain solid ivory background outside the individual frames.
+
+The frame interiors should use light, quiet surfaces suitable for text overlay.
+
+Do not create a complete room or physical stationery scene.
+
+Do not show frames lying on tables.
+
+Do not use hands, props, or perspective mockups.
+
+## 9. Text Restrictions
+
+Do not include:
+- Actual souvenir titles.
+- Visitor names.
+- Fake achievements.
+- Random dates.
+- Fake certificate wording.
+- Placeholder text.
+- Random numbers.
+- Gibberish typography.
+- Watermarks.
+
+All content will be inserted through website code.
+
+## 10. Strict Exclusions
+
+Do not create:
+- Finished personalized souvenir cards.
+- Fake visitor information.
+- A complete website screenshot.
+- A collection of photographs.
+- People or mascots.
+- A complete carnival landscape.
+- 3D mockups.
+- Photorealistic paper photography.
+- Corporate award certificates.
+- Modern minimalist layouts.
+
+## 11. Technical Quality Requirements
+
+- Exactly five individual frame designs.
+- Two vertical frames.
+- One certificate frame.
+- One horizontal frame.
+- One square frame.
+- Clear internal text-safe zones.
+- Consistent illustration style.
+- Clean asset separation.
+- Plain ivory background.
+- High-resolution output.
+
+## 12. Final Objective
+
+Produce a versatile collection of decorative frames that can support the entire MIDNIGHT CARNIVAL digital souvenir system.
+
+The frames must look special enough to become keepsakes while remaining functional enough to accommodate real personalized information.
+
+Remember: the website generates the content. This image generates the reusable frame designs.
