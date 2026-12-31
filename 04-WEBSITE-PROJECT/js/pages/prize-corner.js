@@ -340,7 +340,7 @@ export function renderPrizeCornerPage(rootEl) {
               </div>
               <p class="district-voice-quote">
                 Semua koleksi, gelar, dan kenangan di Prize Corner kebuka otomatis dari kunjunganmu,
-                <strong class="text-butter">${escapeHtml(visitorName)}</strong>. Gratis sepenuhnya, nggak ada transaksi uang beneran.
+                <strong class="text-butter">${escapeHtml(visitorName)}</strong>.
               </p>
 
               <div class="prize-ledger-strip">
